@@ -1,0 +1,40 @@
+name: Validation CRM KPI DPE
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [vibe/**]
+
+jobs:
+  validate-excel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install openpyxl
+        run: pip install openpyxl
+      - name: Valider le classeur Excel
+        run: |
+          python3 - << 'PY'
+          from openpyxl import load_workbook
+          import sys
+          wb = load_workbook('crm-kpi-dpe/CRM_KPI_DPE_Exploitation.xlsx')
+          expected = ['Configuration', 'Synthèse', 'KPI 01-01-2025', 'KPI 01-04-2026',
+                      'KPI 01-07-2026', 'KPI 01-10-2026', 'Erreurs dates',
+                      'Actions manquantes', 'Suspensions', 'Recevabilités',
+                      'Multi-dates', 'Template 01-04-2027']
+          missing = [s for s in expected if s not in wb.sheetnames]
+          if missing:
+              print(f"❌ Onglets manquants: {missing}"); sys.exit(1)
+          for s in expected:
+              ws = wb[s]
+              print(f"  ✅ {s}: {ws.max_row} lignes x {ws.max_column} colonnes")
+          print(f"✅ Classeur valide: {len(wb.sheetnames)} onglets")
+          PY
+      - name: Valider le rapport Markdown
+        run: |
+          test -s crm-kpi-dpe/CRM_KPI_DPE_Rapport.md && echo "✅ Rapport MD présent ($(wc -l < crm-kpi-dpe/CRM_KPI_DPE_Rapport.md) lignes)"
+          test -s crm-kpi-dpe/crm_analysis.json && echo "✅ JSON analysis présent"
