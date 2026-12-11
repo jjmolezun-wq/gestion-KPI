@@ -327,7 +327,7 @@ function makeTable(panel, headers, rows, tb){
   const renderRows = (filterFn) => {
     lastFilter = filterFn || null;
     tbody.innerHTML = '';
-    let list = rows.filter(r => (!lastFilter || lastFilter(r)) && !(r._desact && !SHOW_DESACT));
+    let list = rows.filter((r,i) => (!lastFilter || lastFilter(r,i)) && !(r._desact && !SHOW_DESACT));
     if (sortI >= 0){
       list = list.slice().sort((a,b) => {
         const x = strip(a.cells[sortI]||''), y = strip(b.cells[sortI]||'');
@@ -387,7 +387,19 @@ function render(id, panel){
     ], _raw: JSON.stringify(r).toLowerCase(), _desact: isDesact(r.indicateur, r.valeur)}));
     const renderRows = makeTable(panel, ['Certifié','Email','Indicateur','Type irrég.','Valeur','1ère ident.','Commentaire','Mail envoyé','Retour mail','Recevabilité','Surv. DOC','CSO','Action menée','Suspendu','⚠️ Erreurs dates','❌ Actions manquantes'], rows, tb);
     const inp = panel.querySelector('input');
-    inp.oninput = () => renderRows(r => r._raw.includes(inp.value.toLowerCase()));
+    if (!last){
+      let shown = 20;
+      const btn = document.createElement('button');
+      btn.textContent = '🔽 Afficher tout (' + rows.length + ' lignes)';
+      btn.style.cssText = 'padding:7px 10px;border:1px solid #d1d5db;border-radius:7px;background:#fff;cursor:pointer;font-size:12px;white-space:nowrap';
+      panel.querySelector('.toolbar').appendChild(btn);
+      const apply = () => renderRows((r,i) => (shown===null || i<shown) && r._raw.includes(inp.value.toLowerCase()));
+      btn.onclick = () => { shown = (shown===null) ? 20 : null; btn.textContent = (shown===null) ? '🔼 Réduire (20 premières lignes)' : '🔽 Afficher tout (' + rows.length + ' lignes)'; apply(); };
+      inp.oninput = apply;
+      apply();
+    } else {
+      inp.oninput = () => renderRows(r => r._raw.includes(inp.value.toLowerCase()));
+    }
     return;
   }
   if (id === 'err'){
