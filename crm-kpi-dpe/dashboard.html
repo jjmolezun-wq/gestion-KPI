@@ -74,7 +74,7 @@ function getEdits(){ try { return JSON.parse(localStorage.getItem('crmEdits') ||
 function applyLocalEdits(){
   const edits = getEdits();
   edits.forEach(e => {
-    DATES.forEach(d => DATA[d].records.forEach(r => { if (r.key === e.key) { r[e.field] = e.value; if (e.date) r[e.field + '_date'] = e.date; } }));
+    DATES.forEach(d => DATA[d].records.forEach(r => { if (r.key === e.key) { r[e.field] = e.value; if (e.date) r[e.field + '_date'] = e.date; if (e.file) { r['fichier_retour'] = e.file.name; r['fichier_retour_data'] = e.file.data; r['fichier_retour_size'] = e.file.size; } } }));
     DATA.mails.forEach(m => { if (m.key === e.key) m[e.field] = e.value; });
     if (e.field === 'mail_envoye') DATA.mails = DATA.mails.filter(m => m.key !== e.key);
   });
@@ -87,12 +87,13 @@ function currentRecord(key){
   return cur || {};
 }
 function prefillForm(){
-  const key = document.getElementById('fKey').value;
+  const key = resolveKey(document.getElementById('fKey').value);
   const cur = currentRecord(key);
   const set = (id, v) => { const el = document.getElementById(id); if (el) el.value = v || ''; };
   set('f_mail_envoye', cur.mail_envoye || '');
   set('f_date_retour', cur.date_retour || '');
   set('c_date_retour', cur.fichier_retour || '');
+  const fi = document.getElementById('fFileInfo'); if (fi) fi.textContent = cur.fichier_retour ? '📎 fichier joint: ' + cur.fichier_retour + (cur.fichier_retour_size ? ' (' + (cur.fichier_retour_size/1024).toFixed(0) + ' Ko)' : '') : '';
   set('f_real_surv_doc', cur.real_surv_doc || '');
   set('f_rdv_cso', cur.rdv_cso || '');
   set('f_suspendus', cur.suspendus || '');
@@ -120,12 +121,13 @@ function currentRecord(key){
   return cur || {};
 }
 function prefillForm(){
-  const key = document.getElementById('fKey').value;
+  const key = resolveKey(document.getElementById('fKey').value);
   const cur = currentRecord(key);
   const set = (id, v) => { const el = document.getElementById(id); if (el) el.value = v || ''; };
   set('f_mail_envoye', cur.mail_envoye || '');
   set('f_date_retour', cur.date_retour || '');
   set('c_date_retour', cur.fichier_retour || '');
+  const fi = document.getElementById('fFileInfo'); if (fi) fi.textContent = cur.fichier_retour ? '📎 fichier joint: ' + cur.fichier_retour + (cur.fichier_retour_size ? ' (' + (cur.fichier_retour_size/1024).toFixed(0) + ' Ko)' : '') : '';
   set('f_real_surv_doc', cur.real_surv_doc || '');
   set('f_rdv_cso', cur.rdv_cso || '');
   set('f_suspendus', cur.suspendus || '');
@@ -146,8 +148,10 @@ function prefillForm(){
   msg.innerHTML = '<span class="tag info">ℹ️ Dossier actuel de ' + esc(key) + ' : ' + (parts.join(" | ") || "rien d enregistré") + '</span>';
 }
 
-function saveAll(){
-  const key = document.getElementById('fKey').value;
+function resolveKey(v){ const sel = document.getElementById('fKey'); const o = [...sel.options].find(o => o.value.toLowerCase() === String(v).toLowerCase()); return o ? o.value : v; }
+function saveAll(){ return saveAllAsync(); }
+async function saveAllAsync(){
+  const key = resolveKey(document.getElementById('fKey').value);
   const com = document.getElementById('fCom').value.trim();
   const pairs = [
     ['mail_envoye', 'f_mail_envoye', null],
@@ -159,17 +163,35 @@ function saveAll(){
     ['recevabilite', 'f_recevabilite_d', 'f_recevabilite'],
   ];
   let n = 0;
+  const fileInput = document.getElementById('fFile');
+  let fileMeta = null;
+  if (fileInput && fileInput.files && fileInput.files[0]) {
+    const f = fileInput.files[0];
+    if (f.size > 1500000) { document.getElementById('saisieMsg').innerHTML = '<span class="tag crit">⚠️ Fichier trop gros (' + (f.size/1048576).toFixed(1) + ' Mo > 1,5 Mo) : poussez-le plutôt par git dans crm-kpi-dpe/fichiers/</span>'; return; }
+    fileMeta = { name: f.name, size: f.size, type: f.type };
+  }
+  const readFile = fileMeta ? new Promise(res => { const rd = new FileReader(); rd.onload = () => { fileMeta.data = rd.result; res(); }; rd.readAsDataURL(fileInput.files[0]); }) : Promise.resolve();
+  return readFile.then(() => {
   pairs.forEach(([field, dateId, txtId]) => {
     const dv = document.getElementById(dateId).value.trim();
     const tv = txtId ? document.getElementById(txtId).value.trim() : '';
-    if (!dv && !tv) return;
-    let value = tv || dv;
-    if (dv && tv) value = tv + ' (le ' + dv + ')';
+    let fileForThis = (field === 'date_retour') ? fileMeta : null;
+    if (!dv && !tv && !fileForThis) return;
+    let value = tv || dv || (fileForThis ? fileForThis.name : '');
+    if (dv && (tv || fileForThis)) value = (tv || fileForThis.name) + ' (le ' + dv + ')';
     else if (dv) value = dv;
     const edits = getEdits();
-    edits.push({key, field, value, date: dv, comment: com, at: new Date().toISOString()});
+    const edit = {key, field, value, date: dv, comment: com, at: new Date().toISOString()};
+    if (fileForThis) { edit.file = fileForThis; value = fileForThis.name + (dv ? ' (le ' + dv + ')' : ''); edit.value = value; }
+    edits.push(edit);
     localStorage.setItem('crmEdits', JSON.stringify(edits));
     n++;
+  });
+  if (!n) { document.getElementById('saisieMsg').innerHTML = '<span class="tag crit">Rien à enregistrer</span>'; return; }
+  applyLocalEdits();
+  document.getElementById('saisieMsg').innerHTML = '<span class="tag ok">✅ ' + n + ' champ(s) enregistré(s) pour ' + esc(key) + (fileMeta ? ' 📎 ' + esc(fileMeta.name) : '') + '</span>';
+  renderEdits(document.getElementById('p-saisie'));
+  const a = document.querySelector('nav button.active'); if (a) a.onclick();
   });
   if (!n) { document.getElementById('saisieMsg').innerHTML = '<span class="tag crit">Rien à enregistrer (aucune date ni texte)</span>'; return; }
   applyLocalEdits();
@@ -500,7 +522,7 @@ function render(id, panel){
           <thead><tr><th style="text-align:left;padding:4px">Action</th><th>Date</th><th>Texte / détail</th></tr></thead>
           <tbody>
             <tr><td>📧 Départ mail (mail_envoye)</td><td><input type="text" id="f_mail_envoye" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td>-</td></tr>
-            <tr><td>📨 Retour mail (date_retour)</td><td><input type="text" id="f_date_retour" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="c_date_retour" placeholder="fichier/texte" style="padding:5px;width:200px"></td></tr>
+            <tr><td>📨 Retour mail (date_retour)</td><td><input type="text" id="f_date_retour" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="c_date_retour" placeholder="texte retour" style="padding:5px;width:160px"><br><input type="file" id="fFile" style="font-size:11px;max-width:220px;margin-top:3px" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg,.txt,.eml,.msg"><div id="fFileInfo" style="font-size:10px;color:#6b7280"></div></td></tr>
             <tr><td>📄 Surveillance DOC (real_surv_doc)</td><td><input type="text" id="f_real_surv_doc" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td>-</td></tr>
             <tr><td>🏠 CSO (rdv_cso)</td><td><input type="text" id="f_rdv_cso" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td>-</td></tr>
             <tr><td>🚫 Suspension (suspendus)</td><td><input type="text" id="f_suspendus_d" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="f_suspendus" placeholder="motif" style="padding:5px;width:200px"></td></tr>
@@ -548,7 +570,7 @@ function render(id, panel){
           const dl = r.is_nombre ? new Date(mailD.getTime()+14*86400000) : new Date(sig.getTime()+30*86400000);
           const done = !!(r.date_retour || r.suspendus || r.action_menee || r.real_surv_doc || r.rdv_cso);
           if (!done && TODAY > dl) a.urgent.push('❌ EN RETARD (deadline ' + dl.toLocaleDateString('fr-FR') + ')');
-          a.fait.push('📧 mail ' + r.mail_envoye + (r.date_retour ? ' → retour ' + r.date_retour : ' → pas de retour') + (r.action_menee ? ' | action: ' + r.action_menee : ''));
+          a.fait.push('📧 mail ' + r.mail_envoye + (r.date_retour ? ' → retour ' + r.date_retour + (r.fichier_retour ? ' 📎 ' + r.fichier_retour : '') : ' → pas de retour') + (r.action_menee ? ' | action: ' + r.action_menee : ''));
         }
       });
     });
