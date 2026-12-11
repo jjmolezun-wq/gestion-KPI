@@ -28,8 +28,8 @@
   .toolbar input { flex: 1; min-width: 220px; }
   .count { font-size: 12px; color: #6b7280; }
   .tablewrap { overflow-x: auto; background: #fff; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
-  .compact .toolbar { margin: 4px 0; background:#f3f4f6; padding:6px 10px; border-radius:8px; }
-  .compact .tablewrap { box-shadow: 0 1px 2px rgba(0,0,0,.05); }
+  .compact .toolbar { margin: 0; background:#f9fafb; padding:8px 10px; border:1px solid #e5e7eb; border-bottom:none; border-radius:10px 10px 0 0; }
+  .compact .tablewrap { border-radius:0 0 10px 10px; box-shadow:none; border:1px solid #e5e7eb; border-top:none; }
   table { border-collapse: collapse; width: 100%; font-size: 12px; }
   th { background: #2F5496; color: #fff; padding: 8px 10px; text-align: left; position: sticky; top: 0; white-space: nowrap; cursor: pointer; }
   td { padding: 7px 10px; border-bottom: 1px solid #eef1f6; vertical-align: top; }
@@ -68,7 +68,7 @@
     <span class="tag ok">🟢 OK</span>
     <span class="tag info">🔵 Info</span>
   </div>
-  <p style="margin-top:8px">Données : extractions ADEME 01/01/2025, 01/04/2026, 01/07/2026, 01/10/2026 · Généré le 11/12/2026 · Dépôt : jjmolezun-wq/gestion-KPI · <b>Version : 7ce19e2 (onglets antérieurs repliés 20 lignes)</b></p>
+  <p style="margin-top:8px">Données : extractions ADEME 01/01/2025, 01/04/2026, 01/07/2026, 01/10/2026 · Généré le 11/12/2026 · Dépôt : jjmolezun-wq/gestion-KPI · <b>Version : 1 fenêtre par extraction (01/10/2026 intact) + repli 20 lignes</b></p>
 </footer>
 <script>
 
@@ -359,19 +359,10 @@ const tagFor = (errs, gaps) => {
   return '<span class="tag ok">✅ OK</span>';
 };
 
-function render(id, panel){
-  if (id === 'synth'){
-    const rows = DATES.map(d=>{ const da=DATA[d]; return {cells:[
-      `<b>${da.label}</b>`, da.deadline, da.deadlineNb, da.records.length, da.date_errors.length, da.action_gaps.length, da.suspensions.length, da.recevability.length
-    ]};});
-    rows.push({cells:[`<b>TOTAL</b>`,'','', DATES.reduce((a,d)=>a+DATA[d].records.length,0), DATES.reduce((a,d)=>a+DATA[d].date_errors.length,0), DATES.reduce((a,d)=>a+DATA[d].action_gaps.length,0), DATES.reduce((a,d)=>a+DATA[d].suspensions.length,0), DATES.reduce((a,d)=>a+DATA[d].recevability.length,0)]});
-    makeTable(panel, ['Date publication','Deadline contrôle (1 mois)','Deadline justif. Nombre>1000','Signalements','Erreurs dates','Actions manquantes','Suspensions','Recevabilités'], rows);
-    return;
-  }
-  if (DATES.includes(id)){
+function renderKPI(panel, id, compact){
     const da = DATA[id];
-    const last = DATES[DATES.length-1]===id;
-    if (!last) panel.classList.add('compact');
+    const last = !compact;
+    if (compact) panel.classList.add('compact');
     const info = `Signalement ADEME : <b>${da.label}</b> · Deadline contrôle : <b>${da.deadline}</b> · Deadline justifications Nombre&gt;1000 : <b>${da.deadlineNb}</b>`;
     if (last) panel.insertAdjacentHTML('beforeend', `<p style="margin:10px 0;font-size:13px;color:#374151">${info}</p>`);
     const tb = toolbar(panel, ()=>{});
@@ -400,6 +391,20 @@ function render(id, panel){
     } else {
       inp.oninput = () => renderRows(r => r._raw.includes(inp.value.toLowerCase()));
     }
+    return;
+  }
+
+function render(id, panel){
+  if (id === 'synth'){
+    const rows = DATES.map(d=>{ const da=DATA[d]; return {cells:[
+      `<b>${da.label}</b>`, da.deadline, da.deadlineNb, da.records.length, da.date_errors.length, da.action_gaps.length, da.suspensions.length, da.recevability.length
+    ]};});
+    rows.push({cells:[`<b>TOTAL</b>`,'','', DATES.reduce((a,d)=>a+DATA[d].records.length,0), DATES.reduce((a,d)=>a+DATA[d].date_errors.length,0), DATES.reduce((a,d)=>a+DATA[d].action_gaps.length,0), DATES.reduce((a,d)=>a+DATA[d].suspensions.length,0), DATES.reduce((a,d)=>a+DATA[d].recevability.length,0)]});
+    makeTable(panel, ['Date publication','Deadline contrôle (1 mois)','Deadline justif. Nombre>1000','Signalements','Erreurs dates','Actions manquantes','Suspensions','Recevabilités'], rows);
+    return;
+  }
+  if (DATES.includes(id)){
+    renderKPI(panel, id, id !== DATES[DATES.length-1]);
     return;
   }
   if (id === 'err'){
