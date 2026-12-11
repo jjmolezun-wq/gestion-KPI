@@ -74,11 +74,44 @@ function getEdits(){ try { return JSON.parse(localStorage.getItem('crmEdits') ||
 function applyLocalEdits(){
   const edits = getEdits();
   edits.forEach(e => {
-    DATES.forEach(d => DATA[d].records.forEach(r => { if (r.key === e.key) r[e.field] = e.value; }));
+    DATES.forEach(d => DATA[d].records.forEach(r => { if (r.key === e.key) { r[e.field] = e.value; if (e.date) r[e.field + '_date'] = e.date; } }));
     DATA.mails.forEach(m => { if (m.key === e.key) m[e.field] = e.value; });
     if (e.field === 'mail_envoye') DATA.mails = DATA.mails.filter(m => m.key !== e.key);
   });
 }
+
+function saveAll(){
+  const key = document.getElementById('fKey').value;
+  const com = document.getElementById('fCom').value.trim();
+  const pairs = [
+    ['mail_envoye', 'f_mail_envoye', null],
+    ['date_retour', 'f_date_retour', 'c_date_retour'],
+    ['real_surv_doc', 'f_real_surv_doc', null],
+    ['rdv_cso', 'f_rdv_cso', null],
+    ['suspendus', 'f_suspendus_d', 'f_suspendus'],
+    ['action_menee', 'f_action_menee_d', 'f_action_menee'],
+    ['recevabilite', 'f_recevabilite_d', 'f_recevabilite'],
+  ];
+  let n = 0;
+  pairs.forEach(([field, dateId, txtId]) => {
+    const dv = document.getElementById(dateId).value.trim();
+    const tv = txtId ? document.getElementById(txtId).value.trim() : '';
+    if (!dv && !tv) return;
+    let value = tv || dv;
+    if (dv && tv) value = tv + ' (le ' + dv + ')';
+    else if (dv) value = dv;
+    const edits = getEdits();
+    edits.push({key, field, value, date: dv, comment: com, at: new Date().toISOString()});
+    localStorage.setItem('crmEdits', JSON.stringify(edits));
+    n++;
+  });
+  if (!n) { document.getElementById('saisieMsg').innerHTML = '<span class="tag crit">Rien à enregistrer (aucune date ni texte)</span>'; return; }
+  applyLocalEdits();
+  document.getElementById('saisieMsg').innerHTML = '<span class="tag ok">✅ ' + n + ' champ(s) enregistré(s) pour ' + esc(key) + '</span>';
+  renderEdits(document.getElementById('p-saisie'));
+  const a = document.querySelector('nav button.active'); if (a) a.onclick();
+}
+
 function saveEdit(){
   const key = document.getElementById('fKey').value;
   const field = document.getElementById('fField').value;
@@ -395,20 +428,22 @@ function render(id, panel){
     panel.insertAdjacentHTML('beforeend', `<div style="max-width:900px">
       <h2 style="font-size:16px;color:#7030A0;margin:10px 0">📝 Saisie — départs / retours de mails, actions</h2>
       <p style="font-size:12px;color:#6b7280;margin-bottom:10px">Les saisies sont enregistrées dans ce navigateur (localStorage) et appliquées immédiatement aux onglets (Mails, Journal, KPI). Bouton 💾 en bas pour exporter le fichier <b>crm-data.json</b> à pousser (ou à m'envoyer).</p>
-      <div style="background:#fff;padding:14px;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);display:flex;flex-wrap:wrap;gap:8px;align-items:end">
-        <label style="font-size:12px">Certifié<br><select id="fKey" style="padding:6px;min-width:220px"></select></label>
-        <label style="font-size:12px">Action<br><select id="fField" style="padding:6px">
-          <option value="mail_envoye">📧 Départ mail (envoyé le...)</option>
-          <option value="date_retour">📨 Retour mail reçu le...</option>
-          <option value="real_surv_doc">📄 Contrôle documentaire fait le...</option>
-          <option value="rdv_cso">🏠 CSO fait le...</option>
-          <option value="action_menee">⚙️ Action menée (texte)</option>
-          <option value="suspendus">🚫 Suspension (texte)</option>
-          <option value="recevabilite">✅ Recevabilité (texte)</option>
-        </select></label>
-        <label style="font-size:12px">Date / valeur<br><input id="fVal" type="text" placeholder="JJ/MM/AAAA ou texte" style="padding:6px;width:180px"></label>
-        <label style="font-size:12px">Commentaire<br><input id="fCom" type="text" style="padding:6px;width:220px"></label>
-        <button onclick="saveEdit()" style="padding:7px 14px;background:#7030A0;color:#fff;border:none;border-radius:7px;cursor:pointer;font-weight:600">💾 Enregistrer</button>
+      <div style="background:#fff;padding:14px;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08)">
+        <label style="font-size:12px;display:block;margin-bottom:8px">Certifié<br><select id="fKey" style="padding:6px;min-width:260px"></select></label>
+        <table style="font-size:12px;border-collapse:collapse;width:100%">
+          <thead><tr><th style="text-align:left;padding:4px">Action</th><th>Date</th><th>Texte / détail</th></tr></thead>
+          <tbody>
+            <tr><td>📧 Départ mail (mail_envoye)</td><td><input type="text" id="f_mail_envoye" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td>-</td></tr>
+            <tr><td>📨 Retour mail (date_retour)</td><td><input type="text" id="f_date_retour" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="c_date_retour" placeholder="fichier/texte" style="padding:5px;width:200px"></td></tr>
+            <tr><td>📄 Surveillance DOC (real_surv_doc)</td><td><input type="text" id="f_real_surv_doc" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td>-</td></tr>
+            <tr><td>🏠 CSO (rdv_cso)</td><td><input type="text" id="f_rdv_cso" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td>-</td></tr>
+            <tr><td>🚫 Suspension (suspendus)</td><td><input type="text" id="f_suspendus_d" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="f_suspendus" placeholder="motif" style="padding:5px;width:200px"></td></tr>
+            <tr><td>⚙️ Action menée (action_menee)</td><td><input type="text" id="f_action_menee_d" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="f_action_menee" placeholder="texte" style="padding:5px;width:200px"></td></tr>
+            <tr><td>✅ Recevabilité (recevabilite)</td><td><input type="text" id="f_recevabilite_d" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="f_recevabilite" placeholder="Ok / À prévoir..." style="padding:5px;width:200px"></td></tr>
+          </tbody>
+        </table>
+        <label style="font-size:12px;display:block;margin-top:8px">Commentaire général<br><input id="fCom" type="text" style="padding:6px;width:100%"></label>
+        <button onclick="saveAll()" style="margin-top:10px;padding:8px 16px;background:#7030A0;color:#fff;border:none;border-radius:7px;cursor:pointer;font-weight:600">💾 Enregistrer toutes les saisies du certifié</button>
       </div>
       <div id="saisieMsg" style="margin:8px 0;font-size:13px"></div>
       <h3 style="font-size:13px;margin:14px 0 6px">Saisies enregistrées localement (<span id="nEdits"></span>)</h3>
@@ -424,8 +459,6 @@ function render(id, panel){
     DATES.forEach(d => DATA[d].records.forEach(r => keys.add(r.key)));
     DATA.mails.forEach(m => keys.add(m.key));
     [...keys].sort().forEach(k => { const o = document.createElement('option'); o.value = k; o.textContent = k; sel.appendChild(o); });
-    const today = new Date().toLocaleDateString('fr-FR');
-    panel.querySelector('#fVal').value = today;
     renderEdits(panel);
     return;
   }
