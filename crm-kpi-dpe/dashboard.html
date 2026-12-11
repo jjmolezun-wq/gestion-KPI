@@ -54,7 +54,7 @@
 </header>
 <div class="cards" id="cards"></div>
 <div style="padding:0 30px 6px;font-size:12px;color:#6b7280">
-  <label style="cursor:pointer"><input type="checkbox" id="tgDesact" onchange="SHOW_DESACT=this.checked; const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Afficher les indicateurs désactivés (Distance, Climatisation)</label>
+  <label style="cursor:pointer"><input type="checkbox" id="tgDesact" onchange="SHOW_DESACT=this.checked; document.querySelectorAll('.panel').forEach(p=>p.remove()); const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Afficher les indicateurs désactivés (Distance, Climatisation)</label> <label style="cursor:pointer"><input type="checkbox" id="tgRadie" onchange="SHOW_RADIE=this.checked; document.querySelectorAll('.panel').forEach(p=>p.remove()); const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Afficher les radiés</label>
   &nbsp;|&nbsp; Actifs : <b>Nombre, Désactivé, Seuil</b> — <b>Distance &amp; Climatisation désactivés le 10/12/2026 (données conservées)</b>
 </div>
 <nav id="tabs"></nav>
@@ -231,9 +231,12 @@ function clearEdits(){ localStorage.removeItem('crmEdits'); location.reload(); }
 function exportData(){ const blob = new Blob([JSON.stringify(DATA, null, 1)], {type: 'application/json'}); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'crm-data.json'; a.click(); }
 
 const DATES = ['2025-01-01','2026-04-01','2026-07-01','2026-10-01'];
+function refreshRadies(){ RADIES.clear(); DATES.forEach(d=>DATA[d].records.forEach(r=>{ if(r.radie) RADIES.add(r.key); })); }
 const DESACT = ['Distance', 'Clim', 'Climatisation'];
 const ACTIFS = ['Nombre', 'Désactivé', 'Seuil'];
 let SHOW_DESACT = false;
+let SHOW_RADIE = false;
+const RADIES = new Set();
 const isDesact = (...vals) => {
   const s = vals.map(v => String(v == null ? '' : v)).join(' ');
   const hasDesact = DESACT.some(k => s.includes(k));
@@ -247,6 +250,7 @@ async function loadData(){
   try {
     const r = await fetch('crm-data.json', {cache: 'no-store'});
     DATA = await r.json();
+  refreshRadies();
     if (!DATA.mails) DATA.mails = [];
     applyLocalEdits();
   } catch(e) {
@@ -327,7 +331,7 @@ function makeTable(panel, headers, rows, tb){
   const renderRows = (filterFn) => {
     lastFilter = filterFn || null;
     tbody.innerHTML = '';
-    let list = rows.filter((r,i) => (!lastFilter || lastFilter(r,i)) && !(r._desact && !SHOW_DESACT));
+    let list = rows.filter((r,i) => (!lastFilter || lastFilter(r,i)) && !(r._desact && !SHOW_DESACT) && !(r._radie && !SHOW_RADIE));
     if (sortI >= 0){
       list = list.slice().sort((a,b) => {
         const x = strip(a.cells[sortI]||''), y = strip(b.cells[sortI]||'');
@@ -375,7 +379,7 @@ function renderKPI(panel, id, compact){
       esc(r.action_menee) || '-', r.suspendus ? `<span class="tag susp">${esc(r.suspendus)}</span>` : '-',
       (r.errors&&r.errors.length) ? '<span class="tag warn">'+esc(r.errors.join(' ; '))+'</span>' : '',
       (r.gaps&&r.gaps.length) ? '<span class="tag crit">'+esc(r.gaps.join(' ; '))+'</span>' : '',
-    ], _raw: JSON.stringify(r).toLowerCase(), _desact: isDesact(r.indicateur, r.valeur)}));
+    ], _raw: JSON.stringify(r).toLowerCase(), _desact: isDesact(r.indicateur, r.valeur), _radie: !!r.radie}));
     const renderRows = makeTable(panel, ['Certifié','Email','Indicateur','Type irrég.','Valeur','1ère ident.','Commentaire','Mail envoyé','Retour mail','Recevabilité','Surv. DOC','CSO','Action menée','Suspendu','⚠️ Erreurs dates','❌ Actions manquantes'], rows, tb);
     const inp = panel.querySelector('input');
     if (!last){
@@ -409,7 +413,7 @@ function render(id, panel){
   }
   if (id === 'err'){
     const rows = [];
-    DATES.forEach(d=>{ DATA[d].date_errors.forEach(e=>{ e.errors.forEach(err=>{ rows.push({cells:[DATA[d].label, `<b>${esc(e.key)}</b>`, esc(e.indicateur), e.mail_envoye?esc(e.mail_envoye):'<span class="tag crit">NON ENVOYÉ</span>', esc(e.date_retour)||'-', `<span class="${err.includes('❌')?'tag crit':'tag warn'}">${esc(err)}</span>`], _raw:(e.key+' '+e.indicateur+' '+err).toLowerCase(), _desact: isDesact(e.indicateur)});});});});
+    DATES.forEach(d=>{ DATA[d].date_errors.forEach(e=>{ e.errors.forEach(err=>{ rows.push({cells:[DATA[d].label, `<b>${esc(e.key)}</b>`, esc(e.indicateur), e.mail_envoye?esc(e.mail_envoye):'<span class="tag crit">NON ENVOYÉ</span>', esc(e.date_retour)||'-', `<span class="${err.includes('❌')?'tag crit':'tag warn'}">${esc(err)}</span>`], _raw:(e.key+' '+e.indicateur+' '+err).toLowerCase(), _desact: isDesact(e.indicateur), _radie: RADIES.has(e.key)});});});});
     const tb = toolbar(panel, ()=>{});
     const renderRows = makeTable(panel, ['Date','Certifié','Indicateur','Mail envoyé','Retour mail','Erreur'], rows, tb);
     const inp = panel.querySelector('input');
@@ -418,7 +422,7 @@ function render(id, panel){
   }
   if (id === 'gap'){
     const rows = [];
-    DATES.forEach(d=>{ DATA[d].action_gaps.forEach(g=>{ g.gaps.forEach(gap=>{ rows.push({cells:[DATA[d].label, `<b>${esc(g.key)}</b>`, esc(g.indicateur), esc(g.type), esc(g.valeur), esc(g.mail_envoye)||'-', g.date_retour?esc(g.date_retour):'<span class="tag crit">❌ PAS DE RETOUR</span>', g.suspendus?`<span class="tag susp">${esc(g.suspendus)}</span>`:'-', `<span class="${gap.includes('❌')?'tag crit':'tag warn'}">${esc(gap)}</span>`], _raw:(g.key+' '+g.indicateur+' '+gap+' '+(g.date_retour||'')).toLowerCase(), _desact: isDesact(g.indicateur, g.valeur)});});});});
+    DATES.forEach(d=>{ DATA[d].action_gaps.forEach(g=>{ g.gaps.forEach(gap=>{ rows.push({cells:[DATA[d].label, `<b>${esc(g.key)}</b>`, esc(g.indicateur), esc(g.type), esc(g.valeur), esc(g.mail_envoye)||'-', g.date_retour?esc(g.date_retour):'<span class="tag crit">❌ PAS DE RETOUR</span>', g.suspendus?`<span class="tag susp">${esc(g.suspendus)}</span>`:'-', `<span class="${gap.includes('❌')?'tag crit':'tag warn'}">${esc(gap)}</span>`], _raw:(g.key+' '+g.indicateur+' '+gap+' '+(g.date_retour||'')).toLowerCase(), _desact: isDesact(g.indicateur, g.valeur), _radie: RADIES.has(g.key)});});});});
     const tb = toolbar(panel, ()=>{});
     const renderRows = makeTable(panel, ['Date','Certifié','Indicateur','Type','Valeur','Mail envoyé','Mail reçu (retour)','Suspendu','Action manquante'], rows, tb);
     const inp = panel.querySelector('input');
@@ -427,14 +431,14 @@ function render(id, panel){
   }
   if (id === 'susp'){
     const rows = [];
-    DATES.forEach(d=>{ DATA[d].suspensions.forEach(s=>{ rows.push({cells:[DATA[d].label, `<b>${esc(s.key)}</b>`, esc(s.indicateur), esc(s.type), esc(s.valeur), esc(s.mail_envoye)||'-', s.date_retour?esc(s.date_retour):'<span class="tag crit">PAS DE RETOUR</span>', `<span class="tag susp">${esc(s.suspendus)}</span> ${esc(s.commentaire)}`], _raw:(s.key+' '+s.indicateur).toLowerCase(), _desact: isDesact(s.indicateur)});});});
+    DATES.forEach(d=>{ DATA[d].suspensions.forEach(s=>{ rows.push({cells:[DATA[d].label, `<b>${esc(s.key)}</b>`, esc(s.indicateur), esc(s.type), esc(s.valeur), esc(s.mail_envoye)||'-', s.date_retour?esc(s.date_retour):'<span class="tag crit">PAS DE RETOUR</span>', `<span class="tag susp">${esc(s.suspendus)}</span> ${esc(s.commentaire)}`], _raw:(s.key+' '+s.indicateur).toLowerCase(), _desact: isDesact(s.indicateur), _radie: RADIES.has(s.key)});});});
     if(!rows.length) panel.innerHTML = '<p style="margin:20px">Aucune suspension enregistrée.</p>';
     else { const tb = toolbar(panel, ()=>{}); const renderRows = makeTable(panel, ['Date','Certifié','Indicateur','Type','Valeur','Mail envoyé','Retour mail','Suspension / Commentaire'], rows, tb); const inp=panel.querySelector('input'); inp.oninput=()=>renderRows(r=>r._raw.includes(inp.value.toLowerCase())); }
     return;
   }
   if (id === 'recv'){
     const rows = [];
-    DATES.forEach(d=>{ DATA[d].recevability.forEach(r=>{ rows.push({cells:[DATA[d].label, `<b>${esc(r.key)}</b>`, esc(r.indicateur), r.recevabilite&&String(r.recevabilite).includes('Ok')?`<span class="tag ok">${esc(r.recevabilite)}</span>`:esc(r.recevabilite), esc(r.action_menee)||'-', esc(r.commentaire)], _raw:(r.key+' '+r.indicateur).toLowerCase(), _desact: isDesact(r.indicateur)});});});
+    DATES.forEach(d=>{ DATA[d].recevability.forEach(r=>{ rows.push({cells:[DATA[d].label, `<b>${esc(r.key)}</b>`, esc(r.indicateur), r.recevabilite&&String(r.recevabilite).includes('Ok')?`<span class="tag ok">${esc(r.recevabilite)}</span>`:esc(r.recevabilite), esc(r.action_menee)||'-', esc(r.commentaire)], _raw:(r.key+' '+r.indicateur).toLowerCase(), _desact: isDesact(r.indicateur), _radie: RADIES.has(r.key)});});});
     const tb = toolbar(panel, ()=>{});
     const renderRows = makeTable(panel, ['Date','Certifié','Indicateur','Recevabilité','Action menée','Commentaire'], rows, tb);
     const inp = panel.querySelector('input');
@@ -511,7 +515,7 @@ function render(id, panel){
             done ? '<span class="tag ok">✅ Fait</span>' : (overdue ? '<span class="tag crit">❌ EN RETARD</span>' : '<span class="tag warn">⏳ À faire</span>'),
             esc(r.action_menee)||esc(r.suspendus)||'—'
           ],
-          _raw:(r.key+' '+da.label).toLowerCase(), _desact: isDesact(r.indicateur, r.valeur),
+          _raw:(r.key+' '+da.label).toLowerCase(), _desact: isDesact(r.indicateur, r.valeur), _radie: RADIES.has(r.key),
           _over: overdue,
           _deadline: deadline,
           _cls: overdue ? 'multi3' : ''
@@ -584,7 +588,8 @@ function render(id, panel){
     DATES.forEach(d => {
       const da = DATA[d];
       da.records.forEach(r => {
-        if (!agg[r.key]) agg[r.key] = { key: r.key, email: r.email, sigs: [], mails: [], urgent: [], fait: [] };
+        if (!agg[r.key]) agg[r.key] = { key: r.key, email: r.email, sigs: [], mails: [], urgent: [], fait: [], radie: false };
+        if (r.radie) agg[r.key].radie = true;
         const a = agg[r.key];
         a.sigs.push({ date: da.label, ind: r.indicateur || '-', val: (r.valeur||'')+' '+(r.unite||''), type: r.type_irregularite, prem: r.premiere_identification, nb: !!r.is_nombre });
         if (r.is_nombre) a.urgent.push('🔴 DÉROGATOIRE >1000 DPE');
@@ -620,7 +625,7 @@ function render(id, panel){
         const card = document.createElement('div');
         card.style.cssText = 'background:#fff;border-radius:10px;margin:8px 0;box-shadow:0 1px 4px rgba(0,0,0,.08);border-left:5px solid ' + (urg ? '#C00000' : '#70AD47');
         card.innerHTML = `<div style="padding:10px 14px;cursor:pointer;font-weight:600" onclick="this.nextElementSibling.style.display=this.nextElementSibling.style.display==='none'?'block':'none'">
-          ${urg ? '🔴' : '🟢'} ${esc(a.key)} <span style="font-weight:400;color:#6b7280;font-size:12px">${esc(a.email||'')} — ${a.sigs.length} signalement(s), ${a.mails.length} mail(s) à envoyer</span>
+          ${a.radie ? '🚫' : (urg ? '🔴' : '🟢')} ${esc(a.key)}${a.radie ? ' <span class="tag crit" style="margin-left:8px">🚫 RADIÉE — dossier conservé</span>' : ''} <span style="font-weight:400;color:#6b7280;font-size:12px">${esc(a.email||'')} — ${a.sigs.length} signalement(s), ${a.mails.length} mail(s) à envoyer</span>
           ${urg ? '<span class="tag crit" style="margin-left:8px">' + a.urgent.length + ' urgente(s)</span>' : ''}
         </div>
         <div style="display:none;padding:0 14px 12px;font-size:12px">
