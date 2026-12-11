@@ -371,8 +371,8 @@ function render(id, panel){
     panel.insertAdjacentHTML('beforeend', `<p style="margin:10px 0;font-size:13px;color:#374151">Signalement ADEME : <b>${da.label}</b> · Deadline contrôle : <b>${da.deadline}</b> · Deadline justifications Nombre&gt;1000 : <b>${da.deadlineNb}</b></p>`);
     const tb = toolbar(panel, ()=>{});
     const rows = da.records.map(r=>({ cells:[
-      `<b>${esc(r.key)}</b>`, esc(r.email), esc(r.indicateur) + (isDesact(r.indicateur, r.valeur) ? ' <span class="tag" style="background:#e5e7eb;color:#6b7280">🚫 désactivé</span>' : ''), esc(r.type_irregularite), esc(r.valeur)+' '+esc(r.unite),
-      r.premiere_identification==='Oui' ? '<span class="tag info">1ère ident.</span>' : '',
+      r.premiere_identification==='Oui' ? `<b style="color:#dc2626">🔴 ${esc(r.key)}</b>` : `<b>${esc(r.key)}</b>`, esc(r.email), esc(r.indicateur) + (isDesact(r.indicateur, r.valeur) ? ' <span class="tag" style="background:#e5e7eb;color:#6b7280">🚫 désactivé</span>' : ''), esc(r.type_irregularite), esc(r.valeur)+' '+esc(r.unite),
+      r.premiere_identification==='Oui' ? '<span class="tag crit">🔴 1ère ident. OUI</span>' : '<span class="tag" style="color:#9ca3af">non</span>',
       esc(r.commentaire), r.mail_envoye ? esc(r.mail_envoye) : '<span class="tag crit">❌ NON ENVOYÉ</span>',
       esc(r.date_retour) || '-', esc(r.recevabilite) || '-', esc(r.real_surv_doc) || '-', esc(r.rdv_cso) || '-',
       esc(r.action_menee) || '-', r.suspendus ? `<span class="tag susp">${esc(r.suspendus)}</span>` : '-',
@@ -442,7 +442,7 @@ function render(id, panel){
         isDerog ? `<b style="color:#C00000">${esc(d.valeur)} ${esc(d.unite)}</b> &gt; 1000` : esc(d.valeur)+' '+esc(d.unite),
         esc(d.seuil),
         isDerog ? '<span class="tag crit">🔴 DÉROGATOIRE &gt;1000</span>' : '<span class="tag info">CLASSIQUE</span>',
-        d.premiere_identification==='Oui' ? '<span class="tag ok">🆕 OUI</span>' : '<span class="tag warn">NON</span>',
+        d.premiere_identification==='Oui' ? '<span class="tag crit">🔴🆕 1ère ident. OUI</span>' : '<span class="tag warn">NON</span>',
         d.mail_anterieur ? '<span class="tag warn">⚠️ ' + esc(d.hist_mails.join(' ; ')) + '</span>' : '<span class="tag ok">non</span>',
         esc(d.objet),
         `<details><summary>📄 Voir le brouillon</summary><pre style="white-space:pre-wrap;background:#f6f8fa;padding:10px;border-radius:6px;font-size:11px">${esc(d.corps)}</pre></details>`
