@@ -78,7 +78,7 @@ function applyLocalEdits(){
   const norm = s => String(s || '').toUpperCase().replace(/\s+/g, ' ').trim();
   edits.forEach(e => {
     const ek = norm(e.key);
-    DATES.forEach(d => DATA[d].records.forEach(r => { if (norm(r.key) === ek) { r[e.field] = e.value; if (e.date) r[e.field + '_date'] = e.date; if (e.file) { r['fichier_retour'] = e.file.name; r['fichier_retour_data'] = e.file.data; r['fichier_retour_size'] = e.file.size; } } }));
+    DATES.forEach(d => DATA[d].records.forEach(r => { if (norm(r.key) === ek) { r[e.field] = e.value; if (e.date) r[e.field + '_date'] = e.date; if (e.file) { const fn='fichier_'+e.field; r[fn]=e.file.name; r[fn+'_data']=e.file.data; r[fn+'_size']=e.file.size; if (e.field==='date_retour'){ r['fichier_retour']=e.file.name; r['fichier_retour_data']=e.file.data; r['fichier_retour_size']=e.file.size; } } } }));
     DATA.mails.forEach(m => { if (norm(m.key) === ek) m[e.field] = e.value; });
     if (e.field === 'mail_envoye') DATA.mails = DATA.mails.filter(m => norm(m.key) !== ek);
   });
@@ -99,7 +99,9 @@ function prefillForm(){
   set('c_date_retour', cur.fichier_retour || '');
   const fi = document.getElementById('fFileInfo'); if (fi) fi.textContent = cur.fichier_retour ? '📎 fichier joint: ' + cur.fichier_retour + (cur.fichier_retour_size ? ' (' + (cur.fichier_retour_size/1024).toFixed(0) + ' Ko)' : '') : '';
   set('f_real_surv_doc', cur.real_surv_doc || '');
-  set('f_rdv_cso', cur.rdv_cso || '');
+  set('c_real_surv_doc', cur.real_surv_doc && cur.fichier_real_surv_doc ? '' : (cur.real_surv_doc || ''));
+  set('c_rdv_cso', cur.rdv_cso && cur.fichier_rdv_cso ? '' : (cur.rdv_cso || ''));
+  ['real_surv_doc','rdv_cso','suspendus','action_menee','recevabilite'].forEach(fd => { const el = document.getElementById('fFileInfo_'+fd); if (el) el.textContent = cur['fichier_'+fd] ? '📎 fichier joint: ' + cur['fichier_'+fd] + (cur['fichier_'+fd+'_size'] ? ' (' + (cur['fichier_'+fd+'_size']/1024).toFixed(0) + ' Ko)' : '') : ''; });
   set('f_suspendus', cur.suspendus || '');
   set('f_suspendus_d', cur.suspendus_date || '');
   set('f_action_menee', cur.action_menee || '');
@@ -133,7 +135,9 @@ function prefillForm(){
   set('c_date_retour', cur.fichier_retour || '');
   const fi = document.getElementById('fFileInfo'); if (fi) fi.textContent = cur.fichier_retour ? '📎 fichier joint: ' + cur.fichier_retour + (cur.fichier_retour_size ? ' (' + (cur.fichier_retour_size/1024).toFixed(0) + ' Ko)' : '') : '';
   set('f_real_surv_doc', cur.real_surv_doc || '');
-  set('f_rdv_cso', cur.rdv_cso || '');
+  set('c_real_surv_doc', cur.real_surv_doc && cur.fichier_real_surv_doc ? '' : (cur.real_surv_doc || ''));
+  set('c_rdv_cso', cur.rdv_cso && cur.fichier_rdv_cso ? '' : (cur.rdv_cso || ''));
+  ['real_surv_doc','rdv_cso','suspendus','action_menee','recevabilite'].forEach(fd => { const el = document.getElementById('fFileInfo_'+fd); if (el) el.textContent = cur['fichier_'+fd] ? '📎 fichier joint: ' + cur['fichier_'+fd] + (cur['fichier_'+fd+'_size'] ? ' (' + (cur['fichier_'+fd+'_size']/1024).toFixed(0) + ' Ko)' : '') : ''; });
   set('f_suspendus', cur.suspendus || '');
   set('f_suspendus_d', cur.suspendus_date || '');
   set('f_action_menee', cur.action_menee || '');
@@ -158,28 +162,32 @@ async function saveAllAsync(){
   const key = resolveKey(document.getElementById('fKey').value);
   const com = document.getElementById('fCom').value.trim();
   const pairs = [
-    ['mail_envoye', 'f_mail_envoye', null],
-    ['date_retour', 'f_date_retour', 'c_date_retour'],
-    ['real_surv_doc', 'f_real_surv_doc', null],
-    ['rdv_cso', 'f_rdv_cso', null],
-    ['suspendus', 'f_suspendus_d', 'f_suspendus'],
-    ['action_menee', 'f_action_menee_d', 'f_action_menee'],
-    ['recevabilite', 'f_recevabilite_d', 'f_recevabilite'],
+    ['mail_envoye', 'f_mail_envoye', null, null],
+    ['date_retour', 'f_date_retour', 'c_date_retour', 'fFile'],
+    ['real_surv_doc', 'f_real_surv_doc', 'c_real_surv_doc', 'fFile_real_surv_doc'],
+    ['rdv_cso', 'f_rdv_cso', 'c_rdv_cso', 'fFile_rdv_cso'],
+    ['suspendus', 'f_suspendus_d', 'f_suspendus', 'fFile_suspendus'],
+    ['action_menee', 'f_action_menee_d', 'f_action_menee', 'fFile_action_menee'],
+    ['recevabilite', 'f_recevabilite_d', 'f_recevabilite', 'fFile_recevabilite'],
   ];
   let n = 0;
-  const fileInput = document.getElementById('fFile');
-  let fileMeta = null;
-  if (fileInput && fileInput.files && fileInput.files[0]) {
-    const f = fileInput.files[0];
-    if (f.size > 1500000) { document.getElementById('saisieMsg').innerHTML = '<span class="tag crit">⚠️ Fichier trop gros (' + (f.size/1048576).toFixed(1) + ' Mo > 1,5 Mo) : poussez-le plutôt par git dans crm-kpi-dpe/fichiers/</span>'; return; }
-    fileMeta = { name: f.name, size: f.size, type: f.type };
-  }
-  const readFile = fileMeta ? new Promise(res => { const rd = new FileReader(); rd.onload = () => { fileMeta.data = rd.result; res(); }; rd.readAsDataURL(fileInput.files[0]); }) : Promise.resolve();
-  return readFile.then(() => {
-  pairs.forEach(([field, dateId, txtId]) => {
+  const metas = {};
+  const readOne = (fileId) => new Promise(res => {
+    const inp = document.getElementById(fileId);
+    if (!inp || !inp.files || !inp.files[0]) return res();
+    const f = inp.files[0];
+    if (f.size > 1500000) { document.getElementById('saisieMsg').innerHTML = '<span class="tag crit">⚠️ Fichier trop gros (' + (f.size/1048576).toFixed(1) + ' Mo > 1,5 Mo) : poussez-le plutôt par git dans crm-kpi-dpe/fichiers/</span>'; res('ERR'); return; }
+    const rd = new FileReader();
+    rd.onload = () => { metas[fileId] = { name: f.name, size: f.size, type: f.type, data: rd.result }; res(); };
+    rd.readAsDataURL(f);
+  });
+  const reads = pairs.map(p => p[3]).filter(Boolean).map(readOne);
+  return Promise.all(reads).then((rs) => {
+  if (rs.includes('ERR')) return;
+  pairs.forEach(([field, dateId, txtId, fileId]) => {
     const dv = document.getElementById(dateId).value.trim();
     const tv = txtId ? document.getElementById(txtId).value.trim() : '';
-    let fileForThis = (field === 'date_retour') ? fileMeta : null;
+    let fileForThis = fileId ? metas[fileId] : null;
     if (!dv && !tv && !fileForThis) return;
     let value = tv || dv || (fileForThis ? fileForThis.name : '');
     if (dv && (tv || fileForThis)) value = (tv || fileForThis.name) + ' (le ' + dv + ')';
@@ -193,7 +201,7 @@ async function saveAllAsync(){
   });
   if (!n) { document.getElementById('saisieMsg').innerHTML = '<span class="tag crit">Rien à enregistrer</span>'; return; }
   applyLocalEdits();
-  document.getElementById('saisieMsg').innerHTML = '<span class="tag ok">✅ ' + n + ' champ(s) enregistré(s) pour ' + esc(key) + (fileMeta ? ' 📎 ' + esc(fileMeta.name) : '') + '</span>';
+  document.getElementById('saisieMsg').innerHTML = '<span class="tag ok">✅ ' + n + ' champ(s) enregistré(s) pour ' + esc(key) + (Object.keys(metas).length ? ' 📎 ' + Object.values(metas).map(m=>m.name).join(', ') : '') + '</span>';
   renderEdits(document.getElementById('p-saisie'));
   const a = document.querySelector('nav button.active'); if (a) a.onclick();
   });
@@ -375,8 +383,8 @@ function renderKPI(panel, id, compact){
       r.premiere_identification==='Oui' ? `<b style="color:#dc2626">🔴 ${esc(r.key)}</b>` : `<b>${esc(r.key)}</b>`, esc(r.email), esc(r.indicateur) + (isDesact(r.indicateur, r.valeur) ? ' <span class="tag" style="background:#e5e7eb;color:#6b7280">🚫 désactivé</span>' : ''), esc(r.type_irregularite), esc(r.valeur)+' '+esc(r.unite),
       r.premiere_identification==='Oui' ? '<span class="tag crit">🔴 1ère ident. OUI</span>' : '<span class="tag" style="color:#9ca3af">non</span>',
       esc(r.commentaire), r.mail_envoye ? esc(r.mail_envoye) : '<span class="tag crit">❌ NON ENVOYÉ</span>',
-      esc(r.date_retour) || '-', esc(r.recevabilite) || '-', esc(r.real_surv_doc) || '-', esc(r.rdv_cso) || '-',
-      esc(r.action_menee) || '-', r.suspendus ? `<span class="tag susp">${esc(r.suspendus)}</span>` : '-',
+      (esc(r.date_retour) || '-') + (r.fichier_retour ? ' 📎' : ''), (esc(r.recevabilite) || '-') + (r['fichier_recevabilite'] ? ' 📎' : ''), (esc(r.real_surv_doc) || '-') + (r['fichier_real_surv_doc'] ? ' 📎' : ''), (esc(r.rdv_cso) || '-') + (r['fichier_rdv_cso'] ? ' 📎' : ''),
+      (esc(r.action_menee) || '-') + (r['fichier_action_menee'] ? ' 📎' : ''), r.suspendus ? `<span class="tag susp">${esc(r.suspendus)}</span>` + (r['fichier_suspendus'] ? ' 📎' : '') : '-',
       (r.errors&&r.errors.length) ? '<span class="tag warn">'+esc(r.errors.join(' ; '))+'</span>' : '',
       (r.gaps&&r.gaps.length) ? '<span class="tag crit">'+esc(r.gaps.join(' ; '))+'</span>' : '',
     ], _raw: JSON.stringify(r).toLowerCase(), _desact: isDesact(r.indicateur, r.valeur), _radie: !!r.radie}));
@@ -552,11 +560,11 @@ function render(id, panel){
           <tbody>
             <tr><td>📧 Départ mail (mail_envoye)</td><td><input type="text" id="f_mail_envoye" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td>-</td></tr>
             <tr><td>📨 Retour mail (date_retour)</td><td><input type="text" id="f_date_retour" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="c_date_retour" placeholder="texte retour" style="padding:5px;width:160px"><br><input type="file" id="fFile" style="font-size:11px;max-width:220px;margin-top:3px" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg,.txt,.eml,.msg"><div id="fFileInfo" style="font-size:10px;color:#6b7280"></div></td></tr>
-            <tr><td>📄 Surveillance DOC (real_surv_doc)</td><td><input type="text" id="f_real_surv_doc" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td>-</td></tr>
-            <tr><td>🏠 CSO (rdv_cso)</td><td><input type="text" id="f_rdv_cso" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td>-</td></tr>
-            <tr><td>🚫 Suspension (suspendus)</td><td><input type="text" id="f_suspendus_d" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="f_suspendus" placeholder="motif" style="padding:5px;width:200px"></td></tr>
-            <tr><td>⚙️ Action menée (action_menee)</td><td><input type="text" id="f_action_menee_d" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="f_action_menee" placeholder="texte" style="padding:5px;width:200px"></td></tr>
-            <tr><td>✅ Recevabilité (recevabilite)</td><td><input type="text" id="f_recevabilite_d" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="f_recevabilite" placeholder="Ok / À prévoir..." style="padding:5px;width:200px"></td></tr>
+            <tr><td>📄 Surveillance DOC (real_surv_doc)</td><td><input type="text" id="f_real_surv_doc" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="c_real_surv_doc" placeholder="texte" style="padding:5px;width:160px"><br><input type="file" id="fFile_real_surv_doc" style="font-size:11px;max-width:220px;margin-top:3px" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg,.txt,.eml,.msg"><div id="fFileInfo_real_surv_doc" style="font-size:10px;color:#6b7280"></div></td></tr>
+            <tr><td>🏠 CSO (rdv_cso)</td><td><input type="text" id="f_rdv_cso" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="c_rdv_cso" placeholder="texte" style="padding:5px;width:160px"><br><input type="file" id="fFile_rdv_cso" style="font-size:11px;max-width:220px;margin-top:3px" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg,.txt,.eml,.msg"><div id="fFileInfo_rdv_cso" style="font-size:10px;color:#6b7280"></div></td></tr>
+            <tr><td>🚫 Suspension (suspendus)</td><td><input type="text" id="f_suspendus_d" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="f_suspendus" placeholder="motif" style="padding:5px;width:200px"><br><input type="file" id="fFile_suspendus" style="font-size:11px;max-width:220px;margin-top:3px" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg,.txt,.eml,.msg"><div id="fFileInfo_suspendus" style="font-size:10px;color:#6b7280"></div></td></tr>
+            <tr><td>⚙️ Action menée (action_menee)</td><td><input type="text" id="f_action_menee_d" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="f_action_menee" placeholder="texte" style="padding:5px;width:200px"><br><input type="file" id="fFile_action_menee" style="font-size:11px;max-width:220px;margin-top:3px" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg,.txt,.eml,.msg"><div id="fFileInfo_action_menee" style="font-size:10px;color:#6b7280"></div></td></tr>
+            <tr><td>✅ Recevabilité (recevabilite)</td><td><input type="text" id="f_recevabilite_d" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="f_recevabilite" placeholder="Ok / À prévoir..." style="padding:5px;width:200px"><br><input type="file" id="fFile_recevabilite" style="font-size:11px;max-width:220px;margin-top:3px" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg,.txt,.eml,.msg"><div id="fFileInfo_recevabilite" style="font-size:10px;color:#6b7280"></div></td></tr>
           </tbody>
         </table>
         <label style="font-size:12px;display:block;margin-top:8px">Commentaire général<br><input id="fCom" type="text" style="padding:6px;width:100%"></label>
@@ -600,7 +608,7 @@ function render(id, panel){
           const dl = r.is_nombre ? new Date(mailD.getTime()+14*86400000) : new Date(sig.getTime()+30*86400000);
           const done = !!(r.date_retour || r.suspendus || r.action_menee || r.real_surv_doc || r.rdv_cso);
           if (!done && TODAY > dl) a.urgent.push('❌ EN RETARD (deadline ' + dl.toLocaleDateString('fr-FR') + ')');
-          a.fait.push('📧 mail ' + r.mail_envoye + (r.date_retour ? ' → retour ' + r.date_retour + (r.fichier_retour ? ' 📎 ' + r.fichier_retour : '') : ' → pas de retour') + (r.action_menee ? ' | action: ' + r.action_menee : ''));
+          a.fait.push('📧 mail ' + r.mail_envoye + (r.date_retour ? ' → retour ' + r.date_retour + (r.fichier_retour ? ' 📎 ' + r.fichier_retour : '') : ' → pas de retour') + (r.action_menee ? ' | action: ' + r.action_menee : '') + ['real_surv_doc','rdv_cso','suspendus','action_menee','recevabilite'].filter(fd => r['fichier_'+fd]).map(fd => ' | 📎 ' + fd + ': ' + r['fichier_'+fd]).join(''));
         }
       });
     });
