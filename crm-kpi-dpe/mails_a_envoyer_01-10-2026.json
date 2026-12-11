@@ -1,8 +1,8 @@
 [
   {
+    "key": "ADAM Aurelien",
     "nom": "ADAM",
     "prenom": "Aurelien",
-    "key": "ADAM Aurelien",
     "email": "diagargonne@gmail.com",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -11,12 +11,16 @@
     "seuil": "22.52",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/04/2026→envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "ALLOUL David",
     "nom": "ALLOUL",
     "prenom": "David",
-    "key": "ALLOUL David",
     "email": "",
     "indicateur": "Nombre",
     "type_irregularite": "Probable",
@@ -25,12 +29,13 @@
     "seuil": "695.5",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "AMLAL Yassine",
     "nom": "AMLAL",
     "prenom": "Yassine",
-    "key": "AMLAL Yassine",
     "email": "yassine.amlal@hotmail.fr",
     "indicateur": "Nombre",
     "type_irregularite": "Probable",
@@ -39,12 +44,17 @@
     "seuil": "695.5",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "BADIENGUILA NDAMBA Paja Rich Djof",
     "nom": "BADIENGUILA NDAMBA",
     "prenom": "Paja Rich Djof",
-    "key": "BADIENGUILA NDAMBA Paja Rich Djof",
     "email": "contact@badis-expertise.com",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -53,12 +63,18 @@
     "seuil": "22.52",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "BARBIER Anthony",
     "nom": "BARBIER",
     "prenom": "Anthony",
-    "key": "BARBIER Anthony",
     "email": "barbier.anthony2@gmail.com",
     "indicateur": "Désactivé",
     "type_irregularite": "Très probable",
@@ -67,12 +83,17 @@
     "seuil": "28.16",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "BARRERE Rémi",
     "nom": "Barrere",
     "prenom": "Rémi",
-    "key": "BARRERE Rémi",
     "email": "remibarrrere@gmail.com",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -81,12 +102,17 @@
     "seuil": "22.52",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "BERDAH Nathane",
     "nom": "Berdah",
     "prenom": "Nathane",
-    "key": "BERDAH Nathane",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -95,12 +121,13 @@
     "seuil": "22.52",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "BOURREE Laurie",
     "nom": "BOURREE",
     "prenom": "Laurie",
-    "key": "BOURREE Laurie",
     "email": "l.bourree@orne-expertise.fr",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -109,12 +136,17 @@
     "seuil": "22.52",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "BOUSCARLE Adrien",
     "nom": "BOUSCARLE",
     "prenom": "Adrien",
-    "key": "BOUSCARLE Adrien",
     "email": "bouscarle.adrien@gmail.com",
     "indicateur": "Nombre",
     "type_irregularite": "Très probable",
@@ -123,12 +155,16 @@
     "seuil": "854.4",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/04/2026→envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "BROUILLARD-WAII Alexandre",
     "nom": "BROUILLARD-WAII",
     "prenom": "Alexandre",
-    "key": "BROUILLARD-WAII Alexandre",
     "email": "",
     "indicateur": "Nombre",
     "type_irregularite": "Probable",
@@ -137,12 +173,13 @@
     "seuil": "695.5",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "BUECHELER JEAN-MICHEL",
     "nom": "BUECHELER",
     "prenom": "JEAN-MICHEL",
-    "key": "BUECHELER JEAN-MICHEL",
     "email": "",
     "indicateur": "Seuil",
     "type_irregularite": "Probable",
@@ -151,12 +188,13 @@
     "seuil": "15.09",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "BUSUIOC OCTAVIAN",
     "nom": "BUSUIOC",
     "prenom": "OCTAVIAN",
-    "key": "BUSUIOC OCTAVIAN",
     "email": "",
     "indicateur": "Seuil",
     "type_irregularite": "Très probable",
@@ -165,12 +203,15 @@
     "seuil": "17.55",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/07/2026→envoyé"
+    ]
   },
   {
+    "key": "CAILLY Romuald",
     "nom": "Cailly",
     "prenom": "Romuald",
-    "key": "CAILLY Romuald",
     "email": "",
     "indicateur": "Seuil",
     "type_irregularite": "Très probable",
@@ -179,12 +220,13 @@
     "seuil": "17.55",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "CAULIER Pierre",
     "nom": "CAULIER",
     "prenom": "Pierre",
-    "key": "CAULIER Pierre",
     "email": "",
     "indicateur": "Nombre",
     "type_irregularite": "Probable",
@@ -193,12 +235,15 @@
     "seuil": "695.5",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/07/2026→envoyé"
+    ]
   },
   {
+    "key": "CHAOUAT David",
     "nom": "CHAOUAT",
     "prenom": "David",
-    "key": "CHAOUAT David",
     "email": "diagpot@gmail.com",
     "indicateur": "Nombre",
     "type_irregularite": "Très probable",
@@ -207,12 +252,16 @@
     "seuil": "854.4",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/04/2026→envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "CHARTIER UGO",
     "nom": "CHARTIER",
     "prenom": "UGO",
-    "key": "CHARTIER UGO",
     "email": "u.chartier@diagtis.com",
     "indicateur": "Désactivé",
     "type_irregularite": "Très probable",
@@ -221,12 +270,17 @@
     "seuil": "28.16",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "CHEMROUKI Rachid",
     "nom": "CHEMROUKI",
     "prenom": "Rachid",
-    "key": "CHEMROUKI Rachid",
     "email": "",
     "indicateur": "Seuil",
     "type_irregularite": "Probable",
@@ -235,12 +289,13 @@
     "seuil": "15.09",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "COURBET Elise",
     "nom": "COURBET",
     "prenom": "Elise",
-    "key": "COURBET Elise",
     "email": "grenoble@activexpertise.fr",
     "indicateur": "Nombre",
     "type_irregularite": "Probable",
@@ -249,12 +304,17 @@
     "seuil": "695.5",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "CRÉDIT Jérôme",
     "nom": "Crédit",
     "prenom": "Jérôme",
-    "key": "CRÉDIT Jérôme",
     "email": "jerome.credit@yahoo.fr",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -263,12 +323,17 @@
     "seuil": "22.52",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "DARNAUD Benoît",
     "nom": "DARNAUD",
     "prenom": "Benoît",
-    "key": "DARNAUD Benoît",
     "email": "benoitdarnaud@orange.fr",
     "indicateur": "Nombre",
     "type_irregularite": "Probable",
@@ -277,12 +342,17 @@
     "seuil": "695.5",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "DESLOGE Thierry",
     "nom": "DESLOGE",
     "prenom": "Thierry",
-    "key": "DESLOGE Thierry",
     "email": "thierry.desloge@gmail.com",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -291,12 +361,16 @@
     "seuil": "22.52",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/04/2026→envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "DEVARENNES Victor",
     "nom": "Devarennes",
     "prenom": "Victor",
-    "key": "DEVARENNES Victor",
     "email": "",
     "indicateur": "Seuil",
     "type_irregularite": "Probable",
@@ -305,12 +379,13 @@
     "seuil": "15.09",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "DIALLO Soulayemane",
     "nom": "DIALLO",
     "prenom": "Soulayemane",
-    "key": "DIALLO Soulayemane",
     "email": "soulayemane.diallo@ac-environnement.com",
     "indicateur": "Nombre",
     "type_irregularite": "Très probable",
@@ -319,12 +394,18 @@
     "seuil": "854.4",
     "premiere_identification": "Oui",
     "commentaire": "Certification suspendue suite à précédent KPI",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→envoyé",
+      "01/07/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "DIALLO Soulayemane",
     "nom": "DIALLO",
     "prenom": "Soulayemane",
-    "key": "DIALLO Soulayemane",
     "email": "soulayemane.diallo@ac-environnement.com",
     "indicateur": "Désactivé",
     "type_irregularite": "Très probable",
@@ -333,12 +414,18 @@
     "seuil": "28.16",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→envoyé",
+      "01/07/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "DIB Alexandre",
     "nom": "DIB",
     "prenom": "Alexandre",
-    "key": "DIB Alexandre",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Très probable",
@@ -347,12 +434,15 @@
     "seuil": "28.16",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/07/2026→envoyé"
+    ]
   },
   {
+    "key": "DOMANGE Thomas",
     "nom": "DOMANGE",
     "prenom": "Thomas",
-    "key": "DOMANGE Thomas",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Très probable",
@@ -361,12 +451,13 @@
     "seuil": "28.16",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "DUFAU Laurence",
     "nom": "DUFAU",
     "prenom": "Laurence",
-    "key": "DUFAU Laurence",
     "email": "",
     "indicateur": "Seuil",
     "type_irregularite": "Très probable",
@@ -375,12 +466,13 @@
     "seuil": "17.55",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "DUGUET Maylis",
     "nom": "DUGUET",
     "prenom": "Maylis",
-    "key": "DUGUET Maylis",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -389,12 +481,13 @@
     "seuil": "22.52",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "DURAND Julien",
     "nom": "Durand",
     "prenom": "Julien",
-    "key": "DURAND Julien",
     "email": "",
     "indicateur": "Nombre",
     "type_irregularite": "Très probable",
@@ -403,12 +496,15 @@
     "seuil": "854.4",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/07/2026→envoyé"
+    ]
   },
   {
+    "key": "ECH CHANNAOUI Zakaria",
     "nom": "ECH CHANNAOUI",
     "prenom": "Zakaria",
-    "key": "ECH CHANNAOUI Zakaria",
     "email": "",
     "indicateur": "Seuil",
     "type_irregularite": "Probable",
@@ -417,12 +513,13 @@
     "seuil": "15.09",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "FAVIER Michel",
     "nom": "FAVIER",
     "prenom": "Michel",
-    "key": "FAVIER Michel",
     "email": "favier77@gmail.com",
     "indicateur": "Nombre",
     "type_irregularite": "Probable",
@@ -431,12 +528,17 @@
     "seuil": "695.5",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "FERNANDES Alexandre",
     "nom": "Fernandes",
     "prenom": "Alexandre",
-    "key": "FERNANDES Alexandre",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -445,12 +547,15 @@
     "seuil": "22.52",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/07/2026→envoyé"
+    ]
   },
   {
+    "key": "FERNANDES Carlos",
     "nom": "FERNANDES",
     "prenom": "Carlos",
-    "key": "FERNANDES Carlos",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -459,12 +564,15 @@
     "seuil": "22.52",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/07/2026→envoyé"
+    ]
   },
   {
+    "key": "GARDON Gérald",
     "nom": "GARDON",
     "prenom": "Gérald",
-    "key": "GARDON Gérald",
     "email": "gepok@hotmail.fr",
     "indicateur": "Nombre",
     "type_irregularite": "Probable",
@@ -473,12 +581,16 @@
     "seuil": "695.5",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/04/2026→envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "GOUGE PATRIC",
     "nom": "GOUGE",
     "prenom": "PATRIC",
-    "key": "GOUGE PATRIC",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -487,12 +599,13 @@
     "seuil": "22.52",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "GRANAT Simon",
     "nom": "GRANAT",
     "prenom": "Simon",
-    "key": "GRANAT Simon",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Très probable",
@@ -501,12 +614,13 @@
     "seuil": "28.16",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "GRENERON Matthieu",
     "nom": "Greneron",
     "prenom": "Matthieu",
-    "key": "GRENERON Matthieu",
     "email": "matthieu.greneron@gmail.com",
     "indicateur": "Nombre",
     "type_irregularite": "Probable",
@@ -515,12 +629,17 @@
     "seuil": "695.5",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→envoyé"
+    ]
   },
   {
+    "key": "GUITTEAUD Slenny",
     "nom": "GUITTEAUD",
     "prenom": "Slenny",
-    "key": "GUITTEAUD Slenny",
     "email": "slenny.gt@orange.fr",
     "indicateur": "Désactivé",
     "type_irregularite": "Très probable",
@@ -529,12 +648,17 @@
     "seuil": "28.16",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "HEUCQ Jérémy",
     "nom": "Heucq",
     "prenom": "Jérémy",
-    "key": "HEUCQ Jérémy",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Très probable",
@@ -543,12 +667,13 @@
     "seuil": "28.16",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "HUANG Chu",
     "nom": "HUANG",
     "prenom": "Chu",
-    "key": "HUANG Chu",
     "email": "",
     "indicateur": "Nombre",
     "type_irregularite": "Probable",
@@ -557,12 +682,13 @@
     "seuil": "695.5",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "IBRY Fabien",
     "nom": "IBRY",
     "prenom": "Fabien",
-    "key": "IBRY Fabien",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -571,12 +697,13 @@
     "seuil": "22.52",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "JAMAL Ayoub",
     "nom": "JAMAL",
     "prenom": "Ayoub",
-    "key": "JAMAL Ayoub",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -585,12 +712,15 @@
     "seuil": "22.52",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/07/2026→envoyé"
+    ]
   },
   {
+    "key": "JAVAUX Alexis",
     "nom": "JAVAUX",
     "prenom": "Alexis",
-    "key": "JAVAUX Alexis",
     "email": "alexis.javaux@gmail.com",
     "indicateur": "Nombre",
     "type_irregularite": "Probable",
@@ -599,12 +729,17 @@
     "seuil": "695.5",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "JOLY Edouard",
     "nom": "JOLY",
     "prenom": "Edouard",
-    "key": "JOLY Edouard",
     "email": "edouard@qualice-diagnostics.fr",
     "indicateur": "Désactivé",
     "type_irregularite": "Très probable",
@@ -613,12 +748,16 @@
     "seuil": "28.16",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/04/2026→envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "JOORIS Valentin",
     "nom": "JOORIS",
     "prenom": "Valentin",
-    "key": "JOORIS Valentin",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -627,12 +766,13 @@
     "seuil": "22.52",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "JOSIERE laurent",
     "nom": "josiere",
     "prenom": "laurent",
-    "key": "JOSIERE laurent",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -641,12 +781,15 @@
     "seuil": "22.52",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/07/2026→envoyé"
+    ]
   },
   {
+    "key": "KOWALSKI Frédéric",
     "nom": "KOWALSKI",
     "prenom": "Frédéric",
-    "key": "KOWALSKI Frédéric",
     "email": "fc.kow@laposte.net",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -655,12 +798,15 @@
     "seuil": "22.52",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé"
+    ]
   },
   {
+    "key": "LAMARQUE Jean-Christophe",
     "nom": "LAMARQUE",
     "prenom": "Jean-Christophe",
-    "key": "LAMARQUE Jean-Christophe",
     "email": "",
     "indicateur": "Seuil",
     "type_irregularite": "Probable",
@@ -669,12 +815,13 @@
     "seuil": "15.09",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "LAULERGUE ERIC",
     "nom": "LAULERGUE",
     "prenom": "ERIC",
-    "key": "LAULERGUE ERIC",
     "email": "contact@audit-dpe.immo",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -683,12 +830,17 @@
     "seuil": "22.52",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "LELOUP Vincent",
     "nom": "LELOUP",
     "prenom": "Vincent",
-    "key": "LELOUP Vincent",
     "email": "",
     "indicateur": "Nombre",
     "type_irregularite": "Probable",
@@ -697,12 +849,15 @@
     "seuil": "695.5",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/07/2026→envoyé"
+    ]
   },
   {
+    "key": "LETARD Sylvain",
     "nom": "LETARD",
     "prenom": "Sylvain",
-    "key": "LETARD Sylvain",
     "email": "s.letard64@gmail.com",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -711,12 +866,15 @@
     "seuil": "22.52",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé"
+    ]
   },
   {
+    "key": "MACKIE Andréa",
     "nom": "MACKIE",
     "prenom": "Andréa",
-    "key": "MACKIE Andréa",
     "email": "",
     "indicateur": "Nombre",
     "type_irregularite": "Probable",
@@ -725,12 +883,13 @@
     "seuil": "695.5",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "MARTIN Antoine",
     "nom": "MARTIN",
     "prenom": "Antoine",
-    "key": "MARTIN Antoine",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -739,12 +898,13 @@
     "seuil": "22.52",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "MBOMA Yannick",
     "nom": "MBOMA",
     "prenom": "Yannick",
-    "key": "MBOMA Yannick",
     "email": "contact@homy-diagnostic.fr",
     "indicateur": "Nombre",
     "type_irregularite": "Probable",
@@ -753,12 +913,17 @@
     "seuil": "695.5",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "MINEL JEROME",
     "nom": "MINEL",
     "prenom": "JEROME",
-    "key": "MINEL JEROME",
     "email": "minel.jerome@orange.fr",
     "indicateur": "Désactivé",
     "type_irregularite": "Très probable",
@@ -767,12 +932,18 @@
     "seuil": "28.16",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "MONTEIRO Alexis",
     "nom": "MONTEIRO",
     "prenom": "Alexis",
-    "key": "MONTEIRO Alexis",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Très probable",
@@ -781,12 +952,16 @@
     "seuil": "28.16",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/07/2026→envoyé",
+      "01/07/2026→envoyé"
+    ]
   },
   {
+    "key": "MOUNIR Karim",
     "nom": "MOUNIR",
     "prenom": "Karim",
-    "key": "MOUNIR Karim",
     "email": "karim1003@hotmail.fr",
     "indicateur": "Nombre",
     "type_irregularite": "Probable",
@@ -795,12 +970,17 @@
     "seuil": "695.5",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "NEGGAZ Omar",
     "nom": "NEGGAZ",
     "prenom": "Omar",
-    "key": "NEGGAZ Omar",
     "email": "",
     "indicateur": "Seuil",
     "type_irregularite": "Très probable",
@@ -809,12 +989,13 @@
     "seuil": "17.55",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "NIESCHALK Jean-Christophe",
     "nom": "NIESCHALK",
     "prenom": "Jean-Christophe",
-    "key": "NIESCHALK Jean-Christophe",
     "email": "espacerelaxeau@gmail.com",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -823,12 +1004,16 @@
     "seuil": "22.52",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/04/2026→envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "NIGGEMANN Alexandre",
     "nom": "NIGGEMANN",
     "prenom": "Alexandre",
-    "key": "NIGGEMANN Alexandre",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -837,12 +1022,13 @@
     "seuil": "22.52",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "NOEL Olivier",
     "nom": "NOEL",
     "prenom": "Olivier",
-    "key": "NOEL Olivier",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Très probable",
@@ -851,12 +1037,13 @@
     "seuil": "28.16",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "NZE Jorris",
     "nom": "NZE",
     "prenom": "Jorris",
-    "key": "NZE Jorris",
     "email": "joris.nze@gmail.com",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -865,12 +1052,17 @@
     "seuil": "22.52",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "ORTEGA Raphaël",
     "nom": "ORTEGA",
     "prenom": "Raphaël",
-    "key": "ORTEGA Raphaël",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -879,12 +1071,13 @@
     "seuil": "22.52",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "PARRA Sébastien",
     "nom": "Parra",
     "prenom": "Sébastien",
-    "key": "PARRA Sébastien",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -893,12 +1086,13 @@
     "seuil": "22.52",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "PELEMAN Camille",
     "nom": "PELEMAN",
     "prenom": "Camille",
-    "key": "PELEMAN Camille",
     "email": "camille@deaimmo.fr",
     "indicateur": "Nombre",
     "type_irregularite": "Probable",
@@ -907,12 +1101,17 @@
     "seuil": "695.5",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "PERRIER Bertrand",
     "nom": "PERRIER",
     "prenom": "Bertrand",
-    "key": "PERRIER Bertrand",
     "email": "",
     "indicateur": "Seuil",
     "type_irregularite": "Probable",
@@ -921,12 +1120,15 @@
     "seuil": "15.09",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/07/2026→envoyé"
+    ]
   },
   {
+    "key": "PETTIER JEAN-GAEL",
     "nom": "PETTIER",
     "prenom": "JEAN-GAEL",
-    "key": "PETTIER JEAN-GAEL",
     "email": "jg.pettier@activexpertise.fr",
     "indicateur": "Nombre",
     "type_irregularite": "Probable",
@@ -935,12 +1137,17 @@
     "seuil": "695.5",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "PIERSON Guillaume",
     "nom": "PIERSON",
     "prenom": "Guillaume",
-    "key": "PIERSON Guillaume",
     "email": "g.pierson@activexpertise.fr",
     "indicateur": "Nombre",
     "type_irregularite": "Probable",
@@ -949,12 +1156,17 @@
     "seuil": "695.5",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "POITEVIN Sophie",
     "nom": "POITEVIN",
     "prenom": "Sophie",
-    "key": "POITEVIN Sophie",
     "email": "spo@ld2i.com",
     "indicateur": "Nombre",
     "type_irregularite": "Très probable",
@@ -963,12 +1175,17 @@
     "seuil": "854.4",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→envoyé",
+      "01/07/2026→envoyé"
+    ]
   },
   {
+    "key": "PONT FABIEN",
     "nom": "PONT",
     "prenom": "FABIEN",
-    "key": "PONT FABIEN",
     "email": "",
     "indicateur": "Seuil",
     "type_irregularite": "Probable",
@@ -977,12 +1194,13 @@
     "seuil": "15.09",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "POUPARD Roméo",
     "nom": "POUPARD",
     "prenom": "Roméo",
-    "key": "POUPARD Roméo",
     "email": "romeopoupard@gmail.com",
     "indicateur": "Nombre",
     "type_irregularite": "Très probable",
@@ -991,12 +1209,16 @@
     "seuil": "854.4",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/04/2026→envoyé",
+      "01/07/2026→envoyé"
+    ]
   },
   {
+    "key": "PRUVOST ETIENNOT Lucinda",
     "nom": "PRUVOST ETIENNOT",
     "prenom": "Lucinda",
-    "key": "PRUVOST ETIENNOT Lucinda",
     "email": "",
     "indicateur": "Seuil",
     "type_irregularite": "Probable",
@@ -1005,12 +1227,13 @@
     "seuil": "15.09",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "QUINONERO Patrice",
     "nom": "QUINONERO",
     "prenom": "Patrice",
-    "key": "QUINONERO Patrice",
     "email": "contact@metrecarre.fr",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -1019,12 +1242,17 @@
     "seuil": "22.52",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "RHIOUANE Abdelilah",
     "nom": "RHIOUANE",
     "prenom": "Abdelilah",
-    "key": "RHIOUANE Abdelilah",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -1033,12 +1261,13 @@
     "seuil": "22.52",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "RIGHETTI Jean-Philippe",
     "nom": "Righetti",
     "prenom": "Jean-Philippe",
-    "key": "RIGHETTI Jean-Philippe",
     "email": "",
     "indicateur": "Seuil",
     "type_irregularite": "Probable",
@@ -1047,12 +1276,13 @@
     "seuil": "15.09",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "RIVALIN Lilian",
     "nom": "RIVALIN",
     "prenom": "Lilian",
-    "key": "RIVALIN Lilian",
     "email": "contactpro.rivalin@gmail.com",
     "indicateur": "Désactivé",
     "type_irregularite": "Très probable",
@@ -1061,12 +1291,17 @@
     "seuil": "28.16",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "SAID Wisem",
     "nom": "Said",
     "prenom": "Wisem",
-    "key": "SAID Wisem",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -1075,12 +1310,13 @@
     "seuil": "22.52",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "SAINT ANDRE Johan",
     "nom": "SAINT ANDRE",
     "prenom": "Johan",
-    "key": "SAINT ANDRE Johan",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -1089,12 +1325,15 @@
     "seuil": "22.52",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/07/2026→envoyé"
+    ]
   },
   {
+    "key": "SANTOS Alexis",
     "nom": "Santos",
     "prenom": "Alexis",
-    "key": "SANTOS Alexis",
     "email": "alex_jsp@yahoo.fr",
     "indicateur": "Désactivé",
     "type_irregularite": "Très probable",
@@ -1103,12 +1342,16 @@
     "seuil": "28.16",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/04/2026→envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "SIMON Benjamin",
     "nom": "SIMON",
     "prenom": "Benjamin",
-    "key": "SIMON Benjamin",
     "email": "benjaminsimon@hotmail.fr",
     "indicateur": "Nombre",
     "type_irregularite": "Probable",
@@ -1117,12 +1360,16 @@
     "seuil": "695.5",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé"
+    ]
   },
   {
+    "key": "SOUVRE Eric",
     "nom": "SOUVRE",
     "prenom": "Eric",
-    "key": "SOUVRE Eric",
     "email": "",
     "indicateur": "Seuil",
     "type_irregularite": "Probable",
@@ -1131,12 +1378,13 @@
     "seuil": "15.09",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "STEINER Yannick",
     "nom": "STEINER",
     "prenom": "Yannick",
-    "key": "STEINER Yannick",
     "email": "",
     "indicateur": "Seuil",
     "type_irregularite": "Probable",
@@ -1145,12 +1393,13 @@
     "seuil": "15.09",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "THOMAS Ghislain",
     "nom": "THOMAS",
     "prenom": "Ghislain",
-    "key": "THOMAS Ghislain",
     "email": "",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -1159,12 +1408,13 @@
     "seuil": "22.52",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "TIGNOL Florian",
     "nom": "TIGNOL",
     "prenom": "Florian",
-    "key": "TIGNOL Florian",
     "email": "tignol.florian@tignolbeton.com",
     "indicateur": "Seuil",
     "type_irregularite": "Très probable",
@@ -1173,12 +1423,18 @@
     "seuil": "17.55",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "VALLERY-RADOT Cyril",
     "nom": "VALLERY-RADOT",
     "prenom": "Cyril",
-    "key": "VALLERY-RADOT Cyril",
     "email": "vr.cyril@gmail.com",
     "indicateur": "Désactivé",
     "type_irregularite": "Probable",
@@ -1187,12 +1443,17 @@
     "seuil": "22.52",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/01/2025→envoyé",
+      "01/04/2026→non envoyé",
+      "01/07/2026→non envoyé"
+    ]
   },
   {
+    "key": "VARGA NICOLAS",
     "nom": "VARGA",
     "prenom": "NICOLAS",
-    "key": "VARGA NICOLAS",
     "email": "",
     "indicateur": "Seuil",
     "type_irregularite": "Probable",
@@ -1201,12 +1462,13 @@
     "seuil": "15.09",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "VASQUEZ DAMIEN",
     "nom": "VASQUEZ",
     "prenom": "DAMIEN",
-    "key": "VASQUEZ DAMIEN",
     "email": "",
     "indicateur": "Seuil",
     "type_irregularite": "Probable",
@@ -1215,12 +1477,13 @@
     "seuil": "15.09",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "VIDELIER Joël",
     "nom": "VIDELIER",
     "prenom": "Joël",
-    "key": "VIDELIER Joël",
     "email": "",
     "indicateur": "Seuil",
     "type_irregularite": "Très probable",
@@ -1229,12 +1492,13 @@
     "seuil": "17.55",
     "premiere_identification": "Oui",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": false,
+    "hist_mails": []
   },
   {
+    "key": "ZAFIROVIC Jérôme",
     "nom": "Zafirovic",
     "prenom": "Jérôme",
-    "key": "ZAFIROVIC Jérôme",
     "email": "",
     "indicateur": "Seuil",
     "type_irregularite": "Probable",
@@ -1243,6 +1507,9 @@
     "seuil": "15.09",
     "premiere_identification": "Non",
     "commentaire": "",
-    "date_retour": ""
+    "mail_anterieur": true,
+    "hist_mails": [
+      "01/07/2026→envoyé"
+    ]
   }
 ]

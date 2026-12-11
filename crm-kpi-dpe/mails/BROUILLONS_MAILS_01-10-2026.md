@@ -1,11 +1,11 @@
-# Brouillons de mails — Signalements KPI ADEME du 01/10/2026 (mails non envoyés)
+# Brouillons de mails — Extraction KPI ADEME du 01/10/2026 UNIQUEMENT (pas de doublon inter-dates)
 
-- Signalement ADEME : 01/10/2026
-- Envoi au plus tard : **08/10/2026** (1 semaine)
-- Procédure dérogatoire (>1000 DPE) : réponse sous 2 semaines → avant le **22/10/2026**
-- Procédure classique : contrôle avant le **31/10/2026** (1 mois)
-- **89 brouillons** dont **1** dérogatoire(s): DIALLO Soulayemane
-- ⚠️ 49 sans adresse e-mail retrouvée
+- **89 signalements sans mail envoyé à cette date** (onglet 01/10/2026 seul)
+- **48** en première identification (anomalie nouvelle → mail prioritaire)
+- **1** en procédure dérogatoire (>1000 DPE : DIALLO Soulayemane 1 206)
+- ⚠️ **53** ont déjà reçu un mail à une date antérieure → vérifier avant envoi (risque de doublon)
+- Envoi au plus tard : **08/10/2026** · Réponse dérogatoire avant **22/10/2026** · Contrôle classique avant **31/10/2026**
+- ⚠️ 49 sans email retrouvé
 
 ---
 
@@ -13,6 +13,7 @@
 - **Destinataire** : diagargonne@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 27.11 % | seuil 22.52
+- **Flags** : ⚠️ mail antérieur: 01/04/2026→envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Adam,
 
@@ -36,6 +37,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 716  | seuil 695.5
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Alloul,
 
@@ -59,6 +61,7 @@ Site : lcp-certification.fr
 - **Destinataire** : yassine.amlal@hotmail.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 795  | seuil 695.5
+- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Amlal,
 
@@ -82,6 +85,7 @@ Site : lcp-certification.fr
 - **Destinataire** : contact@badis-expertise.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 25.91 % | seuil 22.52
+- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Badienguila Ndamba,
 
@@ -105,6 +109,7 @@ Site : lcp-certification.fr
 - **Destinataire** : barbier.anthony2@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 36.65 % | seuil 28.16
+- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Barbier,
 
@@ -128,6 +133,7 @@ Site : lcp-certification.fr
 - **Destinataire** : remibarrrere@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 25 % | seuil 22.52
+- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Barrere,
 
@@ -151,6 +157,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 23.44 % | seuil 22.52
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Berdah,
 
@@ -174,6 +181,7 @@ Site : lcp-certification.fr
 - **Destinataire** : l.bourree@orne-expertise.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 26.42 % | seuil 22.52
+- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Bourree,
 
@@ -197,6 +205,7 @@ Site : lcp-certification.fr
 - **Destinataire** : bouscarle.adrien@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Très probable | valeur 866  | seuil 854.4
+- **Flags** : ⚠️ mail antérieur: 01/04/2026→envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Bouscarle,
 
@@ -220,6 +229,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 752  | seuil 695.5
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Brouillard-Waii,
 
@@ -243,6 +253,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Probable | valeur 16.899999999999999 % | seuil 15.09
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Buecheler,
 
@@ -266,6 +277,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Très probable | valeur 21.82 % | seuil 17.55
+- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
 
 Bonjour M. Busuioc,
 
@@ -289,6 +301,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Très probable | valeur 18.46 % | seuil 17.55
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Cailly,
 
@@ -312,6 +325,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 734  | seuil 695.5
+- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
 
 Bonjour M. Caulier,
 
@@ -335,6 +349,7 @@ Site : lcp-certification.fr
 - **Destinataire** : diagpot@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Très probable | valeur 872  | seuil 854.4
+- **Flags** : ⚠️ mail antérieur: 01/04/2026→envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Chaouat,
 
@@ -358,6 +373,7 @@ Site : lcp-certification.fr
 - **Destinataire** : u.chartier@diagtis.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 39.200000000000003 % | seuil 28.16
+- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Chartier,
 
@@ -381,6 +397,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Probable | valeur 15.17 % | seuil 15.09
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Chemrouki,
 
@@ -404,6 +421,7 @@ Site : lcp-certification.fr
 - **Destinataire** : grenoble@activexpertise.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 713  | seuil 695.5
+- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Courbet,
 
@@ -427,6 +445,7 @@ Site : lcp-certification.fr
 - **Destinataire** : jerome.credit@yahoo.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 23.51 % | seuil 22.52
+- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Crédit,
 
@@ -450,6 +469,7 @@ Site : lcp-certification.fr
 - **Destinataire** : benoitdarnaud@orange.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 736  | seuil 695.5
+- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Darnaud,
 
@@ -473,6 +493,7 @@ Site : lcp-certification.fr
 - **Destinataire** : thierry.desloge@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 26.43 % | seuil 22.52
+- **Flags** : ⚠️ mail antérieur: 01/04/2026→envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Desloge,
 
@@ -496,6 +517,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Probable | valeur 15.91 % | seuil 15.09
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Devarennes,
 
@@ -519,6 +541,7 @@ Site : lcp-certification.fr
 - **Destinataire** : soulayemane.diallo@ac-environnement.com
 - **Objet** : LCP - Demande de justifications sur circonstances exceptionnelles ayant permis de réaliser plus de 1000 DPE en une année
 - **Indicateur** : Nombre | Très probable | valeur 1 206  | seuil 854.4
+- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→envoyé; 01/07/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Diallo,
 
@@ -550,6 +573,7 @@ Site : lcp-certification.fr
 - **Destinataire** : soulayemane.diallo@ac-environnement.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 39.270000000000003 % | seuil 28.16
+- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→envoyé; 01/07/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Diallo,
 
@@ -573,6 +597,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 40.479999999999997 % | seuil 28.16
+- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
 
 Bonjour M. Dib,
 
@@ -596,6 +621,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 34.090000000000003 % | seuil 28.16
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Domange,
 
@@ -619,6 +645,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Très probable | valeur 20.21 % | seuil 17.55
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Dufau,
 
@@ -642,6 +669,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 24.07 % | seuil 22.52
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Duguet,
 
@@ -665,6 +693,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Très probable | valeur 959  | seuil 854.4
+- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
 
 Bonjour M. Durand,
 
@@ -688,6 +717,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Probable | valeur 15.44 % | seuil 15.09
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Ech Channaoui,
 
@@ -711,6 +741,7 @@ Site : lcp-certification.fr
 - **Destinataire** : favier77@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 833  | seuil 695.5
+- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Favier,
 
@@ -734,6 +765,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 23.13 % | seuil 22.52
+- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
 
 Bonjour M. Fernandes,
 
@@ -757,6 +789,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 24.49 % | seuil 22.52
+- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
 
 Bonjour M. Fernandes,
 
@@ -780,6 +813,7 @@ Site : lcp-certification.fr
 - **Destinataire** : gepok@hotmail.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 751  | seuil 695.5
+- **Flags** : ⚠️ mail antérieur: 01/04/2026→envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Gardon,
 
@@ -803,6 +837,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 26.58 % | seuil 22.52
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Gouge,
 
@@ -826,6 +861,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 36.729999999999997 % | seuil 28.16
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Granat,
 
@@ -849,6 +885,7 @@ Site : lcp-certification.fr
 - **Destinataire** : matthieu.greneron@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 748  | seuil 695.5
+- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→envoyé
 
 Bonjour M. Greneron,
 
@@ -872,6 +909,7 @@ Site : lcp-certification.fr
 - **Destinataire** : slenny.gt@orange.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 39.9 % | seuil 28.16
+- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Guitteaud,
 
@@ -895,6 +933,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 32.31 % | seuil 28.16
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Heucq,
 
@@ -918,6 +957,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 710  | seuil 695.5
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Huang,
 
@@ -941,6 +981,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 24.27 % | seuil 22.52
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Ibry,
 
@@ -964,6 +1005,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 23.26 % | seuil 22.52
+- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
 
 Bonjour M. Jamal,
 
@@ -987,6 +1029,7 @@ Site : lcp-certification.fr
 - **Destinataire** : alexis.javaux@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 778  | seuil 695.5
+- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Javaux,
 
@@ -1010,6 +1053,7 @@ Site : lcp-certification.fr
 - **Destinataire** : edouard@qualice-diagnostics.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 31.89 % | seuil 28.16
+- **Flags** : ⚠️ mail antérieur: 01/04/2026→envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Joly,
 
@@ -1033,6 +1077,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 25.42 % | seuil 22.52
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Jooris,
 
@@ -1056,6 +1101,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 23.46 % | seuil 22.52
+- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
 
 Bonjour M. Josiere,
 
@@ -1079,6 +1125,7 @@ Site : lcp-certification.fr
 - **Destinataire** : fc.kow@laposte.net
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 24.59 % | seuil 22.52
+- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé
 
 Bonjour M. Kowalski,
 
@@ -1102,6 +1149,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Probable | valeur 17.329999999999998 % | seuil 15.09
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Lamarque,
 
@@ -1125,6 +1173,7 @@ Site : lcp-certification.fr
 - **Destinataire** : contact@audit-dpe.immo
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 24.29 % | seuil 22.52
+- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Laulergue,
 
@@ -1148,6 +1197,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 741  | seuil 695.5
+- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
 
 Bonjour M. Leloup,
 
@@ -1171,6 +1221,7 @@ Site : lcp-certification.fr
 - **Destinataire** : s.letard64@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 24.12 % | seuil 22.52
+- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé
 
 Bonjour M. Letard,
 
@@ -1194,6 +1245,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 703  | seuil 695.5
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Mackie,
 
@@ -1217,6 +1269,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 22.81 % | seuil 22.52
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Martin,
 
@@ -1240,6 +1293,7 @@ Site : lcp-certification.fr
 - **Destinataire** : contact@homy-diagnostic.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 828  | seuil 695.5
+- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Mboma,
 
@@ -1263,6 +1317,7 @@ Site : lcp-certification.fr
 - **Destinataire** : minel.jerome@orange.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 30.59 % | seuil 28.16
+- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Minel,
 
@@ -1286,6 +1341,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 32.369999999999997 % | seuil 28.16
+- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé; 01/07/2026→envoyé
 
 Bonjour M. Monteiro,
 
@@ -1309,6 +1365,7 @@ Site : lcp-certification.fr
 - **Destinataire** : karim1003@hotmail.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 764  | seuil 695.5
+- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Mounir,
 
@@ -1332,6 +1389,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Très probable | valeur 17.86 % | seuil 17.55
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Neggaz,
 
@@ -1355,6 +1413,7 @@ Site : lcp-certification.fr
 - **Destinataire** : espacerelaxeau@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 26.98 % | seuil 22.52
+- **Flags** : ⚠️ mail antérieur: 01/04/2026→envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Nieschalk,
 
@@ -1378,6 +1437,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 25 % | seuil 22.52
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Niggemann,
 
@@ -1401,6 +1461,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 28.57 % | seuil 28.16
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Noel,
 
@@ -1424,6 +1485,7 @@ Site : lcp-certification.fr
 - **Destinataire** : joris.nze@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 26.54 % | seuil 22.52
+- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Nze,
 
@@ -1447,6 +1509,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 22.78 % | seuil 22.52
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Ortega,
 
@@ -1470,6 +1533,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 23.73 % | seuil 22.52
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Parra,
 
@@ -1493,6 +1557,7 @@ Site : lcp-certification.fr
 - **Destinataire** : camille@deaimmo.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 703  | seuil 695.5
+- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Peleman,
 
@@ -1516,6 +1581,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Probable | valeur 16.329999999999998 % | seuil 15.09
+- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
 
 Bonjour M. Perrier,
 
@@ -1539,6 +1605,7 @@ Site : lcp-certification.fr
 - **Destinataire** : jg.pettier@activexpertise.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 702  | seuil 695.5
+- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Pettier,
 
@@ -1562,6 +1629,7 @@ Site : lcp-certification.fr
 - **Destinataire** : g.pierson@activexpertise.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 812  | seuil 695.5
+- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Pierson,
 
@@ -1585,6 +1653,7 @@ Site : lcp-certification.fr
 - **Destinataire** : spo@ld2i.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Très probable | valeur 933  | seuil 854.4
+- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→envoyé; 01/07/2026→envoyé
 
 Bonjour M. Poitevin,
 
@@ -1608,6 +1677,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Probable | valeur 15.19 % | seuil 15.09
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Pont,
 
@@ -1631,6 +1701,7 @@ Site : lcp-certification.fr
 - **Destinataire** : romeopoupard@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Très probable | valeur 893  | seuil 854.4
+- **Flags** : ⚠️ mail antérieur: 01/04/2026→envoyé; 01/07/2026→envoyé
 
 Bonjour M. Poupard,
 
@@ -1654,6 +1725,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Probable | valeur 16.329999999999998 % | seuil 15.09
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Pruvost Etiennot,
 
@@ -1677,6 +1749,7 @@ Site : lcp-certification.fr
 - **Destinataire** : contact@metrecarre.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 25.09 % | seuil 22.52
+- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Quinonero,
 
@@ -1700,6 +1773,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 24.47 % | seuil 22.52
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Rhiouane,
 
@@ -1723,6 +1797,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Probable | valeur 16.28 % | seuil 15.09
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Righetti,
 
@@ -1746,6 +1821,7 @@ Site : lcp-certification.fr
 - **Destinataire** : contactpro.rivalin@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 30.46 % | seuil 28.16
+- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Rivalin,
 
@@ -1769,6 +1845,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 23.36 % | seuil 22.52
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Said,
 
@@ -1792,6 +1869,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 24.37 % | seuil 22.52
+- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
 
 Bonjour M. Saint Andre,
 
@@ -1815,6 +1893,7 @@ Site : lcp-certification.fr
 - **Destinataire** : alex_jsp@yahoo.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 28.57 % | seuil 28.16
+- **Flags** : ⚠️ mail antérieur: 01/04/2026→envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Santos,
 
@@ -1838,6 +1917,7 @@ Site : lcp-certification.fr
 - **Destinataire** : benjaminsimon@hotmail.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 703  | seuil 695.5
+- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé
 
 Bonjour M. Simon,
 
@@ -1861,6 +1941,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Probable | valeur 15.5 % | seuil 15.09
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Souvre,
 
@@ -1884,6 +1965,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Probable | valeur 16.13 % | seuil 15.09
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Steiner,
 
@@ -1907,6 +1989,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 22.54 % | seuil 22.52
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Thomas,
 
@@ -1930,6 +2013,7 @@ Site : lcp-certification.fr
 - **Destinataire** : tignol.florian@tignolbeton.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Très probable | valeur 19.23 % | seuil 17.55
+- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Tignol,
 
@@ -1953,6 +2037,7 @@ Site : lcp-certification.fr
 - **Destinataire** : vr.cyril@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 26.89 % | seuil 22.52
+- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
 
 Bonjour M. Vallery-Radot,
 
@@ -1976,6 +2061,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Probable | valeur 16.04 % | seuil 15.09
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Varga,
 
@@ -1999,6 +2085,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Probable | valeur 15.09 % | seuil 15.09
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Vasquez,
 
@@ -2022,6 +2109,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Très probable | valeur 22.5 % | seuil 17.55
+- **Flags** : 🆕 1ère ident
 
 Bonjour M. Videlier,
 
@@ -2045,6 +2133,7 @@ Site : lcp-certification.fr
 - **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Probable | valeur 15.79 % | seuil 15.09
+- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
 
 Bonjour M. Zafirovic,
 
