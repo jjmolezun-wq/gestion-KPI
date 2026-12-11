@@ -283,7 +283,7 @@ const tabsDef = [
   ['synth', '📊 Synthèse'],
   ...DATES.map(d => [d, '📅 KPI ' + DATA[d].label]),
   ['err', '⚠️ Erreurs dates'], ['gap', '❌ Actions manquantes'],
-  ['susp', '🚫 Suspensions'], ['recv', '✅ Recevabilités'], ['multi', '🔴 Multi-dates'], ['mails', '📧 Mails à envoyer 01/10 (' + 89 + ')'], ['journal', '📒 Journal / En retard'], ['saisie', '📝 Saisie'], ['dossiers', '📁 Dossiers certifiés'],
+  ['susp', '🚫 Suspensions'], ['recv', '✅ Recevabilités'], ['multi', '🔴 Multi-dates'], ['mails', '📧 Mails à envoyer 01/10 (' + (DATA.mails ? DATA.mails.length : 0) + ')'], ['journal', '📒 Journal / En retard'], ['saisie', '📝 Saisie'], ['dossiers', '📁 Dossiers certifiés'],
 ];
 const tabs = document.getElementById('tabs');
 tabsDef.forEach(([id, label], i) => {
