@@ -80,6 +80,72 @@ function applyLocalEdits(){
   });
 }
 
+
+function currentRecord(key){
+  let cur = null;
+  DATES.forEach(d => DATA[d].records.forEach(r => { if (r.key === key) { if (!cur) cur = {}; Object.keys(r).forEach(k => { if (r[k] && !cur[k]) cur[k] = r[k]; }); } }));
+  return cur || {};
+}
+function prefillForm(){
+  const key = document.getElementById('fKey').value;
+  const cur = currentRecord(key);
+  const set = (id, v) => { const el = document.getElementById(id); if (el) el.value = v || ''; };
+  set('f_mail_envoye', cur.mail_envoye || '');
+  set('f_date_retour', cur.date_retour || '');
+  set('c_date_retour', cur.fichier_retour || '');
+  set('f_real_surv_doc', cur.real_surv_doc || '');
+  set('f_rdv_cso', cur.rdv_cso || '');
+  set('f_suspendus', cur.suspendus || '');
+  set('f_suspendus_d', cur.suspendus_date || '');
+  set('f_action_menee', cur.action_menee || '');
+  set('f_action_menee_d', cur.action_menee_date || '');
+  set('f_recevabilite', cur.recevabilite || '');
+  set('f_recevabilite_d', cur.recevabilite_date || '');
+  const msg = document.getElementById('saisieMsg');
+  const parts = [];
+  if (cur.mail_envoye) parts.push('📧 mail ' + cur.mail_envoye);
+  if (cur.date_retour) parts.push('📨 retour ' + cur.date_retour);
+  if (cur.real_surv_doc) parts.push('📄 survDOC ' + cur.real_surv_doc);
+  if (cur.rdv_cso) parts.push('🏠 CSO ' + cur.rdv_cso);
+  if (cur.suspendus) parts.push('🚫 susp. ' + cur.suspendus);
+  if (cur.action_menee) parts.push('⚙️ ' + cur.action_menee);
+  if (cur.recevabilite) parts.push('✅ ' + cur.recevabilite);
+  msg.innerHTML = '<span class="tag info">ℹ️ Dossier actuel de ' + esc(key) + ' : ' + (parts.join(" | ") || "rien d enregistré") + '</span>';
+}
+
+
+function currentRecord(key){
+  let cur = null;
+  DATES.forEach(d => DATA[d].records.forEach(r => { if (r.key === key) { if (!cur) cur = {}; Object.keys(r).forEach(k => { if (r[k] && !cur[k]) cur[k] = r[k]; }); } }));
+  return cur || {};
+}
+function prefillForm(){
+  const key = document.getElementById('fKey').value;
+  const cur = currentRecord(key);
+  const set = (id, v) => { const el = document.getElementById(id); if (el) el.value = v || ''; };
+  set('f_mail_envoye', cur.mail_envoye || '');
+  set('f_date_retour', cur.date_retour || '');
+  set('c_date_retour', cur.fichier_retour || '');
+  set('f_real_surv_doc', cur.real_surv_doc || '');
+  set('f_rdv_cso', cur.rdv_cso || '');
+  set('f_suspendus', cur.suspendus || '');
+  set('f_suspendus_d', cur.suspendus_date || '');
+  set('f_action_menee', cur.action_menee || '');
+  set('f_action_menee_d', cur.action_menee_date || '');
+  set('f_recevabilite', cur.recevabilite || '');
+  set('f_recevabilite_d', cur.recevabilite_date || '');
+  const msg = document.getElementById('saisieMsg');
+  const parts = [];
+  if (cur.mail_envoye) parts.push('📧 mail ' + cur.mail_envoye);
+  if (cur.date_retour) parts.push('📨 retour ' + cur.date_retour);
+  if (cur.real_surv_doc) parts.push('📄 survDOC ' + cur.real_surv_doc);
+  if (cur.rdv_cso) parts.push('🏠 CSO ' + cur.rdv_cso);
+  if (cur.suspendus) parts.push('🚫 susp. ' + cur.suspendus);
+  if (cur.action_menee) parts.push('⚙️ ' + cur.action_menee);
+  if (cur.recevabilite) parts.push('✅ ' + cur.recevabilite);
+  msg.innerHTML = '<span class="tag info">ℹ️ Dossier actuel de ' + esc(key) + ' : ' + (parts.join(" | ") || "rien d enregistré") + '</span>';
+}
+
 function saveAll(){
   const key = document.getElementById('fKey').value;
   const com = document.getElementById('fCom').value.trim();
@@ -429,7 +495,7 @@ function render(id, panel){
       <h2 style="font-size:16px;color:#7030A0;margin:10px 0">📝 Saisie — départs / retours de mails, actions</h2>
       <p style="font-size:12px;color:#6b7280;margin-bottom:10px">Les saisies sont enregistrées dans ce navigateur (localStorage) et appliquées immédiatement aux onglets (Mails, Journal, KPI). Bouton 💾 en bas pour exporter le fichier <b>crm-data.json</b> à pousser (ou à m'envoyer).</p>
       <div style="background:#fff;padding:14px;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08)">
-        <label style="font-size:12px;display:block;margin-bottom:8px">Certifié<br><select id="fKey" style="padding:6px;min-width:260px"></select></label>
+        <label style="font-size:12px;display:block;margin-bottom:8px">Certifié<br><select id="fKey" onchange="prefillForm()" style="padding:6px;min-width:260px"></select></label>
         <table style="font-size:12px;border-collapse:collapse;width:100%">
           <thead><tr><th style="text-align:left;padding:4px">Action</th><th>Date</th><th>Texte / détail</th></tr></thead>
           <tbody>
@@ -460,6 +526,8 @@ function render(id, panel){
     DATA.mails.forEach(m => keys.add(m.key));
     [...keys].sort().forEach(k => { const o = document.createElement('option'); o.value = k; o.textContent = k; sel.appendChild(o); });
     renderEdits(panel);
+    prefillForm();
+    prefillForm();
     return;
   }
   if (id === 'dossiers'){
