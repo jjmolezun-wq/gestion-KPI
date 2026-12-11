@@ -131,22 +131,36 @@ function toolbar(panel, onFilter){
 function makeTable(panel, headers, rows, tb){
   const w = document.createElement('div'); w.className='tablewrap';
   const table = document.createElement('table');
-  table.innerHTML = '<thead><tr>' + headers.map(h=>`<th>${h}</th>`).join('') + '</tr></thead><tbody></tbody>';
+  table.innerHTML = '<thead><tr>' + headers.map((h,i)=>`<th data-i="${i}" title="Cliquer pour trier">${h} ⇅</th>`).join('') + '</tr></thead><tbody></tbody>';
   const tbody = table.querySelector('tbody');
   w.appendChild(table); panel.appendChild(w);
+  let lastFilter = null, sortI = -1, sortAsc = true;
+  const strip = s => String(s).replace(/<[^>]*>/g,'').replace(/&gt;/g,'>').replace(/&amp;/g,'&').trim();
   const renderRows = (filterFn) => {
+    lastFilter = filterFn || null;
     tbody.innerHTML = '';
-    let n = 0;
-    rows.forEach(r => {
-      if (filterFn && !filterFn(r)) return;
-      n++;
+    let list = rows.filter(r => !lastFilter || lastFilter(r));
+    if (sortI >= 0){
+      list = list.slice().sort((a,b) => {
+        const x = strip(a.cells[sortI]||''), y = strip(b.cells[sortI]||'');
+        const nx = parseFloat(x.replace(/[^0-9,.-]/g,'').replace(',','.')), ny = parseFloat(y.replace(/[^0-9,.-]/g,'').replace(',','.'));
+        let c = (!isNaN(nx) && !isNaN(ny)) ? nx-ny : x.localeCompare(y, 'fr');
+        return sortAsc ? c : -c;
+      });
+    }
+    list.forEach(r => {
       const tr = document.createElement('tr');
       if (r._cls) tr.className = r._cls;
       tr.innerHTML = r.cells.map(c => `<td>${c}</td>`).join('');
       tbody.appendChild(tr);
     });
-    if (tb) tb.setCount(n);
+    if (tb) tb.setCount(list.length);
   };
+  table.querySelectorAll('th').forEach(th => th.onclick = () => {
+    const i = parseInt(th.dataset.i);
+    if (sortI === i) sortAsc = !sortAsc; else { sortI = i; sortAsc = true; }
+    renderRows(lastFilter);
+  });
   renderRows(null);
   return renderRows;
 }
@@ -225,10 +239,16 @@ function render(id, panel){
     const nAnt = DATA.mails.filter(d => d.mail_anterieur).length;
     panel.insertAdjacentHTML('beforeend', `<p style="margin:10px 0;font-size:13px;color:#374151">📧 <b>${DATA.mails.length} mails non envoyés à l'extraction du 01/10/2026 UNIQUEMENT</b> (aucun mélange avec les autres dates → pas de doublon inter-dates). Envoi au plus tard le <b>08/10/2026</b>.<br>
     🆕 <b>${n1} premières identifications</b> (anomalie nouvelle → mail prioritaire) &nbsp;|&nbsp; 🔴 <b>${nDerog} dépassement &gt; 1000 DPE</b> (DIALLO 1 206 — modèle justifications, réponse avant <b>22/10/2026</b>) &nbsp;|&nbsp; ⚠️ <b>${nAnt} avec mail déjà envoyé à une date antérieure</b> → vérifier avant envoi.<br>
-    Filtres : <b>Procédure</b> (dérogatoire/classique) et <b>1ère ident.</b> pour isoler les nouvelles anomalies.</p>`);
+    Filtres : <b>Procédure</b>, <b>1ère ident.</b>, et <b>Indicateur</b> (🔴 Nombre &gt;1000 dépassement, Seuil, Désactivé...). Tri : cliquez sur un en-tête de colonne (⇅).</p>`);
     const tb = toolbar(panel, ()=>{});
     tb.setTypes(['🔴 Dérogatoire >1000 DPE', 'Classique', '🆕 1ère identification', '⚠️ Mail antérieur (doublon ?)']);
-    const sel = panel.querySelector('select'), inp = panel.querySelector('input');
+    // second select: tri par indicateur
+    const sel0 = panel.querySelector('select');
+    const selInd = sel0.cloneNode(true);
+    selInd.insertAdjacentHTML('afterend', '');
+    sel0.parentNode.insertBefore(selInd, sel0.nextSibling);
+    selInd.innerHTML = '<option value="">Tous indicateurs</option><option>🔴 Nombre >1000 (dépassement)</option><option>Nombre (autre)</option><option>Seuil</option><option>Désactivé</option><option>Distance</option><option>Clim</option>';
+    const sel = sel0, inp = panel.querySelector('input');
     const rows = DATA.mails.map(d=>{
       const isDerog = d.procedure.includes('DÉROGATOIRE');
       return { cells:[
@@ -241,19 +261,22 @@ function render(id, panel){
         d.mail_anterieur ? '<span class="tag warn">⚠️ ' + esc(d.hist_mails.join(' ; ')) + '</span>' : '<span class="tag ok">non</span>',
         esc(d.objet),
         `<details><summary>📄 Voir le brouillon</summary><pre style="white-space:pre-wrap;background:#f6f8fa;padding:10px;border-radius:6px;font-size:11px">${esc(d.corps)}</pre></details>`
-      ], _raw:(d.key+' '+d.email+' '+d.indicateur+' '+d.objet).toLowerCase(), _derog: isDerog, _prem: d.premiere_identification==='Oui', _ant: d.mail_anterieur, _cls: isDerog ? 'multi3' : '' };
+      ], _raw:(d.key+' '+d.email+' '+d.indicateur+' '+d.objet).toLowerCase(), _derog: isDerog, _ind: d.indicateur, _prem: d.premiere_identification==='Oui', _ant: d.mail_anterieur, _cls: isDerog ? 'multi3' : '' };
     });
     const renderRows = makeTable(panel, ['Certifié','Email','Indicateur','Type','Valeur','Seuil','Procédure','1ère ident.','Mail antérieur','Objet du mail','Brouillon'], rows, tb);
     const apply = () => renderRows(r => {
-      const q = inp.value.toLowerCase(); const f = sel.value;
+      const q = inp.value.toLowerCase(); const f = sel.value; const fi = selInd.value;
       if (q && !r._raw.includes(q)) return false;
       if (f === '🔴 Dérogatoire >1000 DPE' && !r._derog) return false;
       if (f === 'Classique' && r._derog) return false;
       if (f === '🆕 1ère identification' && !r._prem) return false;
-      if (f === '⚠️ Mail antérieur (doublon ?)') return false || !r._ant;
+      if (f === '⚠️ Mail antérieur (doublon ?) && !r._ant') return false;
+      if (fi === '🔴 Nombre >1000 (dépassement)' && !r._derog) return false;
+      if (fi === 'Nombre (autre)' && !(r._ind==='Nombre' && !r._derog)) return false;
+      if (fi && !fi.startsWith('🔴') && fi !== 'Nombre (autre)' && r._ind !== fi) return false;
       return true;
     });
-    inp.oninput = apply; sel.onchange = apply;
+    inp.oninput = apply; sel.onchange = apply; selInd.onchange = apply;
     return;
   }
   if (id === 'multi'){
