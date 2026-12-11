@@ -69,22 +69,42 @@
   <p style="margin-top:8px">Données : extractions ADEME 01/01/2025, 01/04/2026, 01/07/2026, 01/10/2026 · Généré le 10/12/2026 · Dépôt : jjmolezun-wq/gestion-KPI</p>
 </footer>
 <script>
-let DATA = null;
-async function loadData(){
-  try {
-    const r = await fetch('crm-data.json', {cache: 'no-store'});
-    DATA = await r.json();
-    if (!DATA.mails) DATA.mails = [];
-  } catch(e) {
-    document.getElementById('main').innerHTML = '<p style="color:#C00000;padding:20px">⚠️ Impossible de charger crm-data.json — lancez la page via GitHub Pages (pas en file://).</p>';
-    return;
-  }
-  init();
+
+function getEdits(){ try { return JSON.parse(localStorage.getItem('crmEdits') || '[]'); } catch(e) { return []; } }
+function applyLocalEdits(){
+  const edits = getEdits();
+  edits.forEach(e => {
+    DATES.forEach(d => DATA[d].records.forEach(r => { if (r.key === e.key) r[e.field] = e.value; }));
+    DATA.mails.forEach(m => { if (m.key === e.key) m[e.field] = e.value; });
+    if (e.field === 'mail_envoye') DATA.mails = DATA.mails.filter(m => m.key !== e.key);
+  });
 }
-function init(){
-  document.getElementById('cards').innerHTML = '';
-  document.getElementById('tabs').innerHTML = '';
-  document.getElementById('main').innerHTML = '';
+function saveEdit(){
+  const key = document.getElementById('fKey').value;
+  const field = document.getElementById('fField').value;
+  const value = document.getElementById('fVal').value.trim();
+  const com = document.getElementById('fCom').value.trim();
+  if (!key || !value) { document.getElementById('saisieMsg').innerHTML = '<span class="tag crit">Certifié et valeur requis</span>'; return; }
+  const edits = getEdits();
+  edits.push({key, field, value, comment: com, at: new Date().toISOString()});
+  localStorage.setItem('crmEdits', JSON.stringify(edits));
+  applyLocalEdits();
+  document.getElementById('saisieMsg').innerHTML = '<span class="tag ok">✅ Enregistré : ' + key + ' → ' + field + ' = ' + value + '</span>';
+  renderEdits(document.getElementById('p-saisie'));
+  const a = document.querySelector('nav button.active'); if (a) a.onclick();  // re-render onglet actif
+}
+function renderEdits(panel){
+  if (!panel) return;
+  const edits = getEdits();
+  panel.querySelector('#nEdits').textContent = edits.length;
+  panel.querySelector('#editsList').innerHTML = edits.length ? '<table style="background:#fff;border-radius:8px;width:100%;font-size:12px"><thead><tr><th>Date saisie</th><th>Certifié</th><th>Champ</th><th>Valeur</th><th>Commentaire</th></tr></thead><tbody>' +
+    edits.map((e,i) => '<tr><td>' + esc(new Date(e.at).toLocaleString('fr-FR')) + '</td><td><b>' + esc(e.key) + '</b></td><td>' + esc(e.field) + '</td><td>' + esc(e.value) + '</td><td>' + esc(e.comment||'') + ' <a href="#" onclick="delEdit(' + i + ');return false" style="color:#C00000">✖</a></td></tr>').join('') +
+    '</tbody></table>' : '<p style="font-size:12px;color:#6b7280">Aucune saisie locale.</p>';
+}
+function delEdit(i){ const edits = getEdits(); edits.splice(i,1); localStorage.setItem('crmEdits', JSON.stringify(edits)); location.reload(); }
+function clearEdits(){ localStorage.removeItem('crmEdits'); location.reload(); }
+function exportData(){ const blob = new Blob([JSON.stringify(DATA, null, 1)], {type: 'application/json'}); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'crm-data.json'; a.click(); }
+
 const DATES = ['2025-01-01','2026-04-01','2026-07-01','2026-10-01'];
 const DESACT = ['Distance', 'Clim', 'Climatisation'];
 const ACTIFS = ['Nombre', 'Désactivé', 'Seuil'];
@@ -96,6 +116,24 @@ const isDesact = (...vals) => {
   return hasDesact && !hasActif;  // désactivé seulement si AUCUN indicateur actif (ex: Seuil) n'est présent
 };
 const esc = s => String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+
+let DATA = null;
+async function loadData(){
+  try {
+    const r = await fetch('crm-data.json', {cache: 'no-store'});
+    DATA = await r.json();
+    if (!DATA.mails) DATA.mails = [];
+    applyLocalEdits();
+  } catch(e) {
+    document.getElementById('main').innerHTML = '<p style="color:#C00000;padding:20px">⚠️ Impossible de charger crm-data.json — lancez la page via GitHub Pages (pas en file://).</p>';
+    return;
+  }
+  init();
+}
+function init(){
+  document.getElementById('cards').innerHTML = '';
+  document.getElementById('tabs').innerHTML = '';
+  document.getElementById('main').innerHTML = '';
 
 // Cards
 (function(){
@@ -122,7 +160,7 @@ const tabsDef = [
   ['synth', '📊 Synthèse'],
   ...DATES.map(d => [d, '📅 KPI ' + DATA[d].label]),
   ['err', '⚠️ Erreurs dates'], ['gap', '❌ Actions manquantes'],
-  ['susp', '🚫 Suspensions'], ['recv', '✅ Recevabilités'], ['multi', '🔴 Multi-dates'], ['mails', '📧 Mails à envoyer 01/10 (' + 89 + ')'], ['journal', '📒 Journal / En retard'],
+  ['susp', '🚫 Suspensions'], ['recv', '✅ Recevabilités'], ['multi', '🔴 Multi-dates'], ['mails', '📧 Mails à envoyer 01/10 (' + 89 + ')'], ['journal', '📒 Journal / En retard'], ['saisie', '📝 Saisie'],
 ];
 const tabs = document.getElementById('tabs');
 tabsDef.forEach(([id, label], i) => {
@@ -351,6 +389,44 @@ function render(id, panel){
       return true;
     });
     inp.oninput = apply; sel.onchange = apply;
+    return;
+  }
+  if (id === 'saisie'){
+    panel.insertAdjacentHTML('beforeend', `<div style="max-width:900px">
+      <h2 style="font-size:16px;color:#7030A0;margin:10px 0">📝 Saisie — départs / retours de mails, actions</h2>
+      <p style="font-size:12px;color:#6b7280;margin-bottom:10px">Les saisies sont enregistrées dans ce navigateur (localStorage) et appliquées immédiatement aux onglets (Mails, Journal, KPI). Bouton 💾 en bas pour exporter le fichier <b>crm-data.json</b> à pousser (ou à m'envoyer).</p>
+      <div style="background:#fff;padding:14px;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);display:flex;flex-wrap:wrap;gap:8px;align-items:end">
+        <label style="font-size:12px">Certifié<br><select id="fKey" style="padding:6px;min-width:220px"></select></label>
+        <label style="font-size:12px">Action<br><select id="fField" style="padding:6px">
+          <option value="mail_envoye">📧 Départ mail (envoyé le...)</option>
+          <option value="date_retour">📨 Retour mail reçu le...</option>
+          <option value="real_surv_doc">📄 Contrôle documentaire fait le...</option>
+          <option value="rdv_cso">🏠 CSO fait le...</option>
+          <option value="action_menee">⚙️ Action menée (texte)</option>
+          <option value="suspendus">🚫 Suspension (texte)</option>
+          <option value="recevabilite">✅ Recevabilité (texte)</option>
+        </select></label>
+        <label style="font-size:12px">Date / valeur<br><input id="fVal" type="text" placeholder="JJ/MM/AAAA ou texte" style="padding:6px;width:180px"></label>
+        <label style="font-size:12px">Commentaire<br><input id="fCom" type="text" style="padding:6px;width:220px"></label>
+        <button onclick="saveEdit()" style="padding:7px 14px;background:#7030A0;color:#fff;border:none;border-radius:7px;cursor:pointer;font-weight:600">💾 Enregistrer</button>
+      </div>
+      <div id="saisieMsg" style="margin:8px 0;font-size:13px"></div>
+      <h3 style="font-size:13px;margin:14px 0 6px">Saisies enregistrées localement (<span id="nEdits"></span>)</h3>
+      <div id="editsList"></div>
+      <div style="margin-top:14px">
+        <button onclick="exportData()" style="padding:8px 16px;background:#2F5496;color:#fff;border:none;border-radius:7px;cursor:pointer;font-weight:600">💾 Exporter crm-data.json (avec mes saisies)</button>
+        <button onclick="clearEdits()" style="padding:8px 16px;background:#fff;color:#C00000;border:1px solid #C00000;border-radius:7px;cursor:pointer;margin-left:8px">🗑 Effacer mes saisies locales</button>
+      </div>
+    </div>`);
+    // populate certifié select
+    const sel = panel.querySelector('#fKey');
+    const keys = new Set();
+    DATES.forEach(d => DATA[d].records.forEach(r => keys.add(r.key)));
+    DATA.mails.forEach(m => keys.add(m.key));
+    [...keys].sort().forEach(k => { const o = document.createElement('option'); o.value = k; o.textContent = k; sel.appendChild(o); });
+    const today = new Date().toLocaleDateString('fr-FR');
+    panel.querySelector('#fVal').value = today;
+    renderEdits(panel);
     return;
   }
   if (id === 'multi'){
