@@ -80,27 +80,6 @@
     "corps": "Bonjour M. Badienguila Ndamba,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 25.91 % (seuil 22.52 %) (irrégularité probable : valeur constatée 25.91 %, seuil 22.52 %).\n\nConformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.\n\nNous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.\n\nThierry CARREYRE\nRéférent DPE\n30 avenue Canteranne\n33600 PESSAC\nTél : 07.65.89.92.80\nMail : contact@lcp-certification.fr\nSite : lcp-certification.fr"
   },
   {
-    "key": "BARBIER Anthony",
-    "nom": "BARBIER",
-    "prenom": "Anthony",
-    "email": "barbier.anthony2@gmail.com",
-    "indicateur": "Désactivé",
-    "type": "Très probable",
-    "valeur": "36.65",
-    "unite": "%",
-    "seuil": "28.16",
-    "premiere_identification": "Oui",
-    "mail_anterieur": true,
-    "hist_mails": [
-      "01/01/2025→envoyé",
-      "01/04/2026→non envoyé",
-      "01/07/2026→non envoyé"
-    ],
-    "procedure": "CLASSIQUE",
-    "objet": "LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé",
-    "corps": "Bonjour M. Barbier,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 36.65 % (seuil 28.16 %) (irrégularité très probable : valeur constatée 36.65 %, seuil 28.16 %).\n\nConformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.\n\nNous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.\n\nThierry CARREYRE\nRéférent DPE\n30 avenue Canteranne\n33600 PESSAC\nTél : 07.65.89.92.80\nMail : contact@lcp-certification.fr\nSite : lcp-certification.fr"
-  },
-  {
     "key": "BARRERE Rémi",
     "nom": "Barrere",
     "prenom": "Rémi",
