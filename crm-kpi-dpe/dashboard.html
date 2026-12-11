@@ -78,7 +78,8 @@ function applyLocalEdits(){
   const norm = s => String(s || '').toUpperCase().replace(/\s+/g, ' ').trim();
   edits.forEach(e => {
     const ek = norm(e.key);
-    DATES.forEach(d => DATA[d].records.forEach(r => { if (norm(r.key) === ek) { r[e.field] = e.value; if (e.date) r[e.field + '_date'] = e.date; if (e.file) { const fn='fichier_'+e.field; r[fn]=e.file.name; r[fn+'_data']=e.file.data; r[fn+'_size']=e.file.size; if (e.field==='date_retour'){ r['fichier_retour']=e.file.name; r['fichier_retour_data']=e.file.data; r['fichier_retour_size']=e.file.size; } } } }));
+    DATES.forEach(d => DATA[d].records.forEach(r => { if (norm(r.key) === ek) { r[e.field] = e.value; if (e.date) r[e.field + '_date'] = e.date; if (e.clearFile) { const fn='fichier_'+e.field; delete r[fn]; delete r[fn+'_data']; delete r[fn+'_size']; if (e.field==='date_retour'){ delete r['fichier_retour']; delete r['fichier_retour_data']; delete r['fichier_retour_size']; } }
+    if (e.file) { const fn='fichier_'+e.field; r[fn]=e.file.name; r[fn+'_data']=e.file.data; r[fn+'_size']=e.file.size; if (e.field==='date_retour'){ r['fichier_retour']=e.file.name; r['fichier_retour_data']=e.file.data; r['fichier_retour_size']=e.file.size; } } } }));
     DATA.mails.forEach(m => { if (norm(m.key) === ek) m[e.field] = e.value; });
     if (e.field === 'mail_envoye') DATA.mails = DATA.mails.filter(m => norm(m.key) !== ek);
   });
@@ -97,11 +98,11 @@ function prefillForm(){
   set('f_mail_envoye', cur.mail_envoye || '');
   set('f_date_retour', cur.date_retour || '');
   set('c_date_retour', cur.fichier_retour || '');
-  const fi = document.getElementById('fFileInfo'); if (fi) fi.textContent = cur.fichier_retour ? '📎 fichier joint: ' + cur.fichier_retour + (cur.fichier_retour_size ? ' (' + (cur.fichier_retour_size/1024).toFixed(0) + ' Ko)' : '') : '';
+  const fi = document.getElementById('fFileInfo'); if (fi) fi.innerHTML = cur.fichier_retour ? '📎 fichier joint: ' + esc(cur.fichier_retour) + (cur.fichier_retour_size ? ' (' + (cur.fichier_retour_size/1024).toFixed(0) + ' Ko)' : '') + ' <a href="#" onclick="clearFileEdit(\'date_retour\');return false" style="color:#C00000">✖ retirer</a>' : '';
   set('f_real_surv_doc', cur.real_surv_doc || '');
   set('c_real_surv_doc', cur.real_surv_doc && cur.fichier_real_surv_doc ? '' : (cur.real_surv_doc || ''));
   set('c_rdv_cso', cur.rdv_cso && cur.fichier_rdv_cso ? '' : (cur.rdv_cso || ''));
-  ['real_surv_doc','rdv_cso','suspendus','action_menee','recevabilite'].forEach(fd => { const el = document.getElementById('fFileInfo_'+fd); if (el) el.textContent = cur['fichier_'+fd] ? '📎 fichier joint: ' + cur['fichier_'+fd] + (cur['fichier_'+fd+'_size'] ? ' (' + (cur['fichier_'+fd+'_size']/1024).toFixed(0) + ' Ko)' : '') : ''; });
+  ['real_surv_doc','rdv_cso','suspendus','action_menee','recevabilite'].forEach(fd => { const el = document.getElementById('fFileInfo_'+fd); if (el) el.innerHTML = cur['fichier_'+fd] ? '📎 fichier joint: ' + esc(cur['fichier_'+fd]) + (cur['fichier_'+fd+'_size'] ? ' (' + (cur['fichier_'+fd+'_size']/1024).toFixed(0) + ' Ko)' : '') + ' <a href="#" onclick="clearFileEdit(\'"+fd+"\');return false" style="color:#C00000">✖ retirer</a>' : ''; });
   set('f_suspendus', cur.suspendus || '');
   set('f_suspendus_d', cur.suspendus_date || '');
   set('f_action_menee', cur.action_menee || '');
@@ -133,11 +134,11 @@ function prefillForm(){
   set('f_mail_envoye', cur.mail_envoye || '');
   set('f_date_retour', cur.date_retour || '');
   set('c_date_retour', cur.fichier_retour || '');
-  const fi = document.getElementById('fFileInfo'); if (fi) fi.textContent = cur.fichier_retour ? '📎 fichier joint: ' + cur.fichier_retour + (cur.fichier_retour_size ? ' (' + (cur.fichier_retour_size/1024).toFixed(0) + ' Ko)' : '') : '';
+  const fi = document.getElementById('fFileInfo'); if (fi) fi.innerHTML = cur.fichier_retour ? '📎 fichier joint: ' + esc(cur.fichier_retour) + (cur.fichier_retour_size ? ' (' + (cur.fichier_retour_size/1024).toFixed(0) + ' Ko)' : '') + ' <a href="#" onclick="clearFileEdit(\'date_retour\');return false" style="color:#C00000">✖ retirer</a>' : '';
   set('f_real_surv_doc', cur.real_surv_doc || '');
   set('c_real_surv_doc', cur.real_surv_doc && cur.fichier_real_surv_doc ? '' : (cur.real_surv_doc || ''));
   set('c_rdv_cso', cur.rdv_cso && cur.fichier_rdv_cso ? '' : (cur.rdv_cso || ''));
-  ['real_surv_doc','rdv_cso','suspendus','action_menee','recevabilite'].forEach(fd => { const el = document.getElementById('fFileInfo_'+fd); if (el) el.textContent = cur['fichier_'+fd] ? '📎 fichier joint: ' + cur['fichier_'+fd] + (cur['fichier_'+fd+'_size'] ? ' (' + (cur['fichier_'+fd+'_size']/1024).toFixed(0) + ' Ko)' : '') : ''; });
+  ['real_surv_doc','rdv_cso','suspendus','action_menee','recevabilite'].forEach(fd => { const el = document.getElementById('fFileInfo_'+fd); if (el) el.innerHTML = cur['fichier_'+fd] ? '📎 fichier joint: ' + esc(cur['fichier_'+fd]) + (cur['fichier_'+fd+'_size'] ? ' (' + (cur['fichier_'+fd+'_size']/1024).toFixed(0) + ' Ko)' : '') + ' <a href="#" onclick="clearFileEdit(\'"+fd+"\');return false" style="color:#C00000">✖ retirer</a>' : ''; });
   set('f_suspendus', cur.suspendus || '');
   set('f_suspendus_d', cur.suspendus_date || '');
   set('f_action_menee', cur.action_menee || '');
@@ -233,6 +234,17 @@ function renderEdits(panel){
   panel.querySelector('#editsList').innerHTML = edits.length ? '<table style="background:#fff;border-radius:8px;width:100%;font-size:12px"><thead><tr><th>Date saisie</th><th>Certifié</th><th>Champ</th><th>Valeur</th><th>Commentaire</th></tr></thead><tbody>' +
     edits.map((e,i) => '<tr><td>' + esc(new Date(e.at).toLocaleString('fr-FR')) + '</td><td><b>' + esc(e.key) + '</b></td><td>' + esc(e.field) + '</td><td>' + esc(e.value) + '</td><td>' + esc(e.comment||'') + ' <a href="#" onclick="delEdit(' + i + ');return false" style="color:#C00000">✖</a></td></tr>').join('') +
     '</tbody></table>' : '<p style="font-size:12px;color:#6b7280">Aucune saisie locale.</p>';
+}
+function clearFileEdit(field){
+  const key = resolveKey(document.getElementById('fKey').value);
+  const edits = getEdits();
+  edits.push({key, field, value: '', clearFile: true, comment: 'fichier retiré', at: new Date().toISOString()});
+  localStorage.setItem('crmEdits', JSON.stringify(edits));
+  applyLocalEdits();
+  prefillForm();
+  document.getElementById('saisieMsg').innerHTML = '<span class="tag ok">✅ Fichier retiré pour ' + esc(key) + ' (' + field + ')</span>';
+  renderEdits(document.getElementById('p-saisie'));
+  const a = document.querySelector('nav button.active'); if (a) a.onclick();
 }
 function delEdit(i){ const edits = getEdits(); edits.splice(i,1); localStorage.setItem('crmEdits', JSON.stringify(edits)); location.reload(); }
 function clearEdits(){ localStorage.removeItem('crmEdits'); location.reload(); }
