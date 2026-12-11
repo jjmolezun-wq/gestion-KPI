@@ -160,7 +160,7 @@ const tabsDef = [
   ['synth', '📊 Synthèse'],
   ...DATES.map(d => [d, '📅 KPI ' + DATA[d].label]),
   ['err', '⚠️ Erreurs dates'], ['gap', '❌ Actions manquantes'],
-  ['susp', '🚫 Suspensions'], ['recv', '✅ Recevabilités'], ['multi', '🔴 Multi-dates'], ['mails', '📧 Mails à envoyer 01/10 (' + 89 + ')'], ['journal', '📒 Journal / En retard'], ['saisie', '📝 Saisie'],
+  ['susp', '🚫 Suspensions'], ['recv', '✅ Recevabilités'], ['multi', '🔴 Multi-dates'], ['mails', '📧 Mails à envoyer 01/10 (' + 89 + ')'], ['journal', '📒 Journal / En retard'], ['saisie', '📝 Saisie'], ['dossiers', '📁 Dossiers certifiés'],
 ];
 const tabs = document.getElementById('tabs');
 tabsDef.forEach(([id, label], i) => {
@@ -427,6 +427,66 @@ function render(id, panel){
     const today = new Date().toLocaleDateString('fr-FR');
     panel.querySelector('#fVal').value = today;
     renderEdits(panel);
+    return;
+  }
+  if (id === 'dossiers'){
+    const TODAY = new Date();
+    const parseD = s => { const m = String(s||'').match(/(\d{2})\/(\d{2})\/(\d{4})/); return m ? new Date(+m[3], +m[2]-1, +m[1]) : null; };
+    const agg = {};
+    DATES.forEach(d => {
+      const da = DATA[d];
+      da.records.forEach(r => {
+        if (!agg[r.key]) agg[r.key] = { key: r.key, email: r.email, sigs: [], mails: [], urgent: [], fait: [] };
+        const a = agg[r.key];
+        a.sigs.push({ date: da.label, ind: r.indicateur || '-', val: (r.valeur||'')+' '+(r.unite||''), type: r.type_irregularite, prem: r.premiere_identification, nb: !!r.is_nombre });
+        if (r.is_nombre) a.urgent.push('🔴 DÉROGATOIRE >1000 DPE');
+        if (r.suspendus) a.urgent.push('🚫 SUSPENSION: ' + r.suspendus);
+        const sig = parseD(da.label) || parseD(da.label.split('/').reverse().join('-')) || parseD(da.deadline);
+        if (r.mail_envoye){
+          const mailD = parseD(r.mail_envoye);
+          const dl = r.is_nombre ? new Date(mailD.getTime()+14*86400000) : new Date(sig.getTime()+30*86400000);
+          const done = !!(r.date_retour || r.suspendus || r.action_menee || r.real_surv_doc || r.rdv_cso);
+          if (!done && TODAY > dl) a.urgent.push('❌ EN RETARD (deadline ' + dl.toLocaleDateString('fr-FR') + ')');
+          a.fait.push('📧 mail ' + r.mail_envoye + (r.date_retour ? ' → retour ' + r.date_retour : ' → pas de retour') + (r.action_menee ? ' | action: ' + r.action_menee : ''));
+        }
+      });
+    });
+    DATA.mails.forEach(m => {
+      if (!agg[m.key]) agg[m.key] = { key: m.key, email: m.email, sigs: [], mails: [], urgent: [], fait: [] };
+      agg[m.key].mails.push({ ind: m.indicateur, val: m.valeur+' '+m.unite, prem: m.premiere_identification, derog: m.procedure.includes('DÉROGATOIRE') });
+      if (m.premiere_identification === 'Oui') agg[m.key].urgent.push('🆕 1ère identification — MAIL À ENVOYER');
+      else agg[m.key].urgent.push('📧 MAIL À ENVOYER (vérifier doublon: ' + (m.hist_mails||[]).join('; ') + ')');
+      if (m.procedure.includes('DÉROGATOIRE')) agg[m.key].urgent.push('🔴 DÉROGATOIRE >1000: ' + m.valeur + ' DPE');
+    });
+    const score = a => a.urgent.length * 10 + (a.urgent.some(u => u.includes('DÉROGATOIRE')) ? 100 : 0) + (a.urgent.some(u => u.includes('EN RETARD')) ? 50 : 0) + a.mails.length * 5;
+    const list = Object.values(agg).sort((a,b) => score(b) - score(a));
+    const nUrg = list.filter(a => a.urgent.length > 0).length;
+    panel.insertAdjacentHTML('beforeend', `<p style="margin:10px 0;font-size:13px;color:#374151">📁 <b>${list.length} dossiers certifiés</b> — ${nUrg} avec actions urgentes. Triés par urgence (dérogatoire >1000, en retard, suspension, mail à envoyer). Cliquez sur un dossier pour le déplier. Recherche par nom.</p>`);
+    const tb = toolbar(panel, ()=>{});
+    const inp = panel.querySelector('input');
+    const wrap = document.createElement('div'); panel.appendChild(wrap);
+    const renderList = (q) => {
+      wrap.innerHTML = '';
+      list.filter(a => !q || a.key.toLowerCase().includes(q)).forEach(a => {
+        const urg = a.urgent.length > 0;
+        const card = document.createElement('div');
+        card.style.cssText = 'background:#fff;border-radius:10px;margin:8px 0;box-shadow:0 1px 4px rgba(0,0,0,.08);border-left:5px solid ' + (urg ? '#C00000' : '#70AD47');
+        card.innerHTML = `<div style="padding:10px 14px;cursor:pointer;font-weight:600" onclick="this.nextElementSibling.style.display=this.nextElementSibling.style.display==='none'?'block':'none'">
+          ${urg ? '🔴' : '🟢'} ${esc(a.key)} <span style="font-weight:400;color:#6b7280;font-size:12px">${esc(a.email||'')} — ${a.sigs.length} signalement(s), ${a.mails.length} mail(s) à envoyer</span>
+          ${urg ? '<span class="tag crit" style="margin-left:8px">' + a.urgent.length + ' urgente(s)</span>' : ''}
+        </div>
+        <div style="display:none;padding:0 14px 12px;font-size:12px">
+          ${a.urgent.length ? '<div style="margin:6px 0"><b>🚨 Actions urgentes / à mener:</b><ul>' + a.urgent.map(u => '<li>' + esc(u) + '</li>').join('') + '</ul></div>' : ''}
+          ${a.mails.length ? '<div style="margin:6px 0"><b>📧 Mails à envoyer:</b><ul>' + a.mails.map(m => '<li>' + esc(m.ind) + ' ' + esc(m.val) + (m.prem==='Oui'?' (🆕 1ère ident)':'') + (m.derog?' 🔴 DÉROGATOIRE':'') + '</li>').join('') + '</ul></div>' : ''}
+          <div style="margin:6px 0"><b>📅 Signalements:</b><ul>${a.sigs.map(s => '<li>' + esc(s.date) + ' — ' + esc(s.ind) + ' ' + esc(s.val) + ' (' + esc(s.type) + (s.prem==='Oui' ? ', 🆕' : '') + (s.nb ? ', 🔴>1000' : '') + ')</li>').join('')}</ul></div>
+          ${a.fait.length ? '<div style="margin:6px 0"><b>✅ Actions menées:</b><ul>' + a.fait.map(f => '<li>' + esc(f) + '</li>').join('') + '</ul></div>' : ''}
+        </div>`;
+        wrap.appendChild(card);
+      });
+      tb.setCount(list.filter(a => !q || a.key.toLowerCase().includes(q)).length);
+    };
+    inp.oninput = () => renderList(inp.value.toLowerCase());
+    renderList('');
     return;
   }
   if (id === 'multi'){
