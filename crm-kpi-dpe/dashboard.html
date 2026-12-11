@@ -97,7 +97,7 @@ const tabsDef = [
   ['synth', '📊 Synthèse'],
   ...DATES.map(d => [d, '📅 KPI ' + DATA[d].label]),
   ['err', '⚠️ Erreurs dates'], ['gap', '❌ Actions manquantes'],
-  ['susp', '🚫 Suspensions'], ['recv', '✅ Recevabilités'], ['multi', '🔴 Multi-dates'], ['mails', '📧 Mails à envoyer 01/10 (' + 89 + ')'],
+  ['susp', '🚫 Suspensions'], ['recv', '✅ Recevabilités'], ['multi', '🔴 Multi-dates'], ['mails', '📧 Mails à envoyer 01/10 (' + 89 + ')'], ['journal', '📒 Journal / En retard'],
 ];
 const tabs = document.getElementById('tabs');
 tabsDef.forEach(([id, label], i) => {
@@ -277,6 +277,56 @@ function render(id, panel){
       return true;
     });
     inp.oninput = apply; sel.onchange = apply; selInd.onchange = apply;
+    return;
+  }
+  if (id === 'journal'){
+    const TODAY = new Date('2026-12-10');
+    const parseD = s => { const m = String(s||'').match(/(\d{2})\/(\d{2})\/(\d{4})/); return m ? new Date(+m[3], +m[2]-1, +m[1]) : null; };
+    const entries = [];
+    DATES.forEach(d => {
+      const da = DATA[d];
+      da.records.forEach(r => {
+        if (!r.mail_envoye) return;
+        const sig = parseD(da.label.split('/').reverse().join('-')) || parseD(da.deadline);
+        const mailD = parseD(r.mail_envoye);
+        const ctrlDeadline = new Date(sig.getTime() + 30*86400000);
+        const respDeadline = r.is_nombre ? new Date(mailD.getTime() + 14*86400000) : null;
+        const done = !!(r.date_retour || r.suspendus || r.action_menee || r.real_surv_doc || r.rdv_cso);
+        const deadline = respDeadline && r.is_nombre ? respDeadline : ctrlDeadline;
+        const overdue = !done && TODAY > deadline;
+        entries.push({
+          cells:[
+            da.label, `<b>${esc(r.key)}</b>`, esc(r.indicateur||'-'), esc(r.valeur)+' '+esc(r.unite),
+            esc(r.mail_envoye), esc(r.date_retour)||'—',
+            deadline.toLocaleDateString('fr-FR'),
+            r.is_nombre ? '🔴 Dérogatoire (suspension si pas de réponse)' : 'Classique (contrôle sous 1 mois)',
+            done ? '<span class="tag ok">✅ Fait</span>' : (overdue ? '<span class="tag crit">❌ EN RETARD</span>' : '<span class="tag warn">⏳ À faire</span>'),
+            esc(r.action_menee)||esc(r.suspendus)||'—'
+          ],
+          _raw:(r.key+' '+da.label).toLowerCase(),
+          _over: overdue,
+          _deadline: deadline,
+          _cls: overdue ? 'multi3' : ''
+        });
+      });
+    });
+    entries.sort((a,b) => a._deadline - b._deadline);
+    const nOver = entries.filter(e => e._over).length;
+    panel.insertAdjacentHTML('beforeend', `<p style="margin:10px 0;font-size:13px;color:#374151">📒 Journal des actions datées (mails envoyés) — au <b>10/12/2026</b> : <b>${entries.length}</b> entrées, dont <b style="color:#C00000">${nOver} EN RETARD</b> (deadline dépassée sans action). Lignes rouges = en retard. Tri : cliquez sur les en-têtes ⇅ (par défaut: deadline croissante).</p>`);
+    const tb = toolbar(panel, ()=>{});
+    tb.setTypes(['❌ EN RETARD', '⏳ À faire', '✅ Fait', '🔴 Dérogatoire']);
+    const sel = panel.querySelector('select'), inp = panel.querySelector('input');
+    const renderRows = makeTable(panel, ['Signalement','Certifié','Indicateur','Valeur','Mail envoyé','Retour mail','Deadline','Procédure','Statut','Action réalisée'], entries, tb);
+    const apply = () => renderRows(r => {
+      const q = inp.value.toLowerCase(); const f = sel.value;
+      if (q && !r._raw.includes(q)) return false;
+      if (f === '❌ EN RETARD' && !r._over) return false;
+      if (f === '⏳ À faire' && (r._over || r.cells[8].includes('Fait'))) return false;
+      if (f === '✅ Fait' && !r.cells[8].includes('Fait')) return false;
+      if (f === '🔴 Dérogatoire' && !r.cells[7].includes('Dérogatoire')) return false;
+      return true;
+    });
+    inp.oninput = apply; sel.onchange = apply;
     return;
   }
   if (id === 'multi'){
