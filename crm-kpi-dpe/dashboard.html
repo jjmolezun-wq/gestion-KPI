@@ -297,7 +297,7 @@ const tabsDef = [
   ['synth', '📊 Synthèse'],
   ...DATES.map(d => [d, '📅 KPI ' + DATA[d].label]),
   ['err', '⚠️ Erreurs dates'], ['gap', '❌ Actions manquantes'],
-  ['susp', '🚫 Suspensions'], ['recv', '✅ Recevabilités'], ['multi', '🔴 Multi-dates'], ['mails', '📧 Mails à envoyer 01/10 (' + (DATA.mails ? DATA.mails.length : 0) + ')'], ['journal', '📒 Journal / En retard'], ['saisie', '📝 Saisie'], ['dossiers', '📁 Dossiers certifiés'],
+  ['susp', '🚫 Suspensions'], ['recv', '✅ Recevabilités'], ['multi', '🔴 Multi-dates'], ['mails', '📧 Mails à envoyer 01/10 (' + (DATA.mails ? DATA.mails.length : 0) + ')'], ['todo', '🎯 À FAIRE 01/10'], ['journal', '📒 Journal / En retard'], ['saisie', '📝 Saisie'], ['dossiers', '📁 Dossiers certifiés'],
 ];
 const tabs = document.getElementById('tabs');
 tabsDef.forEach(([id, label], i) => {
@@ -417,6 +417,35 @@ function render(id, panel){
   }
   if (DATES.includes(id)){
     renderKPI(panel, id, id !== DATES[DATES.length-1]);
+    return;
+  }
+  if (id === 'todo'){
+    const da = DATA['2026-10-01'];
+    panel.insertAdjacentHTML('beforeend', `<p style="margin:10px 0;font-size:13px;color:#374151">🎯 <b>Extraction du ${da.label}</b> — ce qu'il reste à faire, certifié par certifié. Filtre « Tous les types » → « ❌ À FAIRE » pour n'afficher que ce qui reste à faire.</p>`);
+    const tb = toolbar(panel, ()=>{});
+    tb.setTypes(['❌ À FAIRE', '✅ Fait']);
+    const rows = da.records.filter(r => !r.radie).map(r=>{
+      const mailOk = !!r.mail_envoye, retOk = !!r.date_retour, ctrlOk = !!(r.real_surv_doc || r.rdv_cso), recvOk = !!r.recevabilite, suspOk = !!r.suspendus;
+      const todo = !(mailOk && (retOk || suspOk) && ctrlOk && recvOk) || (r.is_nombre && !suspOk && !retOk);
+      const statut = todo ? '❌ À FAIRE' : '✅ Fait';
+      return { cells:[
+        `<b>${esc(r.key)}</b>`, esc(r.indicateur) || '-', esc(r.valeur)+' '+esc(r.unite),
+        mailOk ? '<span class="tag ok">✅ '+esc(r.mail_envoye)+(r['fichier_retour']?' 📎':'')+'</span>' : '<span class="tag crit">❌ NON ENVOYÉ</span>',
+        retOk ? '<span class="tag ok">✅ '+esc(r.date_retour)+'</span>' : (suspOk ? '<span class="tag susp">🚫 suspendu</span>' : '<span class="tag crit">❌ pas de retour</span>'),
+        ctrlOk ? '<span class="tag ok">✅ '+(esc(r.real_surv_doc)||esc(r.rdv_cso))+(r['fichier_real_surv_doc']||r['fichier_rdv_cso']?' 📎':'')+'</span>' : '<span class="tag crit">❌ aucun contrôle</span>',
+        recvOk ? '<span class="tag ok">✅ '+esc(r.recevabilite)+(r['fichier_recevabilite']?' 📎':'')+'</span>' : '<span class="tag crit">❌ non estimée</span>',
+        (esc(r.action_menee) || '-') + (r['fichier_action_menee'] ? ' 📎' : ''),
+        `<span class="tag ${todo?'crit':'ok'}">${statut}</span>`,
+        (r.gaps&&r.gaps.length) ? '<span class="tag warn">'+esc(r.gaps.join(' ; '))+'</span>' : '',
+      ], _raw:(r.key+' '+r.indicateur).toLowerCase(), _desact: isDesact(r.indicateur, r.valeur), _todo: statut };
+    });
+    const renderRows = makeTable(panel, ['Certifié','Indicateur','Valeur','📧 Mail','📨 Retour','🔍 Contrôle','✅ Recevabilité','⚙️ Action menée','Statut','Détails'], rows, tb);
+    const inp = panel.querySelector('input'), sel = panel.querySelector('select');
+    const apply = () => renderRows(r => r._raw.includes(inp.value.toLowerCase()) && (!sel.value || r._todo === sel.value));
+    inp.oninput = apply; sel.onchange = apply;
+    apply();
+    const nTodo = rows.filter(r=>r._todo==='❌ À FAIRE').length;
+    panel.insertAdjacentHTML('beforeend', `<p style="margin:8px 0;font-size:13px"><span class="tag crit">❌ ${nTodo} à faire</span> <span class="tag ok">✅ ${rows.length-nTodo} faits</span> sur ${rows.length} signalements au 01/10/2026</p>`);
     return;
   }
   if (id === 'err'){
