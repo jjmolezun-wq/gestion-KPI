@@ -258,7 +258,6 @@ function render(id, panel){
     // second select: tri par indicateur
     const sel0 = panel.querySelector('select');
     const selInd = sel0.cloneNode(true);
-    selInd.insertAdjacentHTML('afterend', '');
     sel0.parentNode.insertBefore(selInd, sel0.nextSibling);
     selInd.innerHTML = '<option value="">Tous indicateurs</option><option>🔴 Nombre >1000 (dépassement)</option><option>Nombre (autre)</option><option>Seuil</option><option>Désactivé</option><option>Distance</option><option>Clim</option>';
     const sel = sel0, inp = panel.querySelector('input');
