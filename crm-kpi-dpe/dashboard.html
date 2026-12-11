@@ -73,10 +73,12 @@
 function getEdits(){ try { return JSON.parse(localStorage.getItem('crmEdits') || '[]'); } catch(e) { return []; } }
 function applyLocalEdits(){
   const edits = getEdits();
+  const norm = s => String(s || '').toUpperCase().replace(/\s+/g, ' ').trim();
   edits.forEach(e => {
-    DATES.forEach(d => DATA[d].records.forEach(r => { if (r.key === e.key) { r[e.field] = e.value; if (e.date) r[e.field + '_date'] = e.date; if (e.file) { r['fichier_retour'] = e.file.name; r['fichier_retour_data'] = e.file.data; r['fichier_retour_size'] = e.file.size; } } }));
-    DATA.mails.forEach(m => { if (m.key === e.key) m[e.field] = e.value; });
-    if (e.field === 'mail_envoye') DATA.mails = DATA.mails.filter(m => m.key !== e.key);
+    const ek = norm(e.key);
+    DATES.forEach(d => DATA[d].records.forEach(r => { if (norm(r.key) === ek) { r[e.field] = e.value; if (e.date) r[e.field + '_date'] = e.date; if (e.file) { r['fichier_retour'] = e.file.name; r['fichier_retour_data'] = e.file.data; r['fichier_retour_size'] = e.file.size; } } }));
+    DATA.mails.forEach(m => { if (norm(m.key) === ek) m[e.field] = e.value; });
+    if (e.field === 'mail_envoye') DATA.mails = DATA.mails.filter(m => norm(m.key) !== ek);
   });
 }
 
