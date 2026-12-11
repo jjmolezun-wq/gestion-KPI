@@ -4,13 +4,13 @@
 - Envoi au plus tard : **08/10/2026** (1 semaine)
 - Procédure dérogatoire (>1000 DPE) : réponse sous 2 semaines → avant le **22/10/2026**
 - Procédure classique : contrôle avant le **31/10/2026** (1 mois)
-- **89 brouillons** dont **1** en procédure dérogatoire
-- ⚠️ 36 sans adresse e-mail retrouvée
+- **89 brouillons** dont **1** dérogatoire(s): DIALLO Soulayemane
+- ⚠️ 49 sans adresse e-mail retrouvée
 
 ---
 
 ## 1. ADAM Aurelien — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : diagargonne@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 27.11 % | seuil 22.52
 
@@ -56,7 +56,7 @@ Site : lcp-certification.fr
 ---
 
 ## 3. AMLAL Yassine — CLASSIQUE
-- **Destinataire** : Nombre
+- **Destinataire** : yassine.amlal@hotmail.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 795  | seuil 695.5
 
@@ -79,7 +79,7 @@ Site : lcp-certification.fr
 ---
 
 ## 4. BADIENGUILA NDAMBA Paja Rich Djof — CLASSIQUE
-- **Destinataire** : Distance
+- **Destinataire** : contact@badis-expertise.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 25.91 % | seuil 22.52
 
@@ -102,7 +102,7 @@ Site : lcp-certification.fr
 ---
 
 ## 5. BARBIER Anthony — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : barbier.anthony2@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 36.65 % | seuil 28.16
 
@@ -125,7 +125,7 @@ Site : lcp-certification.fr
 ---
 
 ## 6. BARRERE Rémi — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : remibarrrere@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 25 % | seuil 22.52
 
@@ -171,7 +171,7 @@ Site : lcp-certification.fr
 ---
 
 ## 8. BOURREE Laurie — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : l.bourree@orne-expertise.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 26.42 % | seuil 22.52
 
@@ -194,7 +194,7 @@ Site : lcp-certification.fr
 ---
 
 ## 9. BOUSCARLE Adrien — CLASSIQUE
-- **Destinataire** : Nombre
+- **Destinataire** : bouscarle.adrien@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Très probable | valeur 866  | seuil 854.4
 
@@ -263,7 +263,7 @@ Site : lcp-certification.fr
 ---
 
 ## 12. BUSUIOC OCTAVIAN — CLASSIQUE
-- **Destinataire** : Seuil
+- **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Très probable | valeur 21.82 % | seuil 17.55
 
@@ -309,7 +309,7 @@ Site : lcp-certification.fr
 ---
 
 ## 14. CAULIER Pierre — CLASSIQUE
-- **Destinataire** : Nombre
+- **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 734  | seuil 695.5
 
@@ -332,7 +332,7 @@ Site : lcp-certification.fr
 ---
 
 ## 15. CHAOUAT David — CLASSIQUE
-- **Destinataire** : Nombre
+- **Destinataire** : diagpot@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Très probable | valeur 872  | seuil 854.4
 
@@ -355,7 +355,7 @@ Site : lcp-certification.fr
 ---
 
 ## 16. CHARTIER UGO — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : u.chartier@diagtis.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 39.200000000000003 % | seuil 28.16
 
@@ -401,7 +401,7 @@ Site : lcp-certification.fr
 ---
 
 ## 18. COURBET Elise — CLASSIQUE
-- **Destinataire** : Nombre
+- **Destinataire** : grenoble@activexpertise.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 713  | seuil 695.5
 
@@ -424,7 +424,7 @@ Site : lcp-certification.fr
 ---
 
 ## 19. CRÉDIT Jérôme — CLASSIQUE
-- **Destinataire** : Climatisation
+- **Destinataire** : jerome.credit@yahoo.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 23.51 % | seuil 22.52
 
@@ -447,7 +447,7 @@ Site : lcp-certification.fr
 ---
 
 ## 20. DARNAUD Benoît — CLASSIQUE
-- **Destinataire** : Nombre
+- **Destinataire** : benoitdarnaud@orange.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 736  | seuil 695.5
 
@@ -470,7 +470,7 @@ Site : lcp-certification.fr
 ---
 
 ## 21. DESLOGE Thierry — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : thierry.desloge@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 26.43 % | seuil 22.52
 
@@ -516,7 +516,7 @@ Site : lcp-certification.fr
 ---
 
 ## 23. DIALLO Soulayemane — DÉROGATOIRE (Nombre>1000)
-- **Destinataire** : Désactivé
+- **Destinataire** : soulayemane.diallo@ac-environnement.com
 - **Objet** : LCP - Demande de justifications sur circonstances exceptionnelles ayant permis de réaliser plus de 1000 DPE en une année
 - **Indicateur** : Nombre | Très probable | valeur 1 206  | seuil 854.4
 
@@ -547,7 +547,7 @@ Site : lcp-certification.fr
 ---
 
 ## 24. DIALLO Soulayemane — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : soulayemane.diallo@ac-environnement.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 39.270000000000003 % | seuil 28.16
 
@@ -570,7 +570,7 @@ Site : lcp-certification.fr
 ---
 
 ## 25. DIB Alexandre — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 40.479999999999997 % | seuil 28.16
 
@@ -662,7 +662,7 @@ Site : lcp-certification.fr
 ---
 
 ## 29. DURAND Julien — CLASSIQUE
-- **Destinataire** : Nombre
+- **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Très probable | valeur 959  | seuil 854.4
 
@@ -708,7 +708,7 @@ Site : lcp-certification.fr
 ---
 
 ## 31. FAVIER Michel — CLASSIQUE
-- **Destinataire** : Nombre
+- **Destinataire** : favier77@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 833  | seuil 695.5
 
@@ -731,7 +731,7 @@ Site : lcp-certification.fr
 ---
 
 ## 32. FERNANDES Alexandre — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 23.13 % | seuil 22.52
 
@@ -754,7 +754,7 @@ Site : lcp-certification.fr
 ---
 
 ## 33. FERNANDES Carlos — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 24.49 % | seuil 22.52
 
@@ -777,7 +777,7 @@ Site : lcp-certification.fr
 ---
 
 ## 34. GARDON Gérald — CLASSIQUE
-- **Destinataire** : Nombre
+- **Destinataire** : gepok@hotmail.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 751  | seuil 695.5
 
@@ -846,7 +846,7 @@ Site : lcp-certification.fr
 ---
 
 ## 37. GRENERON Matthieu — CLASSIQUE
-- **Destinataire** : Nombre
+- **Destinataire** : matthieu.greneron@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 748  | seuil 695.5
 
@@ -869,7 +869,7 @@ Site : lcp-certification.fr
 ---
 
 ## 38. GUITTEAUD Slenny — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : slenny.gt@orange.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 39.9 % | seuil 28.16
 
@@ -961,7 +961,7 @@ Site : lcp-certification.fr
 ---
 
 ## 42. JAMAL Ayoub — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 23.26 % | seuil 22.52
 
@@ -984,7 +984,7 @@ Site : lcp-certification.fr
 ---
 
 ## 43. JAVAUX Alexis — CLASSIQUE
-- **Destinataire** : Nombre
+- **Destinataire** : alexis.javaux@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 778  | seuil 695.5
 
@@ -1007,7 +1007,7 @@ Site : lcp-certification.fr
 ---
 
 ## 44. JOLY Edouard — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : edouard@qualice-diagnostics.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 31.89 % | seuil 28.16
 
@@ -1053,7 +1053,7 @@ Site : lcp-certification.fr
 ---
 
 ## 46. JOSIERE laurent — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 23.46 % | seuil 22.52
 
@@ -1122,7 +1122,7 @@ Site : lcp-certification.fr
 ---
 
 ## 49. LAULERGUE ERIC — CLASSIQUE
-- **Destinataire** : Distance
+- **Destinataire** : contact@audit-dpe.immo
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 24.29 % | seuil 22.52
 
@@ -1145,7 +1145,7 @@ Site : lcp-certification.fr
 ---
 
 ## 50. LELOUP Vincent — CLASSIQUE
-- **Destinataire** : Nombre
+- **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 741  | seuil 695.5
 
@@ -1237,7 +1237,7 @@ Site : lcp-certification.fr
 ---
 
 ## 54. MBOMA Yannick — CLASSIQUE
-- **Destinataire** : Nombre
+- **Destinataire** : contact@homy-diagnostic.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 828  | seuil 695.5
 
@@ -1260,7 +1260,7 @@ Site : lcp-certification.fr
 ---
 
 ## 55. MINEL JEROME — CLASSIQUE
-- **Destinataire** : Distance
+- **Destinataire** : minel.jerome@orange.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 30.59 % | seuil 28.16
 
@@ -1283,7 +1283,7 @@ Site : lcp-certification.fr
 ---
 
 ## 56. MONTEIRO Alexis — CLASSIQUE
-- **Destinataire** : Climatisation
+- **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 32.369999999999997 % | seuil 28.16
 
@@ -1306,7 +1306,7 @@ Site : lcp-certification.fr
 ---
 
 ## 57. MOUNIR Karim — CLASSIQUE
-- **Destinataire** : Nombre
+- **Destinataire** : karim1003@hotmail.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 764  | seuil 695.5
 
@@ -1352,7 +1352,7 @@ Site : lcp-certification.fr
 ---
 
 ## 59. NIESCHALK Jean-Christophe — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : espacerelaxeau@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 26.98 % | seuil 22.52
 
@@ -1421,7 +1421,7 @@ Site : lcp-certification.fr
 ---
 
 ## 62. NZE Jorris — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : joris.nze@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 26.54 % | seuil 22.52
 
@@ -1490,7 +1490,7 @@ Site : lcp-certification.fr
 ---
 
 ## 65. PELEMAN Camille — CLASSIQUE
-- **Destinataire** : Nombre
+- **Destinataire** : camille@deaimmo.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 703  | seuil 695.5
 
@@ -1513,7 +1513,7 @@ Site : lcp-certification.fr
 ---
 
 ## 66. PERRIER Bertrand — CLASSIQUE
-- **Destinataire** : Seuil
+- **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Probable | valeur 16.329999999999998 % | seuil 15.09
 
@@ -1536,7 +1536,7 @@ Site : lcp-certification.fr
 ---
 
 ## 67. PETTIER JEAN-GAEL — CLASSIQUE
-- **Destinataire** : Nombre
+- **Destinataire** : jg.pettier@activexpertise.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 702  | seuil 695.5
 
@@ -1559,7 +1559,7 @@ Site : lcp-certification.fr
 ---
 
 ## 68. PIERSON Guillaume — CLASSIQUE
-- **Destinataire** : Nombre
+- **Destinataire** : g.pierson@activexpertise.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Probable | valeur 812  | seuil 695.5
 
@@ -1582,7 +1582,7 @@ Site : lcp-certification.fr
 ---
 
 ## 69. POITEVIN Sophie — CLASSIQUE
-- **Destinataire** : Nombre
+- **Destinataire** : spo@ld2i.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Très probable | valeur 933  | seuil 854.4
 
@@ -1628,7 +1628,7 @@ Site : lcp-certification.fr
 ---
 
 ## 71. POUPARD Roméo — CLASSIQUE
-- **Destinataire** : Nombre
+- **Destinataire** : romeopoupard@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 - **Indicateur** : Nombre | Très probable | valeur 893  | seuil 854.4
 
@@ -1674,7 +1674,7 @@ Site : lcp-certification.fr
 ---
 
 ## 73. QUINONERO Patrice — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : contact@metrecarre.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 25.09 % | seuil 22.52
 
@@ -1743,7 +1743,7 @@ Site : lcp-certification.fr
 ---
 
 ## 76. RIVALIN Lilian — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : contactpro.rivalin@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 30.46 % | seuil 28.16
 
@@ -1789,7 +1789,7 @@ Site : lcp-certification.fr
 ---
 
 ## 78. SAINT ANDRE Johan — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 24.37 % | seuil 22.52
 
@@ -1812,7 +1812,7 @@ Site : lcp-certification.fr
 ---
 
 ## 79. SANTOS Alexis — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : alex_jsp@yahoo.fr
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Très probable | valeur 28.57 % | seuil 28.16
 
@@ -1927,7 +1927,7 @@ Site : lcp-certification.fr
 ---
 
 ## 84. TIGNOL Florian — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : tignol.florian@tignolbeton.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Très probable | valeur 19.23 % | seuil 17.55
 
@@ -1950,7 +1950,7 @@ Site : lcp-certification.fr
 ---
 
 ## 85. VALLERY-RADOT Cyril — CLASSIQUE
-- **Destinataire** : Désactivé
+- **Destinataire** : vr.cyril@gmail.com
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 - **Indicateur** : Désactivé | Probable | valeur 26.89 % | seuil 22.52
 
@@ -2042,7 +2042,7 @@ Site : lcp-certification.fr
 ---
 
 ## 89. ZAFIROVIC Jérôme — CLASSIQUE
-- **Destinataire** : Seuil
+- **Destinataire** : ⚠️ EMAIL MANQUANT
 - **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 - **Indicateur** : Seuil | Probable | valeur 15.79 % | seuil 15.09
 
