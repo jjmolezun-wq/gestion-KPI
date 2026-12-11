@@ -6028,7 +6028,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "AIT AISSA DJAMAL",
@@ -6039,7 +6041,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "AKARSU IBRAHIM",
@@ -6050,7 +6054,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "AMLAL YASSINE",
@@ -6062,7 +6068,9 @@
             "⚠️ Action menée non renseignée malgré réalisation d'un contrôle"
           ],
           "mail_envoye": "10/10/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "APAIRE ALEXANDRE",
@@ -6073,7 +6081,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BARBE SOPHIE",
@@ -6084,7 +6094,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BARBIER ANTHONY",
@@ -6095,7 +6107,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "21/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "BARRÉ MARC",
@@ -6106,7 +6120,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BAYZELON CHARLES HENRI",
@@ -6117,7 +6133,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BELBRINI MANAR",
@@ -6128,7 +6146,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "14/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "BEN BRAHIM SOHAEL",
@@ -6139,7 +6159,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BOIZIAU SARAH",
@@ -6150,7 +6172,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BOSQUET ALBAN",
@@ -6161,7 +6185,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BOULAY MARGAUX",
@@ -6172,7 +6198,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "N'est plus chez LCP depuis longtemps",
+          "fichier_retour": ""
         },
         {
           "key": "BREGERE MARC",
@@ -6183,7 +6211,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "CAMBUS LAURENT",
@@ -6194,7 +6224,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "CARRERE PIERRE",
@@ -6205,7 +6237,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "22/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "CATHERINE CHRISTOPHE",
@@ -6216,7 +6250,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "CELESCHI ROMAIN",
@@ -6227,7 +6263,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "CHARTIER UGO",
@@ -6238,7 +6276,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "12/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "CHEN CÉDRIC",
@@ -6249,7 +6289,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "CLAUDE GRÉGORY",
@@ -6260,7 +6302,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "DARNAUD BENOÎT",
@@ -6272,7 +6316,9 @@
             "⚠️ Action menée non renseignée malgré réalisation d'un contrôle"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "DELFY ADAM",
@@ -6283,7 +6329,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "DE OLIVEIRA FERNANDO",
@@ -6294,7 +6342,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "DIALLO MAMADOU ALPHA",
@@ -6306,7 +6356,9 @@
             "⚠️ Action menée non renseignée malgré réalisation d'un contrôle"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "DIALLO SOULAYEMANE",
@@ -6317,7 +6369,9 @@
             "⚠️ Action menée non renseignée malgré réalisation d'un contrôle"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "20/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "DURAND DAMIEN",
@@ -6328,7 +6382,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "12/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "EMILIE SARRE",
@@ -6339,7 +6395,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "FICHTER THOMAS",
@@ -6350,7 +6408,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "FIGUEIREDO GOMES SERGIO MIGUEL",
@@ -6361,7 +6421,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "FRISBEY FREDERICK",
@@ -6372,7 +6434,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "GATTEFOSSE LAURENT",
@@ -6383,7 +6447,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "GAUTREAU CÉDRIC",
@@ -6394,7 +6460,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "15/01/20026",
+          "fichier_retour": ""
         },
         {
           "key": "GELB DIDIER",
@@ -6405,7 +6473,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "GOMES SYLVAIN",
@@ -6416,7 +6486,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "GUNALONS JACQUES",
@@ -6427,7 +6499,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "HAMMI HICHEM",
@@ -6439,7 +6513,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "JAY CHRISTOPHE",
@@ -6450,7 +6526,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "13/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "JOBERT ALEXANDRE",
@@ -6461,7 +6539,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "KLOCK SONIA",
@@ -6472,7 +6552,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "LAKEHAL SOFIANE",
@@ -6483,7 +6565,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "LALANNE PASCAL",
@@ -6494,7 +6578,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "LAULERGUE ERIC",
@@ -6505,7 +6591,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "LETROUX SABRINA",
@@ -6516,7 +6604,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "16/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "MARTINEZ ANTONIO",
@@ -6527,7 +6617,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "MBOMA YANNICK",
@@ -6538,7 +6630,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "26/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "METZGER FRANCK",
@@ -6549,7 +6643,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "MEURGEY CHRISTOPHE",
@@ -6560,7 +6656,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "14/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "MINEL JEROME",
@@ -6571,7 +6669,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "12/10/2026",
+          "fichier_retour": ""
         },
         {
           "key": "PASTISSON YOHAN",
@@ -6582,7 +6682,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "PICHARD PIERRE",
@@ -6593,7 +6695,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "PISSOT JEROME",
@@ -6604,7 +6708,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "POITEVIN SOPHIE",
@@ -6616,7 +6722,9 @@
             "⚠️ Action menée non renseignée malgré réalisation d'un contrôle"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "POUJOL LAURENT",
@@ -6627,7 +6735,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "RICHARDEAU ANTHONY",
@@ -6638,7 +6748,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "RIOLAND JULIEN",
@@ -6649,7 +6761,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "RIVALIN LILIAN",
@@ -6660,7 +6774,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "RONCEUX PATRICK",
@@ -6671,7 +6787,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "ROUSSELET JOSEPH",
@@ -6682,7 +6800,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "21/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "RUE DIDIER",
@@ -6693,7 +6813,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "RUS PATRICK",
@@ -6704,7 +6826,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "SOL SÉBASTIEN",
@@ -6715,7 +6839,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "SOUCHON NICOLAS",
@@ -6727,7 +6853,9 @@
             "⚠️ Action menée non renseignée malgré réalisation d'un contrôle"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "TAVERNIER GERMAIN",
@@ -6739,7 +6867,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "TEBOUL YISRAËL",
@@ -6751,7 +6881,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "TEYSSIER CHRISTOPHE",
@@ -6762,7 +6894,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "TEYTAUD LAURENT",
@@ -6773,7 +6907,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "TIGNOL FLORIAN",
@@ -6784,7 +6920,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "VALLERY-RADOT CYRIL",
@@ -6795,7 +6933,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "19/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "VANGILWE EMLYN",
@@ -6806,7 +6946,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "WINTER DAMIEN-JOHAN",
@@ -6817,7 +6959,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "YAMAN GOKHAN",
@@ -6829,7 +6973,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "NOM PRÉNOM",
@@ -6840,7 +6986,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "Envoi 1ère notification",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "Date retour explication",
+          "fichier_retour": ""
         },
         {
           "key": "ADANI BASTIEN",
@@ -6851,7 +6999,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "02/02/2026",
+          "fichier_retour": ""
         },
         {
           "key": "ARNAU JEAN-PAUL",
@@ -6862,7 +7012,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BACUET FRÉDÉRIC",
@@ -6873,7 +7025,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "14/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "BADIENGUILA NDAMBA PAJA RICH DJOF",
@@ -6884,7 +7038,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "26/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "BAILLY NATHALIE",
@@ -6895,7 +7051,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BAKKYCH ADIL",
@@ -6906,7 +7064,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BARRERE RÉMI",
@@ -6917,7 +7077,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BENHAMOU JEROME",
@@ -6929,7 +7091,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BERARD WILLIAM",
@@ -6940,7 +7104,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BERNARD JOHAN",
@@ -6951,7 +7117,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BERTHOD THIERRY",
@@ -6962,7 +7130,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "03/02/2026",
+          "fichier_retour": ""
         },
         {
           "key": "BOCAHUT FREDDY",
@@ -6973,7 +7143,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BOUJEMAOUI SOFIANE",
@@ -6984,7 +7156,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "20/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "BOURREE LAURIE",
@@ -6995,7 +7169,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BOUTONNET JÉRÉMY",
@@ -7006,7 +7182,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "12/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "BRENNSTUHL LAURA",
@@ -7017,7 +7195,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "12/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "BYRKA TOMASZ",
@@ -7028,7 +7208,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "28/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "CHANOT JÉRÔME",
@@ -7040,7 +7222,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "19/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "CHERBLAND CHRISTOPHE",
@@ -7051,7 +7235,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "20/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "CHITOROG CONSTANTIN",
@@ -7062,7 +7248,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "20/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "CLEMENT NICOLAS",
@@ -7073,7 +7261,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "28/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "COURBET ELISE",
@@ -7085,7 +7275,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "20/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "CRÉDIT JÉRÔME",
@@ -7096,7 +7288,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "20/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "30/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "CROMBEZ LAURENT",
@@ -7107,7 +7301,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "20/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "CURVAL CARLOS",
@@ -7119,7 +7315,9 @@
             "⚠️ Action menée non renseignée malgré réalisation d'un contrôle"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "DELENCLOS LAURENT",
@@ -7130,7 +7328,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "20/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "DILLINGER SYLVIE",
@@ -7141,7 +7341,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "20/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "DUMAN OGUZ",
@@ -7153,7 +7355,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "20/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "DUMRUK PASCAL",
@@ -7165,7 +7369,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "20/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "DUTHE CHRISTOPHE",
@@ -7177,7 +7383,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "20/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "DUVAL FRÉDÉRIC",
@@ -7188,7 +7396,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "20/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "DUVILLE ANGÉLIQUE",
@@ -7199,7 +7409,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "20/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "ECHARRAKI ENNIOU SALIM",
@@ -7210,7 +7422,9 @@
             "⚠️ Action menée non renseignée malgré réalisation d'un contrôle"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "29/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "ESCHARAVIL WILLIAM",
@@ -7221,7 +7435,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "20/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "EYNARD JONATHAN",
@@ -7232,7 +7448,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "20/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "FALLER MAXIME",
@@ -7244,7 +7462,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "20/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "FAVIER MICHEL",
@@ -7255,7 +7475,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "10/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "GALEYRAND FLORIAN",
@@ -7266,7 +7488,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "20/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "GARCIA JEREMY",
@@ -7277,7 +7501,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "12/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "GARNAUD GAËL",
@@ -7288,7 +7514,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "14/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "GAUTHERON FABRICE",
@@ -7299,7 +7527,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "20/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "GIROT MATTHIEU",
@@ -7310,7 +7540,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "12/02/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "GOUSSÉ ALEXIA",
@@ -7321,7 +7553,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "10/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "GRENERON MATTHIEU",
@@ -7333,7 +7567,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "12/02/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "GUITTEAUD SLENNY",
@@ -7344,7 +7580,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "12/02/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "HALLEY STÉPHANE",
@@ -7355,7 +7593,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "22/10/2026",
+          "fichier_retour": ""
         },
         {
           "key": "HEGO JEAN-PHILIPPE",
@@ -7366,7 +7606,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "21/11/2036",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "HELMSTETTER FRANCK",
@@ -7377,7 +7619,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "12/02/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "HERNANDEZ DAVID",
@@ -7388,7 +7632,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "12/02/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "IZARD SIMON",
@@ -7400,7 +7646,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "12/02/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "JACQUILLER FREDERIC",
@@ -7411,7 +7659,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "12/02/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "JAVAUX ALEXIS",
@@ -7423,7 +7673,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "12/02/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "JOACHIM EDOUARD",
@@ -7434,7 +7686,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "12/02/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "KASSALI ABDESAMADE",
@@ -7445,7 +7699,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "12/02/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "16/02/2026",
+          "fichier_retour": ""
         },
         {
           "key": "KOWALSKI FRÉDÉRIC",
@@ -7456,7 +7712,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "16/03/2026",
+          "fichier_retour": ""
         },
         {
           "key": "LACOMBE JULIE",
@@ -7467,7 +7725,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "11/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "LE FORT QUENTIN",
@@ -7478,7 +7738,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "11/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "LEONARD CÉDRIC",
@@ -7489,7 +7751,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "11/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "LETARD SYLVAIN",
@@ -7500,7 +7764,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "11/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "LEY MATHIS",
@@ -7512,7 +7778,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "11/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "LOEWENGUTH MICKAËL",
@@ -7524,7 +7792,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "11/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "LOZE THOMAS",
@@ -7535,7 +7805,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "13/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "LUCAND JEAN-FRANÇOIS",
@@ -7546,7 +7818,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "16/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "MARIUS N'RICK",
@@ -7557,7 +7831,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "20/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "MARTEL SIMON",
@@ -7568,7 +7844,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "MAS ANTHONY",
@@ -7579,7 +7857,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "MEDJKOUNE SEBASTIEN",
@@ -7591,7 +7871,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "MEJEAN JULIEN",
@@ -7602,7 +7884,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "06/04/2026",
+          "fichier_retour": ""
         },
         {
           "key": "MENOUAIS FLORENT",
@@ -7613,7 +7897,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "20/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "MERLIN ALBAN",
@@ -7624,7 +7910,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "MINEL LOUIS",
@@ -7635,7 +7923,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "12/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "MORIN DEBORAH",
@@ -7646,7 +7936,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "MOUNIR KARIM",
@@ -7658,7 +7950,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "MUGNIER SONIA",
@@ -7669,7 +7963,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "NOBILE JESSY",
@@ -7680,7 +7976,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "NZE JORRIS",
@@ -7691,7 +7989,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "23/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "OUATMANI ABDELKRIM",
@@ -7702,7 +8002,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "PELEMAN CAMILLE",
@@ -7714,7 +8016,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "PEPIN MATHIAS",
@@ -7725,7 +8029,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "11/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "PERE NICOLAS",
@@ -7736,7 +8042,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "14/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "PERRON HILLARY",
@@ -7747,7 +8055,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "10/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "PERROT SYLVAIN",
@@ -7758,7 +8068,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "PETTIER JEAN-GAEL",
@@ -7769,7 +8081,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "25/03/2026",
+          "fichier_retour": ""
         },
         {
           "key": "PIERSON GUILLAUME",
@@ -7781,7 +8095,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "PRIEUR ANTHONY",
@@ -7792,7 +8108,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "21/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "PROUILLE JAUBERT LESLY",
@@ -7803,7 +8121,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "QUENNEVILLE OLIVIER",
@@ -7814,7 +8134,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "QUINONERO PATRICE",
@@ -7825,7 +8147,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "RAMBOURG SÉBASTIEN",
@@ -7836,7 +8160,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "16/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "RAYNAUD LUDOVIC",
@@ -7847,7 +8173,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "RENOU DAMIEN",
@@ -7858,7 +8186,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "SABATTIER FREDDY",
@@ -7869,7 +8199,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "SABBAN DAVID",
@@ -7880,7 +8212,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "12/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "SERY AUDE",
@@ -7891,7 +8225,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "SIMON BENJAMIN",
@@ -7903,7 +8239,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "SUBERCAZE LUDOVIC",
@@ -7914,7 +8252,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "10/01/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "13/01/2026",
+          "fichier_retour": ""
         },
         {
           "key": "TEKIN MEHMET",
@@ -7925,7 +8265,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "TIR MOHAMED",
@@ -7936,7 +8278,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "21/11/2036",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "WALLET JONATHAN",
@@ -7947,7 +8291,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "18/03/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         }
       ],
       "suspensions_no_response": [],
@@ -14313,7 +14659,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "26/05/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "AIT AISSA DJAMAL",
@@ -14325,7 +14673,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "26/05/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "26/05/2026",
+          "fichier_retour": ""
         },
         {
           "key": "AKARSU IBRAHIM",
@@ -14337,7 +14687,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "26/05/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "AMLAL YASSINE",
@@ -14349,7 +14701,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "26/05/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BARBIER ANTHONY",
@@ -14361,7 +14715,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "26/05/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BARRERE RÉMI",
@@ -14373,7 +14729,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "26/05/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BELBRINI MANAR",
@@ -14385,7 +14743,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "26/05/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BITON MAXIME",
@@ -14396,7 +14756,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur Biton,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que 19,78% de vos étiquettes DPE sont proches de la limite supérieure lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Très probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BOSQUET ALBAN",
@@ -14408,7 +14770,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "26/05/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BOULOC JEAN-MARC",
@@ -14419,7 +14783,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur BOULOC,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que vous avez saisi 10,91% de PAC Air/Air en mode chaud seul lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Très probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BOURREE LAURIE",
@@ -14431,7 +14797,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "26/05/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BREGERE MARC",
@@ -14443,7 +14811,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "26/05/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "CAMBUS LAURENT",
@@ -14455,7 +14825,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "26/05/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "CARRERE PIERRE",
@@ -14467,7 +14839,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "26/05/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "DIALLO SOULAYEMANE",
@@ -14479,7 +14853,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "Madame, Monsieur DIALLO,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que vous avez réalisé 1334 rapports DPE dans la dernière année, ce que l'ADEME considère comme manifestement irréalisable (voir https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052019615). Nous avons reçu des directives de la DHUP concernant ce cas que nous sommes tenus d’appliquer.\n\nNous vous demandons de nous fournir des justifications vous ayant permis de réaliser un tel nombre de diagnostics. \n\nEn l’absence d’éléments probants fournis sous un délai de deux semaines à compter d’aujourd’hui (avant le mercredi 22 avril 2026), votre certification sera suspendue pour un délai d’un mois maximum. \n\nEt en l’absence d’éléments probants à l’issue de ce délai d’un mois, votre certification sera retirée et les services de la répression des fraudes en seront informés. \n\nNous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "FORTUNAT JULIE",
@@ -14491,7 +14867,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur Fortunat,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que la distance parcourue entre chaque DPE est de 63,27km lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Très probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "FUSILLIER VALENTIN",
@@ -14502,7 +14880,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur Fusillier,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que 17,33% de vos étiquettes DPE sont proches de la limite supérieure lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Très probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "GARNIER GUILLAUME",
@@ -14513,7 +14893,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur GARNIER,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que vous avez saisi 10,24% de PAC Air/Air en mode chaud seul lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Très probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "HAMMI HICHEM",
@@ -14524,7 +14906,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "Madame, Monsieur HAMMI,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que vous avez réalisé 1484 rapports DPE dans la dernière année, ce que l'ADEME considère comme manifestement irréalisable (voir https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052019615). Nous avons reçu des directives de la DHUP concernant ce cas que nous sommes tenus d’appliquer.\n\nNous vous demandons de nous fournir des justifications vous ayant permis de réaliser un tel nombre de diagnostics. \n\nEn l’absence d’éléments probants fournis sous un délai de deux semaines à compter d’aujourd’hui (avant le mercredi 22 avril 2026), votre certification sera suspendue pour un délai d’un mois maximum. \n\nEt en l’absence d’éléments probants à l’issue de ce délai d’un mois, votre certification sera retirée et les services de la répression des fraudes en seront informés. \n\nNous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "22/04/2026",
+          "fichier_retour": ""
         },
         {
           "key": "LEMONNIER ANGELIQUE",
@@ -14535,7 +14919,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur LEMONNIER,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que la distance parcourue entre chaque DPE est de 57,95km lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Très probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "PERRIN JEAN",
@@ -14546,7 +14932,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur PERRIN,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que la distance parcourue entre chaque DPE est de 47,52km lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Très probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "POITEVIN SOPHIE",
@@ -14557,7 +14945,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "Madame, Monsieur POITEVIN,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que vous avez réalisé 1443 rapports DPE dans la dernière année, ce que l'ADEME considère comme manifestement irréalisable (voir https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052019615). Nous avons reçu des directives de la DHUP concernant ce cas que nous sommes tenus d’appliquer.\n\nNous vous demandons de nous fournir des justifications vous ayant permis de réaliser un tel nombre de diagnostics. \n\nEn l’absence d’éléments probants fournis sous un délai de deux semaines à compter d’aujourd’hui (avant le mercredi 22 avril 2026), votre certification sera suspendue pour un délai d’un mois maximum. \n\nEt en l’absence d’éléments probants à l’issue de ce délai d’un mois, votre certification sera retirée et les services de la répression des fraudes en seront informés. \n\nNous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "27/04/2026",
+          "fichier_retour": ""
         },
         {
           "key": "POUPARD ROMÉO",
@@ -14568,7 +14958,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "Madame, Monsieur POUPARD,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que vous avez réalisé 1060 rapports DPE dans la dernière année, ce que l'ADEME considère comme manifestement irréalisable (voir https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052019615). Nous avons reçu des directives de la DHUP concernant ce cas que nous sommes tenus d’appliquer.\n\nNous vous demandons de nous fournir des justifications vous ayant permis de réaliser un tel nombre de diagnostics. \n\nEn l’absence d’éléments probants fournis sous un délai de deux semaines à compter d’aujourd’hui (avant le mercredi 22 avril 2026), votre certification sera suspendue pour un délai d’un mois maximum. \n\nEt en l’absence d’éléments probants à l’issue de ce délai d’un mois, votre certification sera retirée et les services de la répression des fraudes en seront informés. \n\nNous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "24/04/2026",
+          "fichier_retour": ""
         },
         {
           "key": "ROYAL YVAN",
@@ -14579,7 +14971,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Mail envoyé",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "SCHOEMAEKER PHILIPPE",
@@ -14590,7 +14984,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "Madame, Monsieur SCHOEMAEKER,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que vous avez réalisé 964 rapports DPE dans la dernière année lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Très probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "TAVERNIER GERMAIN",
@@ -14601,7 +14997,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "Madame, Monsieur TAVERNIER,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que vous avez réalisé 1140 rapports DPE dans la dernière année, ce que l'ADEME considère comme manifestement irréalisable (voir https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052019615). Nous avons reçu des directives de la DHUP concernant ce cas que nous sommes tenus d’appliquer.\n\nNous vous demandons de nous fournir des justifications vous ayant permis de réaliser un tel nombre de diagnostics. \n\nEn l’absence d’éléments probants fournis sous un délai de deux semaines à compter d’aujourd’hui (avant le mercredi 22 avril 2026), votre certification sera suspendue pour un délai d’un mois maximum. \n\nEt en l’absence d’éléments probants à l’issue de ce délai d’un mois, votre certification sera retirée et les services de la répression des fraudes en seront informés. \n\nNous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "21/04/2026",
+          "fichier_retour": ""
         },
         {
           "key": "ADAM AURELIEN",
@@ -14612,7 +15010,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur ADAM,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que 30,11% de vos DPE sont désactivés lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "AMBAL MICKAËL",
@@ -14623,7 +15023,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur AMBAL,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que la distance parcourue entre chaque DPE est de 39,02km lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BOUSCARLE ADRIEN",
@@ -14634,7 +15036,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "Madame, Monsieur BOUSCARLE,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que vous avez réalisé 775 rapports DPE dans la dernière année lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "CHAOUAT DAVID",
@@ -14645,7 +15049,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "Madame, Monsieur CHAOUAT,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que vous avez réalisé 756 rapports DPE dans la dernière année lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "CÔME ARNAUD",
@@ -14657,7 +15063,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur Côme,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que 13,27% de vos étiquettes DPE sont proches de la limite supérieure lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "DECHATRE SYLVIE",
@@ -14668,7 +15076,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur dechatre,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que 14,06% de vos étiquettes DPE sont proches de la limite supérieure lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "DESLOGE THIERRY",
@@ -14680,7 +15090,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur DESLOGE,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que 26,56% de vos DPE sont désactivés lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "FALCONE LAURENT",
@@ -14691,7 +15103,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur FALCONE,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que 26,26% de vos DPE sont désactivés lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "GAILLARD ESTEBAN",
@@ -14702,7 +15116,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur GAILLARD,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que 12,89% de vos étiquettes DPE sont proches de la limite supérieure lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "GARDON GÉRALD",
@@ -14713,7 +15129,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "Madame, Monsieur GARDON,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que vous avez réalisé 752 rapports DPE dans la dernière année lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "GAUSSENS ALEXIS",
@@ -14725,7 +15143,9 @@
             "⚠️ Action menée non renseignée malgré réalisation d'un contrôle"
           ],
           "mail_envoye": "Madame, Monsieur GAUSSENS,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que 26,37% de vos DPE sont désactivés lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "HOARAU SÉBASTIEN",
@@ -14736,7 +15156,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur HOARAU,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que 14,15% de vos étiquettes DPE sont proches de la limite supérieure lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "JARDILLIER JAMES",
@@ -14748,7 +15170,9 @@
             "⚠️ Action menée non renseignée malgré réalisation d'un contrôle"
           ],
           "mail_envoye": "Madame, Monsieur JARDILLIER,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que vous avez réalisé 784 rapports DPE dans la dernière année lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "JOLY EDOUARD",
@@ -14759,7 +15183,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur JOLY,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que 27,36% de vos DPE sont désactivés lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "LE DEIST SAMUEL",
@@ -14770,7 +15196,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur LE DEIST,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que la distance parcourue entre chaque DPE est de 46,5km lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "LOCTEAU CYRIL",
@@ -14781,7 +15209,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "Madame, Monsieur Locteau,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que vous avez réalisé 827 rapports DPE dans la dernière année lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "MOLINET ADRIEN",
@@ -14792,7 +15222,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur MOLINET,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que vous avez saisi 7,95% de PAC Air/Air en mode chaud seul lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "NIESCHALK JEAN-CHRISTOPHE",
@@ -14803,7 +15235,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur NIESCHALK,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que 26,86% de vos DPE sont désactivés lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "PEREZ-RUBIO TIFFANY",
@@ -14814,7 +15248,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur PEREZ-RUBIO,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que 13,46% de vos étiquettes DPE sont proches de la limite supérieure lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "REHAB LARBI",
@@ -14826,7 +15262,9 @@
             "⚠️ Action menée non renseignée malgré réalisation d'un contrôle"
           ],
           "mail_envoye": "Madame, Monsieur REHAB,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que la distance parcourue entre chaque DPE est de 41,92km lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "RODA PAOLO",
@@ -14837,7 +15275,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur RODA,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que 26,53% de vos DPE sont désactivés lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "SANTOS ALEXIS",
@@ -14848,7 +15288,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur Santos,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que 30,45% de vos DPE sont désactivés lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "UNY AURÉLIEN",
@@ -14859,7 +15301,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "Madame, Monsieur UNY,\n\nNous avons reçu la mise à jour des indicateurs de l'ADEME au 01/04/2026. L'ADEME nous signale que 12,71% de vos étiquettes DPE sont proches de la limite supérieure lors de l’année écoulée, ce qu’elle considère comme un seul d’irrégularité Probable. \n\nLa DHUP a fait passer des directives concernant les nouveaux indicateurs qui nous sont signalés que nous sommes tenus d’appliquer. Dans votre cas, nous devons procéder à un contrôle durant le mois d’avril. \n\nSi vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent. \n\nSi vous avez déjà réalisé vos contrôles de l’année du cours de certification DPE, un contrôle documentaire supplémentaire va être déclenché. \n\nNous restons à votre disposition pour toute information complémentaire et nous vous prions de bien vouloir agréer, Madame, Monsieur, l’expression de nos sincères salutations. ",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         }
       ],
       "suspensions_no_response": [],
@@ -20799,7 +21243,9 @@
             "⚠️ Action menée non renseignée malgré réalisation d'un contrôle"
           ],
           "mail_envoye": "17/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "AYACHE FATAH",
@@ -20810,7 +21256,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "17/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BAKKYCH ADIL",
@@ -20822,7 +21270,9 @@
             "⚠️ Action menée non renseignée malgré réalisation d'un contrôle"
           ],
           "mail_envoye": "17/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BARBION LAURENT",
@@ -20833,7 +21283,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "17/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BARON JEAN-GUILLAUME",
@@ -20845,7 +21297,9 @@
             "⚠️ Action menée non renseignée malgré réalisation d'un contrôle"
           ],
           "mail_envoye": "17/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BEN BRAHIM SOHAEL",
@@ -20856,7 +21310,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "17/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BENYAHI QUENTIN",
@@ -20868,7 +21324,9 @@
             "⚠️ Action menée non renseignée malgré réalisation d'un contrôle"
           ],
           "mail_envoye": "17/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BRUEL SAMUEL",
@@ -20880,7 +21338,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "17/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "BUSUIOC OCTAVIAN",
@@ -20892,7 +21352,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "17/07/2026",
-          "suspendus": "46212"
+          "suspendus": "46212",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "CAULIER PIERRE",
@@ -20903,7 +21365,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "17/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "DELFY ADAM",
@@ -20914,7 +21378,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "17/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "DIB ALEXANDRE",
@@ -20926,7 +21392,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": "46119"
+          "suspendus": "46119",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "DUMAN OGUZ",
@@ -20938,7 +21406,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "DURAND JULIEN",
@@ -20949,7 +21419,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "07/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "09/07/2026",
+          "fichier_retour": ""
         },
         {
           "key": "DURAND CLAUDE",
@@ -20961,7 +21433,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "FERNANDES ALEXANDRE",
@@ -20973,7 +21447,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "22/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "FERNANDES CARLOS",
@@ -20985,7 +21461,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "FORTIER NICOLAS",
@@ -20997,7 +21475,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "GAUDES REMUALD",
@@ -21009,7 +21489,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "GRENERON MATTHIEU",
@@ -21021,7 +21503,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "HAMMI HICHEM",
@@ -21033,7 +21517,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "07/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "JAMAL AYOUB",
@@ -21045,7 +21531,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "JOSIERE LAURENT",
@@ -21057,7 +21545,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "KUZBIK THOMAS",
@@ -21069,7 +21559,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "LAI LIONEL",
@@ -21081,7 +21573,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "LELOUP VINCENT",
@@ -21093,7 +21587,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "LEONARD CÉDRIC",
@@ -21105,7 +21601,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "MANGOT ALEXIS",
@@ -21117,7 +21615,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "MONTEIRO ALEXIS",
@@ -21129,7 +21629,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "MONTEIRO ALEXIS",
@@ -21141,7 +21643,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "MOREAUX MAXIME",
@@ -21153,7 +21657,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "MORIN PIERRE",
@@ -21165,7 +21671,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "NEZELOF JOHANN",
@@ -21177,7 +21685,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "PASTISSON YOHAN",
@@ -21189,7 +21699,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "PASTISSON YOHAN",
@@ -21201,7 +21713,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "PERRIER BERTRAND",
@@ -21213,7 +21727,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "PERRIGUEY JULIEN",
@@ -21225,7 +21741,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "POITEVIN SOPHIE",
@@ -21236,7 +21754,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "07/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "Pas de retour attendu",
+          "fichier_retour": ""
         },
         {
           "key": "POUPARD ROMÉO",
@@ -21248,7 +21768,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "07/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "RICHARDEAU ANTHONY",
@@ -21260,7 +21782,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "RODRIGUES DE CARVALHO JOSÉ",
@@ -21272,7 +21796,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "ROUTABOUL MAXIME",
@@ -21284,7 +21810,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "SABRE CÉDRIC",
@@ -21296,7 +21824,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "SAINT ANDRE JOHAN",
@@ -21308,7 +21838,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "SASSARY LUDOVIC",
@@ -21320,7 +21852,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "SCHOEMAEKER PHILIPPE",
@@ -21331,7 +21865,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "07/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "22/07/2026",
+          "fichier_retour": ""
         },
         {
           "key": "SOUCHON NICOLAS",
@@ -21342,7 +21878,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "07/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "13/07/2026",
+          "fichier_retour": ""
         },
         {
           "key": "SUERES DAYRAUT CHRISTELLE",
@@ -21354,7 +21892,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "TAVERNIER GERMAIN",
@@ -21366,7 +21906,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "TIGNOL FLORIAN",
@@ -21378,7 +21920,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "ZAFIROVIC JÉRÔME",
@@ -21390,7 +21934,9 @@
             "⚠️ Recevabilité non estimée"
           ],
           "mail_envoye": "20/07/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         }
       ],
       "suspensions_no_response": [
@@ -24391,7 +24937,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "07/10/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "HAMMI HICHEM",
@@ -24403,7 +24951,9 @@
             "❌ KPI Nombre>1000: suspension non prononcée malgré absence de réponse sous 2 semaines"
           ],
           "mail_envoye": "07/10/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "",
+          "fichier_retour": ""
         },
         {
           "key": "LOCTEAU CYRIL",
@@ -24414,7 +24964,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "07/10/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "25/11/2026",
+          "fichier_retour": ""
         },
         {
           "key": "SCHOEMAEKER PHILIPPE",
@@ -24425,7 +24977,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "07/10/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "Schoemaeker1000\\MailDemandeResiliation27-10-2026.pdf",
+          "fichier_retour": ""
         },
         {
           "key": "SOUCHON NICOLAS",
@@ -24436,7 +24990,9 @@
             "❌ Aucun contrôle (CD ou CSO) réalisé dans le mois suivant le signalement"
           ],
           "mail_envoye": "07/10/2026",
-          "suspendus": ""
+          "suspendus": "",
+          "date_retour": "19/10/2026",
+          "fichier_retour": ""
         }
       ],
       "suspensions_no_response": [
