@@ -22,7 +22,7 @@ jobs:
           from openpyxl import load_workbook
           import sys
           wb = load_workbook('crm-kpi-dpe/CRM_KPI_DPE_Exploitation.xlsx')
-          expected = ['Configuration', 'Synthèse', 'KPI 01-01-2025', 'KPI 01-04-2026',
+          expected = ['Configuration', 'Synthèse', 'KPI 01-01-2026', 'KPI 01-04-2026',
                       'KPI 01-07-2026', 'KPI 01-10-2026', 'Erreurs dates',
                       'Actions manquantes', 'Suspensions', 'Recevabilités',
                       'Multi-dates', 'Template 01-04-2027', '📒 Journal']
