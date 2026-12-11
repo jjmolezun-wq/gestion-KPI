@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CRM KPI DPE — Suivi des signalements ADEME</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+  body { background: #f4f6fb; color: #1f2937; }
+  header { background: linear-gradient(135deg, #1F3864, #2F5496); color: #fff; padding: 20px 30px; }
+  header h1 { font-size: 22px; }
+  header p { opacity: .85; font-size: 13px; margin-top: 4px; }
+  .cards { display: flex; flex-wrap: wrap; gap: 12px; padding: 16px 30px; }
+  .card { background: #fff; border-radius: 10px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(0,0,0,.08); min-width: 170px; flex: 1; }
+  .card h3 { font-size: 13px; color: #2F5496; margin-bottom: 6px; }
+  .card .big { font-size: 26px; font-weight: 700; }
+  .card .sub { font-size: 11px; color: #6b7280; margin-top: 2px; }
+  .card.red .big { color: #C00000; } .card.orange .big { color: #ED7D31; } .card.blue .big { color: #2F5496; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 30px; position: sticky; top: 0; background: #f4f6fb; padding-top: 6px; padding-bottom: 10px; z-index: 10; }
+  nav button { border: none; background: #fff; color: #1F3864; padding: 8px 14px; border-radius: 8px; cursor: pointer; font-size: 13px; font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+  nav button.active { background: #2F5496; color: #fff; }
+  nav button .badge { background: #C00000; color: #fff; border-radius: 10px; font-size: 10px; padding: 1px 6px; margin-left: 4px; }
+  main { padding: 0 30px 40px; }
+  .panel { display: none; }
+  .panel.active { display: block; }
+  .toolbar { display: flex; gap: 10px; margin: 12px 0; flex-wrap: wrap; align-items: center; }
+  .toolbar input, .toolbar select { padding: 7px 10px; border: 1px solid #d1d5db; border-radius: 7px; font-size: 13px; }
+  .toolbar input { flex: 1; min-width: 220px; }
+  .count { font-size: 12px; color: #6b7280; }
+  .tablewrap { overflow-x: auto; background: #fff; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  .compact .toolbar { margin: 0; background:#f9fafb; padding:8px 10px; border:1px solid #e5e7eb; border-bottom:none; border-radius:10px 10px 0 0; }
+  .compact .tablewrap { border-radius:0 0 10px 10px; box-shadow:none; border:1px solid #e5e7eb; border-top:none; }
+  table { border-collapse: collapse; width: 100%; font-size: 12px; }
+  th { background: #2F5496; color: #fff; padding: 8px 10px; text-align: left; position: sticky; top: 0; white-space: nowrap; cursor: pointer; }
+  td { padding: 7px 10px; border-bottom: 1px solid #eef1f6; vertical-align: top; }
+  tr:hover td { background: #f0f4ff; }
+  .tag { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; }
+  .tag.crit { background: #FFC7CE; color: #9C0006; }
+  .tag.warn { background: #FFEB9C; color: #9C6500; }
+  .tag.ok { background: #C6EFCE; color: #276221; }
+  .tag.susp { background: #F4B084; color: #833C00; }
+  .tag.info { background: #DDEBF7; color: #1F4E79; }
+  .multi3 td { background: #FFC7CE !important; font-weight: 600; }
+  .multi2 td { background: #FFF2CC !important; }
+  footer { padding: 16px 30px; font-size: 11px; color: #6b7280; border-top: 1px solid #e5e7eb; margin-top: 20px; }
+  .legend span { margin-right: 14px; font-size: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>📊 CRM KPI DPE — Suivi des signalements ADEME par certifié</h1>
+  <p style="margin-top:6px"><button onclick="loadData()" style="cursor:pointer;padding:4px 10px;border-radius:6px;border:none;background:#fff;color:#1F3864;font-weight:600">🔄 Rafraîchir les données (départs/retours de mails)</button> <span style="opacity:.7;font-size:11px">données: crm-data.json (mis à jour à chaque push)</span></p>
+  <p>Arrêtés du 16/06/2025 &amp; 28/07/2025 · Procédure classique : contrôle sous 1 mois · KPI Nombre&gt;1000 : justif. 1 sem. / suspension 2 sem. / retrait 1 mois · Prochaine extraction semestrielle : <b>01/04/2027</b></p>
+</header>
+<div class="cards" id="cards"></div>
+<div style="padding:0 30px 6px;font-size:12px;color:#6b7280">
+  <label style="cursor:pointer"><input type="checkbox" id="tgDesact" onchange="SHOW_DESACT=this.checked; document.querySelectorAll('.panel').forEach(p=>p.remove()); const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Afficher les indicateurs désactivés (Distance, Climatisation)</label> <label style="cursor:pointer"><input type="checkbox" id="tgRadie" onchange="SHOW_RADIE=this.checked; document.querySelectorAll('.panel').forEach(p=>p.remove()); const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Afficher les radiés</label>
+  &nbsp;|&nbsp; Actifs : <b>Nombre, Désactivé, Seuil</b> — <b>Distance &amp; Climatisation désactivés le 10/12/2026 (données conservées)</b>
+</div>
+<nav id="tabs"></nav>
+<main id="main"></main>
+<footer>
+  <div class="legend">
+    <b>Légende :</b>
+    <span class="tag crit">🔴 Critique</span>
+    <span class="tag susp">🟠 Suspension</span>
+    <span class="tag warn">🟡 Avertissement / délai dépassé</span>
+    <span class="tag ok">🟢 OK</span>
+    <span class="tag info">🔵 Info</span>
+  </div>
+  <p style="margin-top:8px">Données : extractions ADEME 01/01/2025, 01/04/2026, 01/07/2026, 01/10/2026 · Généré le 11/12/2026 · Dépôt : jjmolezun-wq/gestion-KPI · <b>Version : 1 fenêtre par extraction (01/10/2026 intact) + repli 20 lignes</b></p>
+</footer>
+<script>
+
+function getEdits(){ try { return JSON.parse(localStorage.getItem('crmEdits') || '[]'); } catch(e) { return []; } }
+function applyLocalEdits(){
+  const edits = getEdits();
+  const norm = s => String(s || '').toUpperCase().replace(/\s+/g, ' ').trim();
+  edits.forEach(e => {
+    const ek = norm(e.key);
+    DATES.forEach(d => DATA[d].records.forEach(r => { if (norm(r.key) === ek) { r[e.field] = e.value; if (e.date) r[e.field + '_date'] = e.date; if (e.clearFile) { const fn='fichier_'+e.field; delete r[fn]; delete r[fn+'_data']; delete r[fn+'_size']; if (e.field==='date_retour'){ delete r['fichier_retour']; delete r['fichier_retour_data']; delete r['fichier_retour_size']; } }
+    if (e.file) { const fn='fichier_'+e.field; r[fn]=e.file.name; r[fn+'_data']=e.file.data; r[fn+'_size']=e.file.size; if (e.field==='date_retour'){ r['fichier_retour']=e.file.name; r['fichier_retour_data']=e.file.data; r['fichier_retour_size']=e.file.size; } } } }));
+    DATA.mails.forEach(m => { if (norm(m.key) === ek) m[e.field] = e.value; });
+    if (e.field === 'mail_envoye') DATA.mails = DATA.mails.filter(m => norm(m.key) !== ek);
+  });
+}
+
+
+function currentRecord(key){
+  let cur = null;
+  DATES.forEach(d => DATA[d].records.forEach(r => { if (r.key === key) { if (!cur) cur = {}; Object.keys(r).forEach(k => { if (r[k] && !cur[k]) cur[k] = r[k]; }); } }));
+  return cur || {};
+}
+function prefillForm(){
+  const key = resolveKey(document.getElementById('fKey').value);
+  const cur = currentRecord(key);
+  const set = (id, v) => { const el = document.getElementById(id); if (el) el.value = v || ''; };
+  set('f_mail_envoye', cur.mail_envoye || '');
+  set('f_date_retour', cur.date_retour || '');
+  set('c_date_retour', cur.fichier_retour || '');
+  const fi = document.getElementById('fFileInfo'); if (fi) fi.innerHTML = cur.fichier_retour ? '📎 fichier joint: ' + esc(cur.fichier_retour) + (cur.fichier_retour_size ? ' (' + (cur.fichier_retour_size/1024).toFixed(0) + ' Ko)' : '') + ' <a href="#" onclick="clearFileEdit(\'date_retour\');return false" style="color:#C00000">✖ retirer</a>' : '';
+  set('f_real_surv_doc', cur.real_surv_doc || '');
+  set('c_real_surv_doc', cur.real_surv_doc && cur.fichier_real_surv_doc ? '' : (cur.real_surv_doc || ''));
+  set('c_rdv_cso', cur.rdv_cso && cur.fichier_rdv_cso ? '' : (cur.rdv_cso || ''));
+  ['real_surv_doc','rdv_cso','suspendus','action_menee','recevabilite'].forEach(fd => { const el = document.getElementById('fFileInfo_'+fd); if (el) el.innerHTML = cur['fichier_'+fd] ? '📎 fichier joint: ' + esc(cur['fichier_'+fd]) + (cur['fichier_'+fd+'_size'] ? ' (' + (cur['fichier_'+fd+'_size']/1024).toFixed(0) + ' Ko)' : '') + ' <a href="#" onclick="clearFileEdit(\'"+fd+"\');return false" style="color:#C00000">✖ retirer</a>' : ''; });
+  set('f_suspendus', cur.suspendus || '');
+  set('f_suspendus_d', cur.suspendus_date || '');
+  set('f_action_menee', cur.action_menee || '');
+  set('f_action_menee_d', cur.action_menee_date || '');
+  set('f_recevabilite', cur.recevabilite || '');
+  set('f_recevabilite_d', cur.recevabilite_date || '');
+  const msg = document.getElementById('saisieMsg');
+  const parts = [];
+  if (cur.mail_envoye) parts.push('📧 mail ' + cur.mail_envoye);
+  if (cur.date_retour) parts.push('📨 retour ' + cur.date_retour);
+  if (cur.real_surv_doc) parts.push('📄 survDOC ' + cur.real_surv_doc);
+  if (cur.rdv_cso) parts.push('🏠 CSO ' + cur.rdv_cso);
+  if (cur.suspendus) parts.push('🚫 susp. ' + cur.suspendus);
+  if (cur.action_menee) parts.push('⚙️ ' + cur.action_menee);
+  if (cur.recevabilite) parts.push('✅ ' + cur.recevabilite);
+  msg.innerHTML = '<span class="tag info">ℹ️ Dossier actuel de ' + esc(key) + ' : ' + (parts.join(" | ") || "rien d enregistré") + '</span>';
+}
+
+
+function currentRecord(key){
+  let cur = null;
+  DATES.forEach(d => DATA[d].records.forEach(r => { if (r.key === key) { if (!cur) cur = {}; Object.keys(r).forEach(k => { if (r[k] && !cur[k]) cur[k] = r[k]; }); } }));
+  return cur || {};
+}
+function prefillForm(){
+  const key = resolveKey(document.getElementById('fKey').value);
+  const cur = currentRecord(key);
+  const set = (id, v) => { const el = document.getElementById(id); if (el) el.value = v || ''; };
+  set('f_mail_envoye', cur.mail_envoye || '');
+  set('f_date_retour', cur.date_retour || '');
+  set('c_date_retour', cur.fichier_retour || '');
+  const fi = document.getElementById('fFileInfo'); if (fi) fi.innerHTML = cur.fichier_retour ? '📎 fichier joint: ' + esc(cur.fichier_retour) + (cur.fichier_retour_size ? ' (' + (cur.fichier_retour_size/1024).toFixed(0) + ' Ko)' : '') + ' <a href="#" onclick="clearFileEdit(\'date_retour\');return false" style="color:#C00000">✖ retirer</a>' : '';
+  set('f_real_surv_doc', cur.real_surv_doc || '');
+  set('c_real_surv_doc', cur.real_surv_doc && cur.fichier_real_surv_doc ? '' : (cur.real_surv_doc || ''));
+  set('c_rdv_cso', cur.rdv_cso && cur.fichier_rdv_cso ? '' : (cur.rdv_cso || ''));
+  ['real_surv_doc','rdv_cso','suspendus','action_menee','recevabilite'].forEach(fd => { const el = document.getElementById('fFileInfo_'+fd); if (el) el.innerHTML = cur['fichier_'+fd] ? '📎 fichier joint: ' + esc(cur['fichier_'+fd]) + (cur['fichier_'+fd+'_size'] ? ' (' + (cur['fichier_'+fd+'_size']/1024).toFixed(0) + ' Ko)' : '') + ' <a href="#" onclick="clearFileEdit(\'"+fd+"\');return false" style="color:#C00000">✖ retirer</a>' : ''; });
+  set('f_suspendus', cur.suspendus || '');
+  set('f_suspendus_d', cur.suspendus_date || '');
+  set('f_action_menee', cur.action_menee || '');
+  set('f_action_menee_d', cur.action_menee_date || '');
+  set('f_recevabilite', cur.recevabilite || '');
+  set('f_recevabilite_d', cur.recevabilite_date || '');
+  const msg = document.getElementById('saisieMsg');
+  const parts = [];
+  if (cur.mail_envoye) parts.push('📧 mail ' + cur.mail_envoye);
+  if (cur.date_retour) parts.push('📨 retour ' + cur.date_retour);
+  if (cur.real_surv_doc) parts.push('📄 survDOC ' + cur.real_surv_doc);
+  if (cur.rdv_cso) parts.push('🏠 CSO ' + cur.rdv_cso);
+  if (cur.suspendus) parts.push('🚫 susp. ' + cur.suspendus);
+  if (cur.action_menee) parts.push('⚙️ ' + cur.action_menee);
+  if (cur.recevabilite) parts.push('✅ ' + cur.recevabilite);
+  msg.innerHTML = '<span class="tag info">ℹ️ Dossier actuel de ' + esc(key) + ' : ' + (parts.join(" | ") || "rien d enregistré") + '</span>';
+}
+
+function resolveKey(v){ const sel = document.getElementById('fKey'); const o = [...sel.options].find(o => o.value.toLowerCase() === String(v).toLowerCase()); return o ? o.value : v; }
+function saveAll(){ return saveAllAsync(); }
+async function saveAllAsync(){
+  const key = resolveKey(document.getElementById('fKey').value);
+  const com = document.getElementById('fCom').value.trim();
+  const pairs = [
+    ['mail_envoye', 'f_mail_envoye', null, null],
+    ['date_retour', 'f_date_retour', 'c_date_retour', 'fFile'],
+    ['real_surv_doc', 'f_real_surv_doc', 'c_real_surv_doc', 'fFile_real_surv_doc'],
+    ['rdv_cso', 'f_rdv_cso', 'c_rdv_cso', 'fFile_rdv_cso'],
+    ['suspendus', 'f_suspendus_d', 'f_suspendus', 'fFile_suspendus'],
+    ['action_menee', 'f_action_menee_d', 'f_action_menee', 'fFile_action_menee'],
+    ['recevabilite', 'f_recevabilite_d', 'f_recevabilite', 'fFile_recevabilite'],
+  ];
+  let n = 0;
+  const metas = {};
+  const readOne = (fileId) => new Promise(res => {
+    const inp = document.getElementById(fileId);
+    if (!inp || !inp.files || !inp.files[0]) return res();
+    const f = inp.files[0];
+    if (f.size > 1500000) { document.getElementById('saisieMsg').innerHTML = '<span class="tag crit">⚠️ Fichier trop gros (' + (f.size/1048576).toFixed(1) + ' Mo > 1,5 Mo) : poussez-le plutôt par git dans crm-kpi-dpe/fichiers/</span>'; res('ERR'); return; }
+    const rd = new FileReader();
+    rd.onload = () => { metas[fileId] = { name: f.name, size: f.size, type: f.type, data: rd.result }; res(); };
+    rd.readAsDataURL(f);
+  });
+  const reads = pairs.map(p => p[3]).filter(Boolean).map(readOne);
+  return Promise.all(reads).then((rs) => {
+  if (rs.includes('ERR')) return;
+  pairs.forEach(([field, dateId, txtId, fileId]) => {
+    const dv = document.getElementById(dateId).value.trim();
+    const tv = txtId ? document.getElementById(txtId).value.trim() : '';
+    let fileForThis = fileId ? metas[fileId] : null;
+    if (!dv && !tv && !fileForThis) return;
+    let value = tv || dv || (fileForThis ? fileForThis.name : '');
+    if (dv && (tv || fileForThis)) value = (tv || fileForThis.name) + ' (le ' + dv + ')';
+    else if (dv) value = dv;
+    const edits = getEdits();
+    const edit = {key, field, value, date: dv, comment: com, at: new Date().toISOString()};
+    if (fileForThis) { edit.file = fileForThis; value = fileForThis.name + (dv ? ' (le ' + dv + ')' : ''); edit.value = value; }
+    edits.push(edit);
+    localStorage.setItem('crmEdits', JSON.stringify(edits));
+    n++;
+  });
+  if (!n) { document.getElementById('saisieMsg').innerHTML = '<span class="tag crit">Rien à enregistrer</span>'; return; }
+  applyLocalEdits();
+  document.getElementById('saisieMsg').innerHTML = '<span class="tag ok">✅ ' + n + ' champ(s) enregistré(s) pour ' + esc(key) + (Object.keys(metas).length ? ' 📎 ' + Object.values(metas).map(m=>m.name).join(', ') : '') + '</span>';
+  renderEdits(document.getElementById('p-saisie'));
+  const a = document.querySelector('nav button.active'); if (a) a.onclick();
+  });
+  if (!n) { document.getElementById('saisieMsg').innerHTML = '<span class="tag crit">Rien à enregistrer (aucune date ni texte)</span>'; return; }
+  applyLocalEdits();
+  document.getElementById('saisieMsg').innerHTML = '<span class="tag ok">✅ ' + n + ' champ(s) enregistré(s) pour ' + esc(key) + '</span>';
+  renderEdits(document.getElementById('p-saisie'));
+  const a = document.querySelector('nav button.active'); if (a) a.onclick();
+}
+
+function saveEdit(){
+  const key = document.getElementById('fKey').value;
+  const field = document.getElementById('fField').value;
+  const value = document.getElementById('fVal').value.trim();
+  const com = document.getElementById('fCom').value.trim();
+  if (!key || !value) { document.getElementById('saisieMsg').innerHTML = '<span class="tag crit">Certifié et valeur requis</span>'; return; }
+  const edits = getEdits();
+  edits.push({key, field, value, comment: com, at: new Date().toISOString()});
+  localStorage.setItem('crmEdits', JSON.stringify(edits));
+  applyLocalEdits();
+  document.getElementById('saisieMsg').innerHTML = '<span class="tag ok">✅ Enregistré : ' + key + ' → ' + field + ' = ' + value + '</span>';
+  renderEdits(document.getElementById('p-saisie'));
+  const a = document.querySelector('nav button.active'); if (a) a.onclick();  // re-render onglet actif
+}
+function renderEdits(panel){
+  if (!panel) return;
+  const edits = getEdits();
+  panel.querySelector('#nEdits').textContent = edits.length;
+  panel.querySelector('#editsList').innerHTML = edits.length ? '<table style="background:#fff;border-radius:8px;width:100%;font-size:12px"><thead><tr><th>Date saisie</th><th>Certifié</th><th>Champ</th><th>Valeur</th><th>Commentaire</th></tr></thead><tbody>' +
+    edits.map((e,i) => '<tr><td>' + esc(new Date(e.at).toLocaleString('fr-FR')) + '</td><td><b>' + esc(e.key) + '</b></td><td>' + esc(e.field) + '</td><td>' + esc(e.value) + '</td><td>' + esc(e.comment||'') + ' <a href="#" onclick="delEdit(' + i + ');return false" style="color:#C00000">✖</a></td></tr>').join('') +
+    '</tbody></table>' : '<p style="font-size:12px;color:#6b7280">Aucune saisie locale.</p>';
+}
+function resetFileInput(fileId){
+  const inp = document.getElementById(fileId);
+  if (inp) inp.value = '';
+  const info = document.getElementById('fFileInfo' + (fileId === 'fFile' ? '' : '_' + fileId.replace('fFile_','')));
+  if (info) info.innerHTML = '';
+}
+function clearFileEdit(field){
+  const key = resolveKey(document.getElementById('fKey').value);
+  const edits = getEdits();
+  edits.push({key, field, value: '', clearFile: true, comment: 'fichier retiré', at: new Date().toISOString()});
+  localStorage.setItem('crmEdits', JSON.stringify(edits));
+  applyLocalEdits();
+  prefillForm();
+  document.getElementById('saisieMsg').innerHTML = '<span class="tag ok">✅ Fichier retiré pour ' + esc(key) + ' (' + field + ')</span>';
+  renderEdits(document.getElementById('p-saisie'));
+  const a = document.querySelector('nav button.active'); if (a) a.onclick();
+}
+function delEdit(i){ const edits = getEdits(); edits.splice(i,1); localStorage.setItem('crmEdits', JSON.stringify(edits)); location.reload(); }
+function clearEdits(){ localStorage.removeItem('crmEdits'); location.reload(); }
+function exportData(){ const blob = new Blob([JSON.stringify(DATA, null, 1)], {type: 'application/json'}); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'crm-data.json'; a.click(); }
+
+const DATES = ['2025-01-01','2026-04-01','2026-07-01','2026-10-01'];
+function refreshRadies(){ RADIES.clear(); DATES.forEach(d=>DATA[d].records.forEach(r=>{ if(r.radie) RADIES.add(r.key); })); }
+const DESACT = ['Distance', 'Clim', 'Climatisation'];
+const ACTIFS = ['Nombre', 'Désactivé', 'Seuil'];
+let SHOW_DESACT = false;
+let SHOW_RADIE = false;
+const RADIES = new Set();
+const isDesact = (...vals) => {
+  const s = vals.map(v => String(v == null ? '' : v)).join(' ');
+  const hasDesact = DESACT.some(k => s.includes(k));
+  const hasActif = ACTIFS.some(k => s.includes(k));
+  return hasDesact && !hasActif;  // désactivé seulement si AUCUN indicateur actif (ex: Seuil) n'est présent
+};
+const esc = s => String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+
+let DATA = null;
+async function loadData(){
+  try {
+    const r = await fetch('crm-data.json', {cache: 'no-store'});
+    DATA = await r.json();
+  refreshRadies();
+    if (!DATA.mails) DATA.mails = [];
+    applyLocalEdits();
+  } catch(e) {
+    document.getElementById('main').innerHTML = '<p style="color:#C00000;padding:20px">⚠️ Impossible de charger crm-data.json — lancez la page via GitHub Pages (pas en file://).</p>';
+    return;
+  }
+  init();
+}
+function init(){
+  document.getElementById('cards').innerHTML = '';
+  document.getElementById('tabs').innerHTML = '';
+  document.getElementById('main').innerHTML = '';
+
+// Cards
+(function(){
+  const c = document.getElementById('cards');
+  let tot = {rec:0,err:0,gap:0,susp:0,recv:0};
+  let html = '';
+  DATES.forEach(d=>{
+    const da = DATA[d];
+    const n = {rec: da.records.length, err: da.date_errors.length, gap: da.action_gaps.length, susp: da.suspensions.length, recv: da.recevability.length};
+    tot.rec+=n.rec; tot.err+=n.err; tot.gap+=n.gap; tot.susp+=n.susp; tot.recv+=n.recv;
+    html += `<div class="card blue"><h3>📅 ${da.label}</h3><div class="big">${n.rec}</div><div class="sub">signalements · deadline ctrl. ${da.deadline}</div></div>`;
+    html += `<div class="card red"><h3>⚠️ Erreurs dates ${da.label}</h3><div class="big">${n.err}</div><div class="sub">mails hors délai / non envoyés</div></div>`;
+    html += `<div class="card red"><h3>❌ Actions manquantes ${da.label}</h3><div class="big">${n.gap}</div><div class="sub">actions non réalisées</div></div>`;
+  });
+  html += `<div class="card orange"><h3>🚫 Suspensions (total)</h3><div class="big">${tot.susp}</div><div class="sub">sans réponse au mail</div></div>`;
+  html += `<div class="card blue"><h3>✅ Recevabilités (total)</h3><div class="big">${tot.recv}</div><div class="sub">actions décidées</div></div>`;
+  const multi = Object.keys(DATA.multi).length;
+  html += `<div class="card red"><h3>🔴 Multi-dates</h3><div class="big">${multi}</div><div class="sub">certifiés sur ≥2 dates</div></div>`;
+  c.innerHTML = html;
+})();
+
+// Tabs
+const tabsDef = [
+  ['synth', '📊 Synthèse'],
+  ...DATES.map(d => [d, '📅 KPI ' + DATA[d].label]),
+  ['err', '⚠️ Erreurs dates'], ['gap', '❌ Actions manquantes'],
+  ['susp', '🚫 Suspensions'], ['recv', '✅ Recevabilités'], ['multi', '🔴 Multi-dates'], ['mails', '📧 Mails à envoyer 01/10 (' + (DATA.mails ? DATA.mails.length : 0) + ')'], ['todo', '🎯 À FAIRE 01/10'], ['journal', '📒 Journal / En retard'], ['saisie', '📝 Saisie'], ['dossiers', '📁 Dossiers certifiés'],
+];
+const tabs = document.getElementById('tabs');
+tabsDef.forEach(([id, label], i) => {
+  const b = document.createElement('button');
+  b.textContent = label;
+  if (id==='synth') b.classList.add('active');
+  b.onclick = () => show(id);
+  tabs.appendChild(b);
+});
+
+function show(id){
+  document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+  const idx = tabsDef.findIndex(t=>t[0]===id);
+  tabs.children[idx].classList.add('active');
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  let panel = document.getElementById('p-'+id);
+  if(!panel){ panel = document.createElement('div'); panel.className='panel'; panel.id='p-'+id; document.getElementById('main').appendChild(panel); render(id, panel); }
+  panel.classList.add('active');
+}
+
+function toolbar(panel, onFilter){
+  const t = document.createElement('div'); t.className='toolbar';
+  t.innerHTML = `<input type="text" placeholder="🔍 Rechercher (certifié, email, indicateur...)"><select><option value="">Tous les types</option></select><span class="count"></span>`;
+  panel.appendChild(t);
+  const inp = t.querySelector('input'), sel = t.querySelector('select'), cnt = t.querySelector('.count');
+  const doFilter = () => onFilter(inp.value.toLowerCase(), sel.value);
+  inp.oninput = doFilter; sel.onchange = doFilter;
+  return { setCount: n => cnt.textContent = n + ' ligne(s)', setTypes: types => { types.forEach(tp => { const o=document.createElement('option'); o.value=tp; o.textContent=tp; sel.appendChild(o); }); } };
+}
+
+function makeTable(panel, headers, rows, tb){
+  const w = document.createElement('div'); w.className='tablewrap';
+  const table = document.createElement('table');
+  table.innerHTML = '<thead><tr>' + headers.map((h,i)=>`<th data-i="${i}" title="Cliquer pour trier">${h} ⇅</th>`).join('') + '</tr></thead><tbody></tbody>';
+  const tbody = table.querySelector('tbody');
+  w.appendChild(table); panel.appendChild(w);
+  let lastFilter = null, sortI = -1, sortAsc = true;
+  const strip = s => String(s).replace(/<[^>]*>/g,'').replace(/&gt;/g,'>').replace(/&amp;/g,'&').trim();
+  const renderRows = (filterFn) => {
+    lastFilter = filterFn || null;
+    tbody.innerHTML = '';
+    let list = rows.filter((r,i) => (!lastFilter || lastFilter(r,i)) && !(r._desact && !SHOW_DESACT) && !(r._radie && !SHOW_RADIE));
+    if (sortI >= 0){
+      list = list.slice().sort((a,b) => {
+        const x = strip(a.cells[sortI]||''), y = strip(b.cells[sortI]||'');
+        const nx = parseFloat(x.replace(/[^0-9,.-]/g,'').replace(',','.')), ny = parseFloat(y.replace(/[^0-9,.-]/g,'').replace(',','.'));
+        let c = (!isNaN(nx) && !isNaN(ny)) ? nx-ny : x.localeCompare(y, 'fr');
+        return sortAsc ? c : -c;
+      });
+    }
+    list.forEach(r => {
+      const tr = document.createElement('tr');
+      if (r._cls) tr.className = r._cls;
+      tr.innerHTML = r.cells.map(c => `<td>${c}</td>`).join('');
+      tbody.appendChild(tr);
+    });
+    if (tb) tb.setCount(list.length);
+  };
+  table.querySelectorAll('th').forEach(th => th.onclick = () => {
+    const i = parseInt(th.dataset.i);
+    if (sortI === i) sortAsc = !sortAsc; else { sortI = i; sortAsc = true; }
+    renderRows(lastFilter);
+  });
+  renderRows(null);
+  return renderRows;
+}
+
+const tagFor = (errs, gaps) => {
+  if (gaps && gaps.some(g=>g.includes('❌'))) return '<span class="tag crit">❌ Critique</span>';
+  if (errs && errs.length) return '<span class="tag warn">⚠️ Délai</span>';
+  return '<span class="tag ok">✅ OK</span>';
+};
+
+function renderKPI(panel, id, compact){
+    const da = DATA[id];
+    const last = !compact;
+    if (compact) panel.classList.add('compact');
+    const info = `Signalement ADEME : <b>${da.label}</b> · Deadline contrôle : <b>${da.deadline}</b> · Deadline justifications Nombre&gt;1000 : <b>${da.deadlineNb}</b>`;
+    if (last) panel.insertAdjacentHTML('beforeend', `<p style="margin:10px 0;font-size:13px;color:#374151">${info}</p>`);
+    const tb = toolbar(panel, ()=>{});
+    if (!last) panel.querySelector('.toolbar').insertAdjacentHTML('afterbegin', `<span style="font-size:12px;color:#374151;white-space:nowrap">${info}</span>`);
+    const rows = da.records.map(r=>({ cells:[
+      r.premiere_identification==='Oui' ? `<b style="color:#dc2626">🔴 ${esc(r.key)}</b>` : `<b>${esc(r.key)}</b>`, esc(r.email), esc(r.indicateur) + (isDesact(r.indicateur, r.valeur) ? ' <span class="tag" style="background:#e5e7eb;color:#6b7280">🚫 désactivé</span>' : ''), esc(r.type_irregularite), esc(r.valeur)+' '+esc(r.unite),
+      r.premiere_identification==='Oui' ? '<span class="tag crit">🔴 1ère ident. OUI</span>' : '<span class="tag" style="color:#9ca3af">non</span>',
+      esc(r.commentaire), r.mail_envoye ? esc(r.mail_envoye) : '<span class="tag crit">❌ NON ENVOYÉ</span>',
+      (esc(r.date_retour) || '-') + (r.fichier_retour ? ' 📎' : ''), (esc(r.recevabilite) || '-') + (r['fichier_recevabilite'] ? ' 📎' : ''), (esc(r.real_surv_doc) || '-') + (r['fichier_real_surv_doc'] ? ' 📎' : ''), (esc(r.rdv_cso) || '-') + (r['fichier_rdv_cso'] ? ' 📎' : ''),
+      (esc(r.action_menee) || '-') + (r['fichier_action_menee'] ? ' 📎' : ''), r.suspendus ? `<span class="tag susp">${esc(r.suspendus)}</span>` + (r['fichier_suspendus'] ? ' 📎' : '') : '-',
+      (r.errors&&r.errors.length) ? '<span class="tag warn">'+esc(r.errors.join(' ; '))+'</span>' : '',
+      (r.gaps&&r.gaps.length) ? '<span class="tag crit">'+esc(r.gaps.join(' ; '))+'</span>' : '',
+    ], _raw: JSON.stringify(r).toLowerCase(), _desact: isDesact(r.indicateur, r.valeur), _radie: !!r.radie}));
+    const renderRows = makeTable(panel, ['Certifié','Email','Indicateur','Type irrég.','Valeur','1ère ident.','Commentaire','Mail envoyé','Retour mail','Recevabilité','Surv. DOC','CSO','Action menée','Suspendu','⚠️ Erreurs dates','❌ Actions manquantes'], rows, tb);
+    const inp = panel.querySelector('input');
+    if (!last){
+      let shown = 20;
+      const btn = document.createElement('button');
+      btn.textContent = '🔽 Afficher tout (' + rows.length + ' lignes)';
+      btn.style.cssText = 'padding:7px 10px;border:1px solid #d1d5db;border-radius:7px;background:#fff;cursor:pointer;font-size:12px;white-space:nowrap';
+      panel.querySelector('.toolbar').appendChild(btn);
+      const apply = () => renderRows((r,i) => (shown===null || i<shown) && r._raw.includes(inp.value.toLowerCase()));
+      btn.onclick = () => { shown = (shown===null) ? 20 : null; btn.textContent = (shown===null) ? '🔼 Réduire (20 premières lignes)' : '🔽 Afficher tout (' + rows.length + ' lignes)'; apply(); };
+      inp.oninput = apply;
+      apply();
+    } else {
+      inp.oninput = () => renderRows(r => r._raw.includes(inp.value.toLowerCase()));
+    }
+    return;
+  }
+
+function render(id, panel){
+  if (id === 'synth'){
+    const rows = DATES.map(d=>{ const da=DATA[d]; return {cells:[
+      `<b>${da.label}</b>`, da.deadline, da.deadlineNb, da.records.length, da.date_errors.length, da.action_gaps.length, da.suspensions.length, da.recevability.length
+    ]};});
+    rows.push({cells:[`<b>TOTAL</b>`,'','', DATES.reduce((a,d)=>a+DATA[d].records.length,0), DATES.reduce((a,d)=>a+DATA[d].date_errors.length,0), DATES.reduce((a,d)=>a+DATA[d].action_gaps.length,0), DATES.reduce((a,d)=>a+DATA[d].suspensions.length,0), DATES.reduce((a,d)=>a+DATA[d].recevability.length,0)]});
+    makeTable(panel, ['Date publication','Deadline contrôle (1 mois)','Deadline justif. Nombre>1000','Signalements','Erreurs dates','Actions manquantes','Suspensions','Recevabilités'], rows);
+    return;
+  }
+  if (DATES.includes(id)){
+    renderKPI(panel, id, id !== DATES[DATES.length-1]);
+    return;
+  }
+  if (id === 'todo'){
+    const da = DATA['2026-10-01'];
+    panel.insertAdjacentHTML('beforeend', `<p style="margin:10px 0;font-size:13px;color:#374151">🎯 <b>Extraction du ${da.label}</b> — ce qu'il reste à faire, certifié par certifié. Filtre « Tous les types » → « ❌ À FAIRE » pour n'afficher que ce qui reste à faire.</p>`);
+    const tb = toolbar(panel, ()=>{});
+    tb.setTypes(['❌ À FAIRE', '✅ Fait']);
+    const rows = da.records.filter(r => !r.radie).map(r=>{
+      const mailOk = !!r.mail_envoye, retOk = !!r.date_retour, ctrlOk = !!(r.real_surv_doc || r.rdv_cso), recvOk = !!r.recevabilite, suspOk = !!r.suspendus;
+      const todo = !(mailOk && (retOk || suspOk) && ctrlOk && recvOk) || (r.is_nombre && !suspOk && !retOk);
+      const statut = todo ? '❌ À FAIRE' : '✅ Fait';
+      return { cells:[
+        `<b>${esc(r.key)}</b>`, esc(r.indicateur) || '-', esc(r.valeur)+' '+esc(r.unite),
+        mailOk ? '<span class="tag ok">✅ '+esc(r.mail_envoye)+(r['fichier_retour']?' 📎':'')+'</span>' : '<span class="tag crit">❌ NON ENVOYÉ</span>',
+        retOk ? '<span class="tag ok">✅ '+esc(r.date_retour)+'</span>' : (suspOk ? '<span class="tag susp">🚫 suspendu</span>' : '<span class="tag crit">❌ pas de retour</span>'),
+        ctrlOk ? '<span class="tag ok">✅ '+(esc(r.real_surv_doc)||esc(r.rdv_cso))+(r['fichier_real_surv_doc']||r['fichier_rdv_cso']?' 📎':'')+'</span>' : '<span class="tag crit">❌ aucun contrôle</span>',
+        recvOk ? '<span class="tag ok">✅ '+esc(r.recevabilite)+(r['fichier_recevabilite']?' 📎':'')+'</span>' : '<span class="tag crit">❌ non estimée</span>',
+        (esc(r.action_menee) || '-') + (r['fichier_action_menee'] ? ' 📎' : ''),
+        `<span class="tag ${todo?'crit':'ok'}">${statut}</span>`,
+        (r.gaps&&r.gaps.length) ? '<span class="tag warn">'+esc(r.gaps.join(' ; '))+'</span>' : '',
+      ], _raw:(r.key+' '+r.indicateur).toLowerCase(), _desact: isDesact(r.indicateur, r.valeur), _todo: statut };
+    });
+    const renderRows = makeTable(panel, ['Certifié','Indicateur','Valeur','📧 Mail','📨 Retour','🔍 Contrôle','✅ Recevabilité','⚙️ Action menée','Statut','Détails'], rows, tb);
+    const inp = panel.querySelector('input'), sel = panel.querySelector('select');
+    const apply = () => renderRows(r => r._raw.includes(inp.value.toLowerCase()) && (!sel.value || r._todo === sel.value));
+    inp.oninput = apply; sel.onchange = apply;
+    apply();
+    const nTodo = rows.filter(r=>r._todo==='❌ À FAIRE').length;
+    panel.insertAdjacentHTML('beforeend', `<p style="margin:8px 0;font-size:13px"><span class="tag crit">❌ ${nTodo} à faire</span> <span class="tag ok">✅ ${rows.length-nTodo} faits</span> sur ${rows.length} signalements au 01/10/2026</p>`);
+    return;
+  }
+  if (id === 'err'){
+    const rows = [];
+    DATES.forEach(d=>{ DATA[d].date_errors.forEach(e=>{ e.errors.forEach(err=>{ rows.push({cells:[DATA[d].label, `<b>${esc(e.key)}</b>`, esc(e.indicateur), e.mail_envoye?esc(e.mail_envoye):'<span class="tag crit">NON ENVOYÉ</span>', esc(e.date_retour)||'-', `<span class="${err.includes('❌')?'tag crit':'tag warn'}">${esc(err)}</span>`], _raw:(e.key+' '+e.indicateur+' '+err).toLowerCase(), _desact: isDesact(e.indicateur), _radie: RADIES.has(e.key)});});});});
+    const tb = toolbar(panel, ()=>{});
+    const renderRows = makeTable(panel, ['Date','Certifié','Indicateur','Mail envoyé','Retour mail','Erreur'], rows, tb);
+    const inp = panel.querySelector('input');
+    inp.oninput = () => renderRows(r => r._raw.includes(inp.value.toLowerCase()));
+    return;
+  }
+  if (id === 'gap'){
+    const rows = [];
+    DATES.forEach(d=>{ DATA[d].action_gaps.forEach(g=>{ g.gaps.forEach(gap=>{ rows.push({cells:[DATA[d].label, `<b>${esc(g.key)}</b>`, esc(g.indicateur), esc(g.type), esc(g.valeur), esc(g.mail_envoye)||'-', g.date_retour?esc(g.date_retour):'<span class="tag crit">❌ PAS DE RETOUR</span>', g.suspendus?`<span class="tag susp">${esc(g.suspendus)}</span>`:'-', `<span class="${gap.includes('❌')?'tag crit':'tag warn'}">${esc(gap)}</span>`], _raw:(g.key+' '+g.indicateur+' '+gap+' '+(g.date_retour||'')).toLowerCase(), _desact: isDesact(g.indicateur, g.valeur), _radie: RADIES.has(g.key)});});});});
+    const tb = toolbar(panel, ()=>{});
+    const renderRows = makeTable(panel, ['Date','Certifié','Indicateur','Type','Valeur','Mail envoyé','Mail reçu (retour)','Suspendu','Action manquante'], rows, tb);
+    const inp = panel.querySelector('input');
+    inp.oninput = () => renderRows(r => r._raw.includes(inp.value.toLowerCase()));
+    return;
+  }
+  if (id === 'susp'){
+    const rows = [];
+    DATES.forEach(d=>{ DATA[d].suspensions.forEach(s=>{ rows.push({cells:[DATA[d].label, `<b>${esc(s.key)}</b>`, esc(s.indicateur), esc(s.type), esc(s.valeur), esc(s.mail_envoye)||'-', s.date_retour?esc(s.date_retour):'<span class="tag crit">PAS DE RETOUR</span>', `<span class="tag susp">${esc(s.suspendus)}</span> ${esc(s.commentaire)}`], _raw:(s.key+' '+s.indicateur).toLowerCase(), _desact: isDesact(s.indicateur), _radie: RADIES.has(s.key)});});});
+    if(!rows.length) panel.innerHTML = '<p style="margin:20px">Aucune suspension enregistrée.</p>';
+    else { const tb = toolbar(panel, ()=>{}); const renderRows = makeTable(panel, ['Date','Certifié','Indicateur','Type','Valeur','Mail envoyé','Retour mail','Suspension / Commentaire'], rows, tb); const inp=panel.querySelector('input'); inp.oninput=()=>renderRows(r=>r._raw.includes(inp.value.toLowerCase())); }
+    return;
+  }
+  if (id === 'recv'){
+    const rows = [];
+    DATES.forEach(d=>{ DATA[d].recevability.forEach(r=>{ rows.push({cells:[DATA[d].label, `<b>${esc(r.key)}</b>`, esc(r.indicateur), r.recevabilite&&String(r.recevabilite).includes('Ok')?`<span class="tag ok">${esc(r.recevabilite)}</span>`:esc(r.recevabilite), esc(r.action_menee)||'-', esc(r.commentaire)], _raw:(r.key+' '+r.indicateur).toLowerCase(), _desact: isDesact(r.indicateur), _radie: RADIES.has(r.key)});});});
+    const tb = toolbar(panel, ()=>{});
+    const renderRows = makeTable(panel, ['Date','Certifié','Indicateur','Recevabilité','Action menée','Commentaire'], rows, tb);
+    const inp = panel.querySelector('input');
+    inp.oninput = () => renderRows(r => r._raw.includes(inp.value.toLowerCase()));
+    return;
+  }
+
+  if (id === 'mails'){
+    const nDerog = DATA.mails.filter(d => d.procedure.includes('DÉROGATOIRE')).length;
+    const n1 = DATA.mails.filter(d => d.premiere_identification === 'Oui').length;
+    const nAnt = DATA.mails.filter(d => d.mail_anterieur).length;
+    panel.insertAdjacentHTML('beforeend', `<p style="margin:10px 0;font-size:13px;color:#374151">📧 <b>${DATA.mails.length} mails non envoyés à l'extraction du 01/10/2026 UNIQUEMENT</b> (aucun mélange avec les autres dates → pas de doublon inter-dates). Envoi au plus tard le <b>08/10/2026</b>.<br>
+    🆕 <b>${n1} premières identifications</b> (anomalie nouvelle → mail prioritaire) &nbsp;|&nbsp; 🔴 <b>${nDerog} dépassement &gt; 1000 DPE</b> (DIALLO 1 206 — modèle justifications, réponse avant <b>22/10/2026</b>) &nbsp;|&nbsp; ⚠️ <b>${nAnt} avec mail déjà envoyé à une date antérieure</b> → vérifier avant envoi.<br>
+    Filtres : <b>Procédure</b>, <b>1ère ident.</b>, et <b>Indicateur</b> (🔴 Nombre &gt;1000 dépassement, Seuil, Désactivé...). Tri : cliquez sur un en-tête de colonne (⇅).</p>`);
+    const tb = toolbar(panel, ()=>{});
+    tb.setTypes(['🔴 Dérogatoire >1000 DPE', 'Classique', '🆕 1ère identification', '⚠️ Mail antérieur (doublon ?)']);
+    // second select: tri par indicateur
+    const sel0 = panel.querySelector('select');
+    const selInd = sel0.cloneNode(true);
+    sel0.parentNode.insertBefore(selInd, sel0.nextSibling);
+    selInd.innerHTML = '<option value="">Tous indicateurs</option><option>🔴 Nombre >1000 (dépassement)</option><option>Nombre (autre)</option><option>Seuil</option><option>Désactivé</option><option>Distance</option><option>Clim</option>';
+    const sel = sel0, inp = panel.querySelector('input');
+    const rows = DATA.mails.map(d=>{
+      const isDerog = d.procedure.includes('DÉROGATOIRE');
+      return { cells:[
+        `<b>${esc(d.key)}</b>`, esc(d.email) || '<span class="tag crit">⚠️ EMAIL MANQUANT</span>',
+        esc(d.indicateur), esc(d.type),
+        isDerog ? `<b style="color:#C00000">${esc(d.valeur)} ${esc(d.unite)}</b> &gt; 1000` : esc(d.valeur)+' '+esc(d.unite),
+        esc(d.seuil),
+        isDerog ? '<span class="tag crit">🔴 DÉROGATOIRE &gt;1000</span>' : '<span class="tag info">CLASSIQUE</span>',
+        d.premiere_identification==='Oui' ? '<span class="tag crit">🔴🆕 1ère ident. OUI</span>' : '<span class="tag warn">NON</span>',
+        d.mail_anterieur ? '<span class="tag warn">⚠️ ' + esc(d.hist_mails.join(' ; ')) + '</span>' : '<span class="tag ok">non</span>',
+        esc(d.objet),
+        `<details><summary>📄 Voir le brouillon</summary><pre style="white-space:pre-wrap;background:#f6f8fa;padding:10px;border-radius:6px;font-size:11px">${esc(d.corps)}</pre></details>`
+      ], _raw:(d.key+' '+d.email+' '+d.indicateur+' '+d.objet).toLowerCase(), _desact: isDesact(d.indicateur, d.valeur), _derog: isDerog, _ind: d.indicateur, _prem: d.premiere_identification==='Oui', _ant: d.mail_anterieur, _cls: isDerog ? 'multi3' : '' };
+    });
+    const renderRows = makeTable(panel, ['Certifié','Email','Indicateur','Type','Valeur','Seuil','Procédure','1ère ident.','Mail antérieur','Objet du mail','Brouillon'], rows, tb);
+    const apply = () => renderRows(r => {
+      const q = inp.value.toLowerCase(); const f = sel.value; const fi = selInd.value;
+      if (q && !r._raw.includes(q)) return false;
+      if (f === '🔴 Dérogatoire >1000 DPE' && !r._derog) return false;
+      if (f === 'Classique' && r._derog) return false;
+      if (f === '🆕 1ère identification' && !r._prem) return false;
+      if (f === '⚠️ Mail antérieur (doublon ?) && !r._ant') return false;
+      if (fi === '🔴 Nombre >1000 (dépassement)' && !r._derog) return false;
+      if (fi === 'Nombre (autre)' && !(r._ind==='Nombre' && !r._derog)) return false;
+      if (fi && !fi.startsWith('🔴') && fi !== 'Nombre (autre)' && r._ind !== fi) return false;
+      return true;
+    });
+    inp.oninput = apply; sel.onchange = apply; selInd.onchange = apply;
+    return;
+  }
+  if (id === 'journal'){
+    const TODAY = new Date();
+    const parseD = s => { const m = String(s||'').match(/(\d{2})\/(\d{2})\/(\d{4})/); return m ? new Date(+m[3], +m[2]-1, +m[1]) : null; };
+    const entries = [];
+    DATES.forEach(d => {
+      const da = DATA[d];
+      da.records.forEach(r => {
+        if (!r.mail_envoye) return;
+        const sig = parseD(da.label.split('/').reverse().join('-')) || parseD(da.deadline);
+        const mailD = parseD(r.mail_envoye);
+        const ctrlDeadline = new Date(sig.getTime() + 30*86400000);
+        const respDeadline = r.is_nombre ? new Date(mailD.getTime() + 14*86400000) : null;
+        const done = !!(r.date_retour || r.suspendus || r.action_menee || r.real_surv_doc || r.rdv_cso);
+        const deadline = respDeadline && r.is_nombre ? respDeadline : ctrlDeadline;
+        const overdue = !done && TODAY > deadline;
+        entries.push({
+          cells:[
+            da.label, `<b>${esc(r.key)}</b>`, esc(r.indicateur||'-'), esc(r.valeur)+' '+esc(r.unite),
+            esc(r.mail_envoye), esc(r.date_retour)||'—',
+            deadline.toLocaleDateString('fr-FR'),
+            r.is_nombre ? '🔴 Dérogatoire (suspension si pas de réponse)' : 'Classique (contrôle sous 1 mois)',
+            done ? '<span class="tag ok">✅ Fait</span>' : (overdue ? '<span class="tag crit">❌ EN RETARD</span>' : '<span class="tag warn">⏳ À faire</span>'),
+            esc(r.action_menee)||esc(r.suspendus)||'—'
+          ],
+          _raw:(r.key+' '+da.label).toLowerCase(), _desact: isDesact(r.indicateur, r.valeur), _radie: RADIES.has(r.key),
+          _over: overdue,
+          _deadline: deadline,
+          _cls: overdue ? 'multi3' : ''
+        });
+      });
+    });
+    entries.sort((a,b) => a._deadline - b._deadline);
+    const nOver = entries.filter(e => e._over).length;
+    panel.insertAdjacentHTML('beforeend', `<p style="margin:10px 0;font-size:13px;color:#374151">📒 Journal des actions datées (mails envoyés) — au <b>${TODAY.toLocaleDateString("fr-FR")}</b> : <b>${entries.length}</b> entrées, dont <b style="color:#C00000">${nOver} EN RETARD</b> (deadline dépassée sans action). Lignes rouges = en retard. Tri : cliquez sur les en-têtes ⇅ (par défaut: deadline croissante).</p>`);
+    const tb = toolbar(panel, ()=>{});
+    tb.setTypes(['❌ EN RETARD', '⏳ À faire', '✅ Fait', '🔴 Dérogatoire']);
+    const sel = panel.querySelector('select'), inp = panel.querySelector('input');
+    const renderRows = makeTable(panel, ['Signalement','Certifié','Indicateur','Valeur','Mail envoyé','Retour mail','Deadline','Procédure','Statut','Action réalisée'], entries, tb);
+    const apply = () => renderRows(r => {
+      const q = inp.value.toLowerCase(); const f = sel.value;
+      if (q && !r._raw.includes(q)) return false;
+      if (f === '❌ EN RETARD' && !r._over) return false;
+      if (f === '⏳ À faire' && (r._over || r.cells[8].includes('Fait'))) return false;
+      if (f === '✅ Fait' && !r.cells[8].includes('Fait')) return false;
+      if (f === '🔴 Dérogatoire' && !r.cells[7].includes('Dérogatoire')) return false;
+      return true;
+    });
+    inp.oninput = apply; sel.onchange = apply;
+    return;
+  }
+  if (id === 'saisie'){
+    panel.insertAdjacentHTML('beforeend', `<div style="max-width:900px">
+      <h2 style="font-size:16px;color:#7030A0;margin:10px 0">📝 Saisie — départs / retours de mails, actions</h2>
+      <p style="font-size:12px;color:#6b7280;margin-bottom:10px">Les saisies sont enregistrées dans ce navigateur (localStorage) et appliquées immédiatement aux onglets (Mails, Journal, KPI). Bouton 💾 en bas pour exporter le fichier <b>crm-data.json</b> à pousser (ou à m'envoyer).</p>
+      <div style="background:#fff;padding:14px;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08)">
+        <label style="font-size:12px;display:block;margin-bottom:8px">Certifié<br><select id="fKey" onchange="prefillForm()" style="padding:6px;min-width:260px"></select></label>
+        <table style="font-size:12px;border-collapse:collapse;width:100%">
+          <thead><tr><th style="text-align:left;padding:4px">Action</th><th>Date</th><th>Texte / détail</th></tr></thead>
+          <tbody>
+            <tr><td>📧 Départ mail (mail_envoye)</td><td><input type="text" id="f_mail_envoye" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td>-</td></tr>
+            <tr><td>📨 Retour mail (date_retour)</td><td><input type="text" id="f_date_retour" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="c_date_retour" placeholder="texte retour" style="padding:5px;width:160px"><br><input type="file" id="fFile" style="font-size:11px;max-width:220px;margin-top:3px" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg,.txt,.eml,.msg"> <a href="#" title="Annuler ce fichier" onclick="resetFileInput('fFile');return false" style="color:#C00000;font-weight:bold;text-decoration:none">✖</a><div id="fFileInfo" style="font-size:10px;color:#6b7280"></div></td></tr>
+            <tr><td>📄 Surveillance DOC (real_surv_doc)</td><td><input type="text" id="f_real_surv_doc" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="c_real_surv_doc" placeholder="texte" style="padding:5px;width:160px"><br><input type="file" id="fFile_real_surv_doc" style="font-size:11px;max-width:220px;margin-top:3px" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg,.txt,.eml,.msg"> <a href="#" title="Annuler ce fichier" onclick="resetFileInput('fFile_real_surv_doc');return false" style="color:#C00000;font-weight:bold;text-decoration:none">✖</a><div id="fFileInfo_real_surv_doc" style="font-size:10px;color:#6b7280"></div></td></tr>
+            <tr><td>🏠 CSO (rdv_cso)</td><td><input type="text" id="f_rdv_cso" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="c_rdv_cso" placeholder="texte" style="padding:5px;width:160px"><br><input type="file" id="fFile_rdv_cso" style="font-size:11px;max-width:220px;margin-top:3px" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg,.txt,.eml,.msg"> <a href="#" title="Annuler ce fichier" onclick="resetFileInput('fFile_rdv_cso');return false" style="color:#C00000;font-weight:bold;text-decoration:none">✖</a><div id="fFileInfo_rdv_cso" style="font-size:10px;color:#6b7280"></div></td></tr>
+            <tr><td>🚫 Suspension (suspendus)</td><td><input type="text" id="f_suspendus_d" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="f_suspendus" placeholder="motif" style="padding:5px;width:200px"><br><input type="file" id="fFile_suspendus" style="font-size:11px;max-width:220px;margin-top:3px" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg,.txt,.eml,.msg"> <a href="#" title="Annuler ce fichier" onclick="resetFileInput('fFile_suspendus');return false" style="color:#C00000;font-weight:bold;text-decoration:none">✖</a><div id="fFileInfo_suspendus" style="font-size:10px;color:#6b7280"></div></td></tr>
+            <tr><td>⚙️ Action menée (action_menee)</td><td><input type="text" id="f_action_menee_d" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="f_action_menee" placeholder="texte" style="padding:5px;width:200px"><br><input type="file" id="fFile_action_menee" style="font-size:11px;max-width:220px;margin-top:3px" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg,.txt,.eml,.msg"> <a href="#" title="Annuler ce fichier" onclick="resetFileInput('fFile_action_menee');return false" style="color:#C00000;font-weight:bold;text-decoration:none">✖</a><div id="fFileInfo_action_menee" style="font-size:10px;color:#6b7280"></div></td></tr>
+            <tr><td>✅ Recevabilité (recevabilite)</td><td><input type="text" id="f_recevabilite_d" placeholder="JJ/MM/AAAA" style="padding:5px;width:110px"></td><td><input type="text" id="f_recevabilite" placeholder="Ok / À prévoir..." style="padding:5px;width:200px"><br><input type="file" id="fFile_recevabilite" style="font-size:11px;max-width:220px;margin-top:3px" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg,.txt,.eml,.msg"> <a href="#" title="Annuler ce fichier" onclick="resetFileInput('fFile_recevabilite');return false" style="color:#C00000;font-weight:bold;text-decoration:none">✖</a><div id="fFileInfo_recevabilite" style="font-size:10px;color:#6b7280"></div></td></tr>
+          </tbody>
+        </table>
+        <label style="font-size:12px;display:block;margin-top:8px">Commentaire général<br><input id="fCom" type="text" style="padding:6px;width:100%"></label>
+        <button onclick="saveAll()" style="margin-top:10px;padding:8px 16px;background:#7030A0;color:#fff;border:none;border-radius:7px;cursor:pointer;font-weight:600">💾 Enregistrer toutes les saisies du certifié</button>
+      </div>
+      <div id="saisieMsg" style="margin:8px 0;font-size:13px"></div>
+      <h3 style="font-size:13px;margin:14px 0 6px">Saisies enregistrées localement (<span id="nEdits"></span>)</h3>
+      <div id="editsList"></div>
+      <div style="margin-top:14px">
+        <button onclick="exportData()" style="padding:8px 16px;background:#2F5496;color:#fff;border:none;border-radius:7px;cursor:pointer;font-weight:600">💾 Exporter crm-data.json (avec mes saisies)</button>
+        <button onclick="clearEdits()" style="padding:8px 16px;background:#fff;color:#C00000;border:1px solid #C00000;border-radius:7px;cursor:pointer;margin-left:8px">🗑 Effacer mes saisies locales</button>
+      </div>
+    </div>`);
+    // populate certifié select
+    const sel = panel.querySelector('#fKey');
+    const keys = new Set();
+    DATES.forEach(d => DATA[d].records.forEach(r => keys.add(r.key)));
+    DATA.mails.forEach(m => keys.add(m.key));
+    [...keys].sort().forEach(k => { const o = document.createElement('option'); o.value = k; o.textContent = k; sel.appendChild(o); });
+    renderEdits(panel);
+    prefillForm();
+    prefillForm();
+    return;
+  }
+  if (id === 'dossiers'){
+    const TODAY = new Date();
+    const parseD = s => { const m = String(s||'').match(/(\d{2})\/(\d{2})\/(\d{4})/); return m ? new Date(+m[3], +m[2]-1, +m[1]) : null; };
+    const agg = {};
+    DATES.forEach(d => {
+      const da = DATA[d];
+      da.records.forEach(r => {
+        if (!agg[r.key]) agg[r.key] = { key: r.key, email: r.email, sigs: [], mails: [], urgent: [], fait: [], radie: false };
+        if (r.radie) agg[r.key].radie = true;
+        const a = agg[r.key];
+        a.sigs.push({ date: da.label, ind: r.indicateur || '-', val: (r.valeur||'')+' '+(r.unite||''), type: r.type_irregularite, prem: r.premiere_identification, nb: !!r.is_nombre });
+        if (r.is_nombre) a.urgent.push('🔴 DÉROGATOIRE >1000 DPE');
+        if (r.suspendus) a.urgent.push('🚫 SUSPENSION: ' + r.suspendus);
+        const sig = parseD(da.label) || parseD(da.label.split('/').reverse().join('-')) || parseD(da.deadline);
+        if (r.mail_envoye){
+          const mailD = parseD(r.mail_envoye);
+          const dl = r.is_nombre ? new Date(mailD.getTime()+14*86400000) : new Date(sig.getTime()+30*86400000);
+          const done = !!(r.date_retour || r.suspendus || r.action_menee || r.real_surv_doc || r.rdv_cso);
+          if (!done && TODAY > dl) a.urgent.push('❌ EN RETARD (deadline ' + dl.toLocaleDateString('fr-FR') + ')');
+          a.fait.push('📧 mail ' + r.mail_envoye + (r.date_retour ? ' → retour ' + r.date_retour + (r.fichier_retour ? ' 📎 ' + r.fichier_retour : '') : ' → pas de retour') + (r.action_menee ? ' | action: ' + r.action_menee : '') + ['real_surv_doc','rdv_cso','suspendus','action_menee','recevabilite'].filter(fd => r['fichier_'+fd]).map(fd => ' | 📎 ' + fd + ': ' + r['fichier_'+fd]).join(''));
+        }
+      });
+    });
+    DATA.mails.forEach(m => {
+      if (!agg[m.key]) agg[m.key] = { key: m.key, email: m.email, sigs: [], mails: [], urgent: [], fait: [] };
+      agg[m.key].mails.push({ ind: m.indicateur, val: m.valeur+' '+m.unite, prem: m.premiere_identification, derog: m.procedure.includes('DÉROGATOIRE') });
+      if (m.premiere_identification === 'Oui') agg[m.key].urgent.push('🆕 1ère identification — MAIL À ENVOYER');
+      else agg[m.key].urgent.push('📧 MAIL À ENVOYER (vérifier doublon: ' + (m.hist_mails||[]).join('; ') + ')');
+      if (m.procedure.includes('DÉROGATOIRE')) agg[m.key].urgent.push('🔴 DÉROGATOIRE >1000: ' + m.valeur + ' DPE');
+    });
+    const score = a => a.urgent.length * 10 + (a.urgent.some(u => u.includes('DÉROGATOIRE')) ? 100 : 0) + (a.urgent.some(u => u.includes('EN RETARD')) ? 50 : 0) + a.mails.length * 5;
+    const list = Object.values(agg).sort((a,b) => score(b) - score(a));
+    const nUrg = list.filter(a => a.urgent.length > 0).length;
+    panel.insertAdjacentHTML('beforeend', `<p style="margin:10px 0;font-size:13px;color:#374151">📁 <b>${list.length} dossiers certifiés</b> — ${nUrg} avec actions urgentes. Triés par urgence (dérogatoire >1000, en retard, suspension, mail à envoyer). Cliquez sur un dossier pour le déplier. Recherche par nom.</p>`);
+    const tb = toolbar(panel, ()=>{});
+    const inp = panel.querySelector('input');
+    const wrap = document.createElement('div'); panel.appendChild(wrap);
+    const renderList = (q) => {
+      wrap.innerHTML = '';
+      list.filter(a => !q || a.key.toLowerCase().includes(q)).forEach(a => {
+        const urg = a.urgent.length > 0;
+        const card = document.createElement('div');
+        card.style.cssText = 'background:#fff;border-radius:10px;margin:8px 0;box-shadow:0 1px 4px rgba(0,0,0,.08);border-left:5px solid ' + (urg ? '#C00000' : '#70AD47');
+        card.innerHTML = `<div style="padding:10px 14px;cursor:pointer;font-weight:600" onclick="this.nextElementSibling.style.display=this.nextElementSibling.style.display==='none'?'block':'none'">
+          ${a.radie ? '🚫' : (urg ? '🔴' : '🟢')} ${esc(a.key)}${a.radie ? ' <span class="tag crit" style="margin-left:8px">🚫 RADIÉE — dossier conservé</span>' : ''} <span style="font-weight:400;color:#6b7280;font-size:12px">${esc(a.email||'')} — ${a.sigs.length} signalement(s), ${a.mails.length} mail(s) à envoyer</span>
+          ${urg ? '<span class="tag crit" style="margin-left:8px">' + a.urgent.length + ' urgente(s)</span>' : ''}
+        </div>
+        <div style="display:none;padding:0 14px 12px;font-size:12px">
+          ${a.urgent.length ? '<div style="margin:6px 0"><b>🚨 Actions urgentes / à mener:</b><ul>' + a.urgent.map(u => '<li>' + esc(u) + '</li>').join('') + '</ul></div>' : ''}
+          ${a.mails.length ? '<div style="margin:6px 0"><b>📧 Mails à envoyer:</b><ul>' + a.mails.map(m => '<li>' + esc(m.ind) + ' ' + esc(m.val) + (m.prem==='Oui'?' (🆕 1ère ident)':'') + (m.derog?' 🔴 DÉROGATOIRE':'') + '</li>').join('') + '</ul></div>' : ''}
+          <div style="margin:6px 0"><b>📅 Signalements:</b><ul>${a.sigs.map(s => '<li>' + esc(s.date) + ' — ' + esc(s.ind) + ' ' + esc(s.val) + ' (' + esc(s.type) + (s.prem==='Oui' ? ', 🆕' : '') + (s.nb ? ', 🔴>1000' : '') + ')</li>').join('')}</ul></div>
+          ${a.fait.length ? '<div style="margin:6px 0"><b>✅ Actions menées:</b><ul>' + a.fait.map(f => '<li>' + esc(f) + '</li>').join('') + '</ul></div>' : ''}
+        </div>`;
+        wrap.appendChild(card);
+      });
+      tb.setCount(list.filter(a => !q || a.key.toLowerCase().includes(q)).length);
+    };
+    inp.oninput = () => renderList(inp.value.toLowerCase());
+    renderList('');
+    return;
+  }
+  if (id === 'multi'){
+    const entries = Object.entries(DATA.multi).sort((a,b)=>b[1].count-a[1].count);
+    const rows = entries.map(([k,v])=>({ cells:[`<b>${esc(k)}</b>`, v.count, v.dates.join(', '), v.count>=3?'<span class="tag crit">🔴 ≥3 dates</span>':'<span class="tag warn">🟠 2 dates</span>', ], _raw:k.toLowerCase(), _cls: v.count>=3?'multi3':(v.count===2?'multi2':'') }));
+    const tb = toolbar(panel, ()=>{});
+    const renderRows = makeTable(panel, ['Certifié','Nb dates','Dates de présence','Surveillance'], rows, tb);
+    const inp = panel.querySelector('input');
+    inp.oninput = () => renderRows(r => r._raw.includes(inp.value.toLowerCase()));
+    return;
+  }
+}
+  show('synth');
+}
+loadData();
+</script>
+</body>
+</html>
