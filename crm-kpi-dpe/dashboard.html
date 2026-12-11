@@ -220,18 +220,35 @@ function render(id, panel){
   }
 
   if (id === 'mails'){
-    panel.insertAdjacentHTML('beforeend', `<p style="margin:10px 0;font-size:13px;color:#374151">📧 <b>${DATA.mails.length} mails non envoyés</b> au 01/10/2026 — envoi au plus tard le <b>08/10/2026</b>. Cliquez sur « Voir le brouillon » pour afficher le texte personnalisé (nom, prénom, indicateur, valeur).</p>`);
+    const nDerog = DATA.mails.filter(d => d.procedure.includes('DÉROGATOIRE')).length;
+    panel.insertAdjacentHTML('beforeend', `<p style="margin:10px 0;font-size:13px;color:#374151">📧 <b>${DATA.mails.length} mails non envoyés</b> au 01/10/2026 — envoi au plus tard le <b>08/10/2026</b>.<br>
+    🔴 <b>${nDerog} cas DÉPASSEMENT > 1000 DPE</b> (procédure dérogatoire — modèle « demande de justifications », réponse avant le <b>22/10/2026</b>) &nbsp;|&nbsp; ${DATA.mails.length - nDerog} cas CLASSIQUE (autres indicateurs — autres modèles de mail à prévoir).<br>
+    Utilisez le filtre <b>Procédure</b> pour n'afficher que les dépassements &gt; 1000 DPE.</p>`);
     const tb = toolbar(panel, ()=>{});
-    const rows = DATA.mails.map(d=>({ cells:[
-      `<b>${esc(d.key)}</b>`, esc(d.email) || '<span class="tag crit">⚠️ EMAIL MANQUANT</span>',
-      esc(d.indicateur), esc(d.type), esc(d.valeur)+' '+esc(d.unite), esc(d.seuil),
-      d.procedure.includes('DÉROGATOIRE') ? '<span class="tag crit">🔴 DÉROGATOIRE >1000</span>' : '<span class="tag info">CLASSIQUE</span>',
-      esc(d.objet),
-      `<details><summary>📄 Voir le brouillon</summary><pre style="white-space:pre-wrap;background:#f6f8fa;padding:10px;border-radius:6px;font-size:11px">${esc(d.corps)}</pre></details>`
-    ], _raw:(d.key+' '+d.email+' '+d.indicateur+' '+d.objet).toLowerCase()}));
+    tb.setTypes(['🔴 Dérogatoire >1000 DPE', 'Classique']);
+    const sel = panel.querySelector('select'), inp = panel.querySelector('input');
+    const rows = DATA.mails.map(d=>{
+      const isDerog = d.procedure.includes('DÉROGATOIRE');
+      return { cells:[
+        `<b>${esc(d.key)}</b>`, esc(d.email) || '<span class="tag crit">⚠️ EMAIL MANQUANT</span>',
+        esc(d.indicateur), esc(d.type),
+        isDerog ? `<b style="color:#C00000">${esc(d.valeur)} ${esc(d.unite)}</b> &gt; 1000` : esc(d.valeur)+' '+esc(d.unite),
+        esc(d.seuil),
+        isDerog ? '<span class="tag crit">🔴 DÉROGATOIRE &gt;1000</span>' : '<span class="tag info">CLASSIQUE</span>',
+        esc(d.objet),
+        `<details><summary>📄 Voir le brouillon</summary><pre style="white-space:pre-wrap;background:#f6f8fa;padding:10px;border-radius:6px;font-size:11px">${esc(d.corps)}</pre></details>`
+      ], _raw:(d.key+' '+d.email+' '+d.indicateur+' '+d.objet).toLowerCase(), _derog: isDerog, _cls: isDerog ? 'multi3' : '' };
+    });
     const renderRows = makeTable(panel, ['Certifié','Email','Indicateur','Type','Valeur','Seuil','Procédure','Objet du mail','Brouillon'], rows, tb);
-    const inp = panel.querySelector('input');
-    inp.oninput = () => renderRows(r => r._raw.includes(inp.value.toLowerCase()));
+    const apply = () => renderRows(r => {
+      const q = inp.value.toLowerCase();
+      const f = sel.value;
+      if (q && !r._raw.includes(q)) return false;
+      if (f === '🔴 Dérogatoire >1000 DPE' && !r._derog) return false;
+      if (f === 'Classique' && r._derog) return false;
+      return true;
+    });
+    inp.oninput = apply; sel.onchange = apply;
     return;
   }
   if (id === 'multi'){
