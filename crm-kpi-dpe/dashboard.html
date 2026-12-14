@@ -54,7 +54,7 @@
 </header>
 <div class="cards" id="cards"></div>
 <div style="padding:0 30px 6px;font-size:12px;color:#6b7280">
-  <label style="cursor:pointer"><input type="checkbox" id="tgDesact" onchange="SHOW_DESACT=this.checked; document.querySelectorAll('.panel').forEach(p=>p.remove()); const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Afficher les indicateurs désactivés (Distance, Climatisation)</label> <label style="cursor:pointer"><input type="checkbox" id="tgRadie" onchange="SHOW_RADIE=this.checked; document.querySelectorAll('.panel').forEach(p=>p.remove()); const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Afficher les radiés</label>
+  <label style="cursor:pointer"><input type="checkbox" id="tgDesact" onchange="SHOW_DESACT=this.checked; document.querySelectorAll('.panel').forEach(p=>p.remove()); const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Afficher les indicateurs désactivés (Distance, Climatisation)</label> <label style="cursor:pointer"><input type="checkbox" id="tgRadie" onchange="SHOW_RADIE=this.checked; document.querySelectorAll('.panel').forEach(p=>p.remove()); const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Afficher les radiés</label> <label style="cursor:pointer"><input type="checkbox" id="tgAll" onchange="SHOW_ALL=this.checked; document.querySelectorAll('.panel').forEach(p=>p.remove()); const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Afficher aussi les dossiers traités</label> <label style="cursor:pointer" title="Pour l'extraction du 01/10/2026 : uniquement les certifiés aussi signalés au 01/07/2026"><input type="checkbox" id="tgQ" checked onchange="SHOW_Q=this.checked; document.querySelectorAll('.panel').forEach(p=>p.remove()); const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Dernier trimestre 01/07–01/10 uniquement</label>
   &nbsp;|&nbsp; Actifs : <b>Nombre, Désactivé, Seuil</b> — <b>Distance &amp; Climatisation désactivés le 10/12/2026 (données conservées)</b>
 </div>
 <nav id="tabs"></nav>
@@ -258,11 +258,15 @@ function exportData(){ const blob = new Blob([JSON.stringify(DATA, null, 1)], {t
 
 const DATES = ['2025-01-01','2026-04-01','2026-07-01','2026-10-01'];
 function refreshRadies(){ RADIES.clear(); DATES.forEach(d=>DATA[d].records.forEach(r=>{ if(r.radie) RADIES.add(r.key); })); }
+function refreshQ(){ QKEYS.clear(); DATA['2026-07-01'].records.forEach(r=>QKEYS.add(r.key)); }
 const DESACT = ['Distance', 'Clim', 'Climatisation'];
 const ACTIFS = ['Nombre', 'Désactivé', 'Seuil'];
 let SHOW_DESACT = false;
 let SHOW_RADIE = false;
 const RADIES = new Set();
+let SHOW_ALL = false;
+let SHOW_Q = true;
+const QKEYS = new Set();
 const isDesact = (...vals) => {
   const s = vals.map(v => String(v == null ? '' : v)).join(' ');
   const hasDesact = DESACT.some(k => s.includes(k));
@@ -276,7 +280,7 @@ async function loadData(){
   try {
     const r = await fetch('crm-data.json', {cache: 'no-store'});
     DATA = await r.json();
-  refreshRadies();
+  refreshRadies(); refreshQ();
     if (!DATA.mails) DATA.mails = [];
     applyLocalEdits();
   } catch(e) {
@@ -357,7 +361,7 @@ function makeTable(panel, headers, rows, tb){
   const renderRows = (filterFn) => {
     lastFilter = filterFn || null;
     tbody.innerHTML = '';
-    let list = rows.filter((r,i) => (!lastFilter || lastFilter(r,i)) && !(r._desact && !SHOW_DESACT) && !(r._radie && !SHOW_RADIE));
+    let list = rows.filter((r,i) => (!lastFilter || lastFilter(r,i)) && !(r._desact && !SHOW_DESACT) && !(r._radie && !SHOW_RADIE) && (SHOW_ALL || r._done !== true) && (!SHOW_Q || r._q !== false));
     if (sortI >= 0){
       list = list.slice().sort((a,b) => {
         const x = strip(a.cells[sortI]||''), y = strip(b.cells[sortI]||'');
@@ -405,17 +409,17 @@ function renderKPI(panel, id, compact){
       (esc(r.action_menee) || '-') + (r['fichier_action_menee'] ? ' 📎' : ''), r.suspendus ? `<span class="tag susp">${esc(r.suspendus)}</span>` + (r['fichier_suspendus'] ? ' 📎' : '') : '-',
       (r.errors&&r.errors.length) ? '<span class="tag warn">'+esc(r.errors.join(' ; '))+'</span>' : '',
       (r.gaps&&r.gaps.length) ? '<span class="tag crit">'+esc(r.gaps.join(' ; '))+'</span>' : '',
-    ], _raw: JSON.stringify(r).toLowerCase(), _desact: isDesact(r.indicateur, r.valeur), _radie: !!r.radie}));
+    ], _raw: JSON.stringify(r).toLowerCase(), _desact: isDesact(r.indicateur, r.valeur), _radie: !!r.radie, _done: !!(r.mail_envoye && (r.date_retour || r.suspendus) && (r.real_surv_doc || r.rdv_cso) && r.recevabilite), _q: id === DATES[DATES.length-1] ? QKEYS.has(r.key) : true }));
     const renderRows = makeTable(panel, ['Certifié','Email','Indicateur','Type irrég.','Valeur','1ère ident.','Commentaire','Mail envoyé','Retour mail','Recevabilité','Surv. DOC','CSO','Action menée','Suspendu','⚠️ Erreurs dates','❌ Actions manquantes'], rows, tb);
     const inp = panel.querySelector('input');
     if (!last){
-      let shown = 20;
+      let shown = 0;
       const btn = document.createElement('button');
       btn.textContent = '🔽 Afficher tout (' + rows.length + ' lignes)';
       btn.style.cssText = 'padding:7px 10px;border:1px solid #d1d5db;border-radius:7px;background:#fff;cursor:pointer;font-size:12px;white-space:nowrap';
       panel.querySelector('.toolbar').appendChild(btn);
       const apply = () => renderRows((r,i) => (shown===null || i<shown) && r._raw.includes(inp.value.toLowerCase()));
-      btn.onclick = () => { shown = (shown===null) ? 20 : null; btn.textContent = (shown===null) ? '🔼 Réduire (20 premières lignes)' : '🔽 Afficher tout (' + rows.length + ' lignes)'; apply(); };
+      btn.onclick = () => { shown = (shown===null) ? 20 : null; btn.textContent = (shown===null || shown>0) ? '🔼 Réduire' : '🔽 Afficher tout (' + rows.length + ' lignes)'; apply(); };
       inp.oninput = apply;
       apply();
     } else {
@@ -455,7 +459,7 @@ function render(id, panel){
         (esc(r.action_menee) || '-') + (r['fichier_action_menee'] ? ' 📎' : ''),
         `<span class="tag ${todo?'crit':'ok'}">${statut}</span>`,
         (r.gaps&&r.gaps.length) ? '<span class="tag warn">'+esc(r.gaps.join(' ; '))+'</span>' : '',
-      ], _raw:(r.key+' '+r.indicateur).toLowerCase(), _desact: isDesact(r.indicateur, r.valeur), _todo: statut };
+      ], _raw:(r.key+' '+r.indicateur).toLowerCase(), _desact: isDesact(r.indicateur, r.valeur), _todo: statut, _q: QKEYS.has(r.key), _done: !todo };
     });
     const renderRows = makeTable(panel, ['Certifié','Indicateur','Valeur','📧 Mail','📨 Retour','🔍 Contrôle','✅ Recevabilité','⚙️ Action menée','Statut','Détails'], rows, tb);
     const inp = panel.querySelector('input'), sel = panel.querySelector('select');
