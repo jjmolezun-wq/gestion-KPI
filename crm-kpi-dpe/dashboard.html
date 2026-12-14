@@ -47,6 +47,7 @@
 </style>
 </head>
 <body>
+<div id="errBanner" style="display:none;background:#C00000;color:#fff;padding:8px 30px;font-size:13px;font-weight:600"></div>
 <header>
   <h1>📊 CRM KPI DPE — Suivi des signalements ADEME par certifié</h1>
   <p style="margin-top:6px"><button onclick="loadData()" style="cursor:pointer;padding:4px 10px;border-radius:6px;border:none;background:#fff;color:#1F3864;font-weight:600">🔄 Rafraîchir les données (départs/retours de mails)</button> <span style="opacity:.7;font-size:11px">données: crm-data.json (mis à jour à chaque push)</span></p>
@@ -71,6 +72,9 @@
   <p style="margin-top:8px">Données : extractions ADEME 01/01/2025, 01/04/2026, 01/07/2026, 01/10/2026 · Généré le 11/12/2026 · Dépôt : jjmolezun-wq/gestion-KPI · <b>Version : 1 fenêtre par extraction (01/10/2026 intact) + repli 20 lignes</b></p>
 </footer>
 <script>
+
+window.addEventListener('error', e => { const b=document.getElementById('errBanner'); if(b){ b.style.display='block'; b.textContent='⚠️ Erreur JS: '+(e.message||e.type)+' ligne '+(e.lineno||'?'); } });
+window.addEventListener('unhandledrejection', e => { const b=document.getElementById('errBanner'); if(b){ b.style.display='block'; b.textContent='⚠️ Erreur async: '+(e.reason && e.reason.message || e.reason); } });
 
 function getEdits(){ try { return JSON.parse(localStorage.getItem('crmEdits') || '[]'); } catch(e) { return []; } }
 function applyLocalEdits(){
@@ -280,14 +284,14 @@ async function loadData(){
   try {
     const r = await fetch('crm-data.json', {cache: 'no-store'});
     DATA = await r.json();
-  refreshRadies(); refreshQ();
+  try { refreshRadies(); refreshQ(); } catch(e){ const b=document.getElementById('errBanner'); b.style.display='block'; b.textContent='⚠️ init: '+e.message; }
     if (!DATA.mails) DATA.mails = [];
     applyLocalEdits();
   } catch(e) {
     document.getElementById('main').innerHTML = '<p style="color:#C00000;padding:20px">⚠️ Impossible de charger crm-data.json — lancez la page via GitHub Pages (pas en file://).</p>';
     return;
   }
-  init();
+  try { init(); } catch(e){ const b=document.getElementById('errBanner'); b.style.display='block'; b.textContent='⚠️ init: '+e.message; throw e; }
 }
 function init(){
   document.getElementById('cards').innerHTML = '';
