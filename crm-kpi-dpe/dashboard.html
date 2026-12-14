@@ -414,12 +414,14 @@ function renderKPI(panel, id, compact){
     const inp = panel.querySelector('input');
     if (!last){
       let shown = 0;
+      const wrap = panel.querySelector('.tablewrap');
+      wrap.style.display = 'none';
       const btn = document.createElement('button');
-      btn.textContent = '🔽 Afficher tout (' + rows.length + ' lignes)';
+      btn.textContent = '🔽 Déplier (' + rows.length + ' signalements)';
       btn.style.cssText = 'padding:7px 10px;border:1px solid #d1d5db;border-radius:7px;background:#fff;cursor:pointer;font-size:12px;white-space:nowrap';
       panel.querySelector('.toolbar').appendChild(btn);
       const apply = () => renderRows((r,i) => (shown===null || i<shown) && r._raw.includes(inp.value.toLowerCase()));
-      btn.onclick = () => { shown = (shown===null) ? 20 : null; btn.textContent = (shown===null || shown>0) ? '🔼 Réduire' : '🔽 Afficher tout (' + rows.length + ' lignes)'; apply(); };
+      btn.onclick = () => { const dep = wrap.style.display==='none'; wrap.style.display = dep ? '' : 'none'; shown = dep ? null : 0; btn.textContent = dep ? '🔼 Replier' : '🔽 Déplier (' + rows.length + ' signalements)'; apply(); };
       inp.oninput = apply;
       apply();
     } else {
