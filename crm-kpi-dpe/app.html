@@ -300,6 +300,7 @@ async function loadData(){
     DATA = EMBEDDED_DATA;
     if (!DATA.mails) DATA.mails = [];
     applyLocalEdits();
+    try { refreshRadies(); refreshQ(); } catch(e2) {}
   }
   try { init(); } catch(e){ const b=document.getElementById('errBanner'); b.style.display='block'; b.textContent='⚠️ init: '+e.message; throw e; }
 }
