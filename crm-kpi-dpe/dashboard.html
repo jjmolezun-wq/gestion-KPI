@@ -436,7 +436,7 @@ function renderKPI(panel, id, compact){
       wrap.style.display = 'none';
       const btn = document.createElement('button');
       btn.textContent = '🔽 Déplier (' + rows.length + ' signalements)';
-      btn.style.cssText = 'padding:7px 10px;border:1px solid #d1d5db;border-radius:7px;background:#fff;cursor:pointer;font-size:12px;white-space:nowrap';
+      btn.style.cssText = 'padding:8px 14px;border:none;border-radius:7px;background:#2F5496;color:#fff;cursor:pointer;font-size:13px;font-weight:700;white-space:nowrap;box-shadow:0 1px 3px rgba(0,0,0,.2)';
       panel.querySelector('.toolbar').appendChild(btn);
       const apply = () => renderRows((r,i) => (shown===null || i<shown) && r._raw.includes(inp.value.toLowerCase()));
       btn.onclick = () => { const dep = wrap.style.display==='none'; wrap.style.display = dep ? '' : 'none'; shown = dep ? null : 0; btn.textContent = dep ? '🔼 Replier' : '🔽 Déplier (' + rows.length + ' signalements)'; apply(); };
