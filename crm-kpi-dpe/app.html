@@ -319,9 +319,14 @@ function init(){
     const da = DATA[d];
     const n = {rec: da.records.length, err: da.date_errors.length, gap: da.action_gaps.length, susp: da.suspensions.length, recv: da.recevability.length};
     tot.rec+=n.rec; tot.err+=n.err; tot.gap+=n.gap; tot.susp+=n.susp; tot.recv+=n.recv;
+    const last = d === DATES[DATES.length-1];
     html += `<div class="card blue"><h3>📅 ${da.label}</h3><div class="big">${n.rec}</div><div class="sub">signalements · deadline ctrl. ${da.deadline}</div></div>`;
-    html += `<div class="card red"><h3>⚠️ Erreurs dates ${da.label}</h3><div class="big">${n.err}</div><div class="sub">mails hors délai / non envoyés</div></div>`;
-    html += `<div class="card red"><h3>❌ Actions manquantes ${da.label}</h3><div class="big">${n.gap}</div><div class="sub">actions non réalisées</div></div>`;
+    if (last) {
+      html += `<div class="card red"><h3>⚠️ Erreurs dates ${da.label}</h3><div class="big">${n.err}</div><div class="sub">mails hors délai / non envoyés</div></div>`;
+      html += `<div class="card red"><h3>❌ Actions manquantes ${da.label}</h3><div class="big">${n.gap}</div><div class="sub">actions non réalisées</div></div>`;
+    } else {
+      html += `<div class="card red" style="opacity:.55"><h3>⚠️❌ ${da.label}</h3><div class="big">${n.err + n.gap}</div><div class="sub">erreurs + actions (dépliquez l'onglet)</div></div>`;
+    }
   });
   html += `<div class="card orange"><h3>🚫 Suspensions (total)</h3><div class="big">${tot.susp}</div><div class="sub">sans réponse au mail</div></div>`;
   html += `<div class="card blue"><h3>✅ Recevabilités (total)</h3><div class="big">${tot.recv}</div><div class="sub">actions décidées</div></div>`;
