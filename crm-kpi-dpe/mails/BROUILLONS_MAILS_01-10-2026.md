@@ -250,16 +250,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 11. BUECHELER JEAN-MICHEL — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Probable | valeur 16.899999999999999 % | seuil 15.09
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Buecheler,
+Madame, ou Monsieur, Buecheler,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 16.899999999999999 % (seuil 15.09 %) (irrégularité probable : valeur constatée 16.899999999999999 %, seuil 15.09 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 16.899999999999999 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -270,20 +272,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 12. BUSUIOC OCTAVIAN — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Très probable | valeur 21.82 % | seuil 17.55
-- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Busuioc,
+Madame, ou Monsieur, Busuioc,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 21.82 % (seuil 17.55 %) (irrégularité très probable : valeur constatée 21.82 %, seuil 17.55 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 21.82 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -294,20 +296,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 13. CAILLY ROMUALD — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Très probable | valeur 18.46 % | seuil 17.55
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Cailly,
+Madame, ou Monsieur, Cailly,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 18.46 % (seuil 17.55 %) (irrégularité très probable : valeur constatée 18.46 %, seuil 17.55 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 18.46 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -318,8 +320,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 14. CAULIER PIERRE — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
@@ -394,16 +394,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 17. CHEMROUKI RACHID — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Probable | valeur 15.17 % | seuil 15.09
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Chemrouki,
+Madame, ou Monsieur, Chemrouki,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 15.17 % (seuil 15.09 %) (irrégularité probable : valeur constatée 15.17 %, seuil 15.09 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 15.17 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -414,8 +416,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 18. COURBET ELISE — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
@@ -514,16 +514,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 22. DEVARENNES VICTOR — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Probable | valeur 15.91 % | seuil 15.09
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Devarennes,
+Madame, ou Monsieur, Devarennes,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 15.91 % (seuil 15.09 %) (irrégularité probable : valeur constatée 15.91 %, seuil 15.09 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 15.91 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -534,8 +536,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 23. DIALLO SOULAYEMANE — DÉROGATOIRE (Nombre>1000)
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
@@ -634,16 +634,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 27. DUFAU LAURENCE — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Très probable | valeur 20.21 % | seuil 17.55
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Dufau,
+Madame, ou Monsieur, Dufau,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 20.21 % (seuil 17.55 %) (irrégularité très probable : valeur constatée 20.21 %, seuil 17.55 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 20.21 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -654,8 +656,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 28. DUGUET MAYLIS — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
@@ -706,16 +706,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 30. ECH CHANNAOUI ZAKARIA — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Probable | valeur 15.44 % | seuil 15.09
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Ech Channaoui,
+Madame, ou Monsieur, Ech Channaoui,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 15.44 % (seuil 15.09 %) (irrégularité probable : valeur constatée 15.44 %, seuil 15.09 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 15.44 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -726,8 +728,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 31. FAVIER MICHEL — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
@@ -1138,16 +1138,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 48. LAMARQUE JEAN-CHRISTOPHE — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Probable | valeur 17.329999999999998 % | seuil 15.09
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Lamarque,
+Madame, ou Monsieur, Lamarque,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 17.329999999999998 % (seuil 15.09 %) (irrégularité probable : valeur constatée 17.329999999999998 %, seuil 15.09 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 17.329999999999998 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1158,8 +1160,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 49. LAULERGUE ERIC — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
@@ -1378,16 +1378,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 58. NEGGAZ OMAR — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Très probable | valeur 17.86 % | seuil 17.55
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Neggaz,
+Madame, ou Monsieur, Neggaz,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 17.86 % (seuil 17.55 %) (irrégularité très probable : valeur constatée 17.86 %, seuil 17.55 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 17.86 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1398,8 +1400,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 59. NIESCHALK JEAN-CHRISTOPHE — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
@@ -1570,16 +1570,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 66. PERRIER BERTRAND — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Probable | valeur 16.329999999999998 % | seuil 15.09
-- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Perrier,
+Madame, ou Monsieur, Perrier,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 16.329999999999998 % (seuil 15.09 %) (irrégularité probable : valeur constatée 16.329999999999998 %, seuil 15.09 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 16.329999999999998 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1590,8 +1592,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 67. PETTIER JEAN-GAEL — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
@@ -1666,16 +1666,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 70. PONT FABIEN — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Probable | valeur 15.19 % | seuil 15.09
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Pont,
+Madame, ou Monsieur, Pont,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 15.19 % (seuil 15.09 %) (irrégularité probable : valeur constatée 15.19 %, seuil 15.09 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 15.19 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1686,8 +1688,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 71. POUPARD ROMÉO — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
@@ -1714,16 +1714,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 72. PRUVOST ETIENNOT LUCINDA — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Probable | valeur 16.329999999999998 % | seuil 15.09
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Pruvost Etiennot,
+Madame, ou Monsieur, Pruvost Etiennot,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 16.329999999999998 % (seuil 15.09 %) (irrégularité probable : valeur constatée 16.329999999999998 %, seuil 15.09 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 16.329999999999998 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1734,8 +1736,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 73. QUINONERO PATRICE — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
@@ -1786,16 +1786,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 75. RIGHETTI JEAN-PHILIPPE — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Probable | valeur 16.28 % | seuil 15.09
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Righetti,
+Madame, ou Monsieur, Righetti,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 16.28 % (seuil 15.09 %) (irrégularité probable : valeur constatée 16.28 %, seuil 15.09 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 16.28 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1806,8 +1808,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 76. RIVALIN LILIAN — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
@@ -1930,16 +1930,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 81. SOUVRE ERIC — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Probable | valeur 15.5 % | seuil 15.09
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Souvre,
+Madame, ou Monsieur, Souvre,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 15.5 % (seuil 15.09 %) (irrégularité probable : valeur constatée 15.5 %, seuil 15.09 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 15.5 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1950,20 +1952,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 82. STEINER YANNICK — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Probable | valeur 16.13 % | seuil 15.09
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Steiner,
+Madame, ou Monsieur, Steiner,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 16.13 % (seuil 15.09 %) (irrégularité probable : valeur constatée 16.13 %, seuil 15.09 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 16.13 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1974,8 +1976,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 83. THOMAS GHISLAIN — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
@@ -2002,16 +2002,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 84. TIGNOL FLORIAN — CLASSIQUE
-- **Destinataire** : tignol.florian@tignolbeton.com
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Très probable | valeur 19.23 % | seuil 17.55
-- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Tignol,
+Madame, ou Monsieur, Tignol,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 19.23 % (seuil 17.55 %) (irrégularité très probable : valeur constatée 19.23 %, seuil 17.55 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 19.23 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -2022,8 +2024,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 85. VALLERY-RADOT CYRIL — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
@@ -2050,16 +2050,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 86. VARGA NICOLAS — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Probable | valeur 16.04 % | seuil 15.09
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Varga,
+Madame, ou Monsieur, Varga,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 16.04 % (seuil 15.09 %) (irrégularité probable : valeur constatée 16.04 %, seuil 15.09 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 16.04 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -2070,20 +2072,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 87. VASQUEZ DAMIEN — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Probable | valeur 15.09 % | seuil 15.09
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Vasquez,
+Madame, ou Monsieur, Vasquez,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 15.09 % (seuil 15.09 %) (irrégularité probable : valeur constatée 15.09 %, seuil 15.09 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 15.09 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -2094,20 +2096,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 88. VIDELIER JOËL — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Très probable | valeur 22.5 % | seuil 17.55
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Videlier,
+Madame, ou Monsieur, Videlier,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 22.5 % (seuil 17.55 %) (irrégularité très probable : valeur constatée 22.5 %, seuil 17.55 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 22.5 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -2118,20 +2120,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 89. ZAFIROVIC JÉRÔME — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
-- **Indicateur** : Seuil | Probable | valeur 15.79 % | seuil 15.09
-- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Seuil
 
-Bonjour M. Zafirovic,
+Madame, ou Monsieur, Zafirovic,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que la proportion d'étiquettes DPE proches de la limite supérieure est de 15.79 % (seuil 15.09 %) (irrégularité probable : valeur constatée 15.79 %, seuil 15.09 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé 15.79 en seuil d'étiquette de vos rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -2142,6 +2144,3 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
-
