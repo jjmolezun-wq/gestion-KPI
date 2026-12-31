@@ -36,11 +36,16 @@ Site : lcp-certification.fr
 ## 2. ALLOUL DAVID — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. ALLOUL,
+Madame, ou Monsieur, Alloul,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 716 (seuil : 695.5) (irrégularité probable : valeur constatée 716, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 716 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -55,11 +60,16 @@ Site : lcp-certification.fr
 ## 3. AMLAL YASSINE — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. AMLAL,
+Madame, ou Monsieur, Amlal,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 795 (seuil : 695.5) (irrégularité probable : valeur constatée 795, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 795 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -194,11 +204,16 @@ Site : lcp-certification.fr
 ## 9. BOUSCARLE ADRIEN — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. BOUSCARLE,
+Madame, ou Monsieur, Bouscarle,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 866 (seuil : 854.4) (irrégularité probable : valeur constatée 866, seuil 854.4).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 866 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -213,11 +228,16 @@ Site : lcp-certification.fr
 ## 10. BROUILLARD-WAII ALEXANDRE — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. BROUILLARD-WAII,
+Madame, ou Monsieur, Brouillard-Waii,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 752 (seuil : 695.5) (irrégularité probable : valeur constatée 752, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 752 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -304,11 +324,16 @@ Site : lcp-certification.fr
 ## 14. CAULIER PIERRE — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. CAULIER,
+Madame, ou Monsieur, Caulier,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 734 (seuil : 695.5) (irrégularité probable : valeur constatée 734, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 734 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -323,11 +348,16 @@ Site : lcp-certification.fr
 ## 15. CHAOUAT DAVID — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. CHAOUAT,
+Madame, ou Monsieur, Chaouat,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 872 (seuil : 854.4) (irrégularité probable : valeur constatée 872, seuil 854.4).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 872 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -390,11 +420,16 @@ Site : lcp-certification.fr
 ## 18. COURBET ELISE — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. COURBET,
+Madame, ou Monsieur, Courbet,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 713 (seuil : 695.5) (irrégularité probable : valeur constatée 713, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 713 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -433,11 +468,16 @@ Site : lcp-certification.fr
 ## 20. DARNAUD BENOÎT — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. DARNAUD,
+Madame, ou Monsieur, Darnaud,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 736 (seuil : 695.5) (irrégularité probable : valeur constatée 736, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 736 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -644,11 +684,16 @@ Site : lcp-certification.fr
 ## 29. DURAND JULIEN — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Durand,
+Madame, ou Monsieur, Durand,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 959 (seuil : 854.4) (irrégularité probable : valeur constatée 959, seuil 854.4).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 959 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -687,11 +732,16 @@ Site : lcp-certification.fr
 ## 31. FAVIER MICHEL — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. FAVIER,
+Madame, ou Monsieur, Favier,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 833 (seuil : 695.5) (irrégularité probable : valeur constatée 833, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 833 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -754,11 +804,16 @@ Site : lcp-certification.fr
 ## 34. GARDON GÉRALD — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. GARDON,
+Madame, ou Monsieur, Gardon,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 751 (seuil : 695.5) (irrégularité probable : valeur constatée 751, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 751 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -821,11 +876,16 @@ Site : lcp-certification.fr
 ## 37. GRENERON MATTHIEU — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Greneron,
+Madame, ou Monsieur, Greneron,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 748 (seuil : 695.5) (irrégularité probable : valeur constatée 748, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 748 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -888,11 +948,16 @@ Site : lcp-certification.fr
 ## 40. HUANG CHU — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. HUANG,
+Madame, ou Monsieur, Huang,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 710 (seuil : 695.5) (irrégularité probable : valeur constatée 710, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 710 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -955,11 +1020,16 @@ Site : lcp-certification.fr
 ## 43. JAVAUX ALEXIS — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. JAVAUX,
+Madame, ou Monsieur, Javaux,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 778 (seuil : 695.5) (irrégularité probable : valeur constatée 778, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 778 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1118,11 +1188,16 @@ Site : lcp-certification.fr
 ## 50. LELOUP VINCENT — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. LELOUP,
+Madame, ou Monsieur, Leloup,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 741 (seuil : 695.5) (irrégularité probable : valeur constatée 741, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 741 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1161,11 +1236,16 @@ Site : lcp-certification.fr
 ## 52. MACKIE ANDRÉA — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. MACKIE,
+Madame, ou Monsieur, Mackie,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 703 (seuil : 695.5) (irrégularité probable : valeur constatée 703, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 703 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1204,11 +1284,16 @@ Site : lcp-certification.fr
 ## 54. MBOMA YANNICK — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. MBOMA,
+Madame, ou Monsieur, Mboma,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 828 (seuil : 695.5) (irrégularité probable : valeur constatée 828, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 828 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1271,11 +1356,16 @@ Site : lcp-certification.fr
 ## 57. MOUNIR KARIM — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. MOUNIR,
+Madame, ou Monsieur, Mounir,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 764 (seuil : 695.5) (irrégularité probable : valeur constatée 764, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 764 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1458,11 +1548,16 @@ Site : lcp-certification.fr
 ## 65. PELEMAN CAMILLE — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. PELEMAN,
+Madame, ou Monsieur, Peleman,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 703 (seuil : 695.5) (irrégularité probable : valeur constatée 703, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 703 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1501,11 +1596,16 @@ Site : lcp-certification.fr
 ## 67. PETTIER JEAN-GAEL — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. PETTIER,
+Madame, ou Monsieur, Pettier,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 702 (seuil : 695.5) (irrégularité probable : valeur constatée 702, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 702 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1520,11 +1620,16 @@ Site : lcp-certification.fr
 ## 68. PIERSON GUILLAUME — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. PIERSON,
+Madame, ou Monsieur, Pierson,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 812 (seuil : 695.5) (irrégularité probable : valeur constatée 812, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 812 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1539,11 +1644,16 @@ Site : lcp-certification.fr
 ## 69. POITEVIN SOPHIE — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. POITEVIN,
+Madame, ou Monsieur, Poitevin,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 933 (seuil : 854.4) (irrégularité probable : valeur constatée 933, seuil 854.4).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 933 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1582,11 +1692,16 @@ Site : lcp-certification.fr
 ## 71. POUPARD ROMÉO — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. POUPARD,
+Madame, ou Monsieur, Poupard,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 893 (seuil : 854.4) (irrégularité probable : valeur constatée 893, seuil 854.4).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 893 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1793,11 +1908,16 @@ Site : lcp-certification.fr
 ## 80. SIMON BENJAMIN — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. SIMON,
+Madame, ou Monsieur, Simon,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 703 (seuil : 695.5) (irrégularité probable : valeur constatée 703, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez réalisé 703 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
