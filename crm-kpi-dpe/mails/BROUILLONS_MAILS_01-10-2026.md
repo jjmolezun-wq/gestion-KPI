@@ -10,16 +10,18 @@
 ---
 
 ## 1. ADAM AURELIEN — CLASSIQUE
-- **Destinataire** : diagargonne@gmail.com
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 27.11 % | seuil 22.52
-- **Flags** : ⚠️ mail antérieur: 01/04/2026→envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Adam,
+Madame, ou Monsieur, Adam,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 27.11 % (seuil 22.52 %) (irrégularité probable : valeur constatée 27.11 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 27.11 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -30,8 +32,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 2. ALLOUL DAVID — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
@@ -72,16 +72,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 4. BADIENGUILA NDAMBA PAJA RICH DJOF — CLASSIQUE
-- **Destinataire** : contact@badis-expertise.com
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 25.91 % | seuil 22.52
-- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Badienguila Ndamba,
+Madame, ou Monsieur, Badienguila Ndamba,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 25.91 % (seuil 22.52 %) (irrégularité probable : valeur constatée 25.91 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 25.91 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -92,8 +94,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 5. BARBIER Anthony — CLASSIQUE
 - **Destinataire** : barbier.anthony2@gmail.com
@@ -120,16 +120,18 @@ Site : lcp-certification.fr
 ---
 
 ## 6. BARRERE RÉMI — CLASSIQUE
-- **Destinataire** : remibarrrere@gmail.com
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 25 % | seuil 22.52
-- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Barrere,
+Madame, ou Monsieur, Barrere,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 25 % (seuil 22.52 %) (irrégularité probable : valeur constatée 25 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 25 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -140,20 +142,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 7. BERDAH NATHANE — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 23.44 % | seuil 22.52
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Berdah,
+Madame, ou Monsieur, Berdah,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 23.44 % (seuil 22.52 %) (irrégularité probable : valeur constatée 23.44 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 23.44 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -164,20 +166,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 8. BOURREE LAURIE — CLASSIQUE
-- **Destinataire** : l.bourree@orne-expertise.fr
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 26.42 % | seuil 22.52
-- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Bourree,
+Madame, ou Monsieur, Bourree,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 26.42 % (seuil 22.52 %) (irrégularité probable : valeur constatée 26.42 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 26.42 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -188,8 +190,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 9. BOUSCARLE ADRIEN — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
@@ -340,16 +340,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 16. CHARTIER UGO — CLASSIQUE
-- **Destinataire** : u.chartier@diagtis.com
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Très probable | valeur 39.200000000000003 % | seuil 28.16
-- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Chartier,
+Madame, ou Monsieur, Chartier,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 39.200000000000003 % (seuil 28.16 %) (irrégularité très probable : valeur constatée 39.200000000000003 %, seuil 28.16 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 39.200000000000003 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -360,8 +362,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 17. CHEMROUKI RACHID — CLASSIQUE
 - **Destinataire** : ⚠️ EMAIL MANQUANT
@@ -407,16 +407,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 19. CRÉDIT JÉRÔME — CLASSIQUE
-- **Destinataire** : jerome.credit@yahoo.fr
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 23.51 % | seuil 22.52
-- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Crédit,
+Madame, ou Monsieur, Crédit,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 23.51 % (seuil 22.52 %) (irrégularité probable : valeur constatée 23.51 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 23.51 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -427,8 +429,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 20. DARNAUD BENOÎT — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
@@ -450,16 +450,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 21. DESLOGE THIERRY — CLASSIQUE
-- **Destinataire** : thierry.desloge@gmail.com
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 26.43 % | seuil 22.52
-- **Flags** : ⚠️ mail antérieur: 01/04/2026→envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Desloge,
+Madame, ou Monsieur, Desloge,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 26.43 % (seuil 22.52 %) (irrégularité probable : valeur constatée 26.43 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 26.43 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -470,8 +472,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 22. DEVARENNES VICTOR — CLASSIQUE
 - **Destinataire** : ⚠️ EMAIL MANQUANT
@@ -498,26 +498,20 @@ Site : lcp-certification.fr
 ---
 
 ## 23. DIALLO SOULAYEMANE — DÉROGATOIRE (Nombre>1000)
-- **Destinataire** : soulayemane.diallo@ac-environnement.com
-- **Objet** : LCP - Demande de justifications sur circonstances exceptionnelles ayant permis de réaliser plus de 1000 DPE en une année
-- **Indicateur** : Nombre | Très probable | valeur 1 206  | seuil 854.4
-- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→envoyé; 01/07/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Diallo,
+Madame, ou Monsieur, Diallo,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que vous avez réalisé 1206 rapports DPE dans la dernière année, ce que l'ADEME considère comme manifestement irréalisable (voir https://www.legifrance.gouv.fr/download/pdf?id=Vx55NL89wummot8hRfRvXkhid0FGM7a5PiSeodjDl1c=). Nous avons reçu des directives de la DHUP concernant ce cas que nous sommes tenus d'appliquer.
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 39.270000000000003 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Nous vous demandons de nous fournir des justifications vous ayant permis de réaliser un tel nombre de diagnostics :
-  - Emploi du temps du 01/10/2025 au 30/09/2026 avec rendez-vous (jours, heures, adresses) et liste des diagnostics et missions effectuées tous les jours,
-  - Méthode organisationnelle de prise de rendez-vous, envoi des ordres de missions, formulaires de consentements, demandes de renseignements concernant les éventuels travaux de rénovation énergétiques en amont des visites,
-  - Méthode de prise et saisie dans le logiciel des informations relevées sur place permettant la réalisation des missions dans le temps figurant dans l'emploi du temps,
-  - Gestion d'édition et de l'envoi des rapports, facturation et demandes diverses des clients.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
 
-En l'absence d'éléments probants fournis sous un délai de deux semaines à compter d'aujourd'hui (avant le 22/10/2026), votre certification sera suspendue pour un délai d'un mois maximum. Et en l'absence d'éléments probants à l'issue de ce délai d'un mois, votre certification sera retirée et les services de la répression des fraudes en seront informés.
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
 
-Nous restons à votre disposition pour toute information complémentaire.
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
-Cordialement,
+Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
 Thierry CARREYRE
 Référent DPE
@@ -526,20 +520,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 24. DIALLO SOULAYEMANE — CLASSIQUE
-- **Destinataire** : soulayemane.diallo@ac-environnement.com
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Très probable | valeur 39.270000000000003 % | seuil 28.16
-- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→envoyé; 01/07/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Diallo,
+Madame, ou Monsieur, Diallo,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 39.270000000000003 % (seuil 28.16 %) (irrégularité très probable : valeur constatée 39.270000000000003 %, seuil 28.16 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 39.270000000000003 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -550,20 +544,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 25. DIB ALEXANDRE — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Très probable | valeur 40.479999999999997 % | seuil 28.16
-- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Dib,
+Madame, ou Monsieur, Dib,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 40.479999999999997 % (seuil 28.16 %) (irrégularité très probable : valeur constatée 40.479999999999997 %, seuil 28.16 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 40.479999999999997 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -574,20 +568,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 26. DOMANGE THOMAS — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Très probable | valeur 34.090000000000003 % | seuil 28.16
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Domange,
+Madame, ou Monsieur, Domange,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 34.090000000000003 % (seuil 28.16 %) (irrégularité très probable : valeur constatée 34.090000000000003 %, seuil 28.16 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 34.090000000000003 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -598,8 +592,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 27. DUFAU LAURENCE — CLASSIQUE
 - **Destinataire** : ⚠️ EMAIL MANQUANT
@@ -626,16 +618,18 @@ Site : lcp-certification.fr
 ---
 
 ## 28. DUGUET MAYLIS — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 24.07 % | seuil 22.52
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Duguet,
+Madame, ou Monsieur, Duguet,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 24.07 % (seuil 22.52 %) (irrégularité probable : valeur constatée 24.07 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 24.07 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -646,8 +640,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 29. DURAND JULIEN — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
@@ -712,16 +704,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 32. FERNANDES ALEXANDRE — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 23.13 % | seuil 22.52
-- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Fernandes,
+Madame, ou Monsieur, Fernandes,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 23.13 % (seuil 22.52 %) (irrégularité probable : valeur constatée 23.13 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 23.13 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -732,20 +726,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 33. FERNANDES CARLOS — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 24.49 % | seuil 22.52
-- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Fernandes,
+Madame, ou Monsieur, Fernandes,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 24.49 % (seuil 22.52 %) (irrégularité probable : valeur constatée 24.49 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 24.49 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -756,8 +750,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 34. GARDON GÉRALD — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
@@ -779,16 +771,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 35. GOUGE PATRIC — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 26.58 % | seuil 22.52
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Gouge,
+Madame, ou Monsieur, Gouge,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 26.58 % (seuil 22.52 %) (irrégularité probable : valeur constatée 26.58 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 26.58 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -799,20 +793,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 36. GRANAT SIMON — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Très probable | valeur 36.729999999999997 % | seuil 28.16
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Granat,
+Madame, ou Monsieur, Granat,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 36.729999999999997 % (seuil 28.16 %) (irrégularité très probable : valeur constatée 36.729999999999997 %, seuil 28.16 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 36.729999999999997 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -823,8 +817,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 37. GRENERON MATTHIEU — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
@@ -846,16 +838,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 38. GUITTEAUD SLENNY — CLASSIQUE
-- **Destinataire** : slenny.gt@orange.fr
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Très probable | valeur 39.9 % | seuil 28.16
-- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Guitteaud,
+Madame, ou Monsieur, Guitteaud,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 39.9 % (seuil 28.16 %) (irrégularité très probable : valeur constatée 39.9 %, seuil 28.16 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 39.9 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -866,20 +860,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 39. HEUCQ JÉRÉMY — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Très probable | valeur 32.31 % | seuil 28.16
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Heucq,
+Madame, ou Monsieur, Heucq,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 32.31 % (seuil 28.16 %) (irrégularité très probable : valeur constatée 32.31 %, seuil 28.16 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 32.31 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -890,8 +884,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 40. HUANG CHU — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
@@ -913,16 +905,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 41. IBRY FABIEN — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 24.27 % | seuil 22.52
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Ibry,
+Madame, ou Monsieur, Ibry,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 24.27 % (seuil 22.52 %) (irrégularité probable : valeur constatée 24.27 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 24.27 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -933,20 +927,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 42. JAMAL AYOUB — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 23.26 % | seuil 22.52
-- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Jamal,
+Madame, ou Monsieur, Jamal,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 23.26 % (seuil 22.52 %) (irrégularité probable : valeur constatée 23.26 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 23.26 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -957,8 +951,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 43. JAVAUX ALEXIS — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
@@ -980,16 +972,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 44. JOLY EDOUARD — CLASSIQUE
-- **Destinataire** : edouard@qualice-diagnostics.fr
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Très probable | valeur 31.89 % | seuil 28.16
-- **Flags** : ⚠️ mail antérieur: 01/04/2026→envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Joly,
+Madame, ou Monsieur, Joly,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 31.89 % (seuil 28.16 %) (irrégularité très probable : valeur constatée 31.89 %, seuil 28.16 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 31.89 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1000,20 +994,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 45. JOORIS VALENTIN — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 25.42 % | seuil 22.52
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Jooris,
+Madame, ou Monsieur, Jooris,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 25.42 % (seuil 22.52 %) (irrégularité probable : valeur constatée 25.42 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 25.42 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1024,20 +1018,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 46. JOSIERE LAURENT — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 23.46 % | seuil 22.52
-- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Josiere,
+Madame, ou Monsieur, Josiere,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 23.46 % (seuil 22.52 %) (irrégularité probable : valeur constatée 23.46 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 23.46 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1048,20 +1042,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 47. KOWALSKI FRÉDÉRIC — CLASSIQUE
-- **Destinataire** : fc.kow@laposte.net
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 24.59 % | seuil 22.52
-- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Kowalski,
+Madame, ou Monsieur, Kowalski,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 24.59 % (seuil 22.52 %) (irrégularité probable : valeur constatée 24.59 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 24.59 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1072,8 +1066,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 48. LAMARQUE JEAN-CHRISTOPHE — CLASSIQUE
 - **Destinataire** : ⚠️ EMAIL MANQUANT
@@ -1100,16 +1092,18 @@ Site : lcp-certification.fr
 ---
 
 ## 49. LAULERGUE ERIC — CLASSIQUE
-- **Destinataire** : contact@audit-dpe.immo
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 24.29 % | seuil 22.52
-- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Laulergue,
+Madame, ou Monsieur, Laulergue,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 24.29 % (seuil 22.52 %) (irrégularité probable : valeur constatée 24.29 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 24.29 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1120,8 +1114,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 50. LELOUP VINCENT — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
@@ -1143,16 +1135,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 51. LETARD SYLVAIN — CLASSIQUE
-- **Destinataire** : s.letard64@gmail.com
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 24.12 % | seuil 22.52
-- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Letard,
+Madame, ou Monsieur, Letard,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 24.12 % (seuil 22.52 %) (irrégularité probable : valeur constatée 24.12 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 24.12 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1163,8 +1157,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 52. MACKIE ANDRÉA — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
@@ -1186,16 +1178,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 53. MARTIN ANTOINE — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 22.81 % | seuil 22.52
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Martin,
+Madame, ou Monsieur, Martin,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 22.81 % (seuil 22.52 %) (irrégularité probable : valeur constatée 22.81 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 22.81 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1206,8 +1200,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 54. MBOMA YANNICK — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
@@ -1229,16 +1221,18 @@ Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
 
 ## 55. MINEL JEROME — CLASSIQUE
-- **Destinataire** : minel.jerome@orange.fr
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Très probable | valeur 30.59 % | seuil 28.16
-- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Minel,
+Madame, ou Monsieur, Minel,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 30.59 % (seuil 28.16 %) (irrégularité très probable : valeur constatée 30.59 %, seuil 28.16 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 30.59 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1249,20 +1243,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 56. MONTEIRO ALEXIS — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Très probable | valeur 32.369999999999997 % | seuil 28.16
-- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé; 01/07/2026→envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Monteiro,
+Madame, ou Monsieur, Monteiro,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 32.369999999999997 % (seuil 28.16 %) (irrégularité très probable : valeur constatée 32.369999999999997 %, seuil 28.16 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 32.369999999999997 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1273,8 +1267,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 57. MOUNIR KARIM — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
@@ -1320,16 +1312,18 @@ Site : lcp-certification.fr
 ---
 
 ## 59. NIESCHALK JEAN-CHRISTOPHE — CLASSIQUE
-- **Destinataire** : espacerelaxeau@gmail.com
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 26.98 % | seuil 22.52
-- **Flags** : ⚠️ mail antérieur: 01/04/2026→envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Nieschalk,
+Madame, ou Monsieur, Nieschalk,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 26.98 % (seuil 22.52 %) (irrégularité probable : valeur constatée 26.98 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 26.98 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1340,20 +1334,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 60. NIGGEMANN ALEXANDRE — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 25 % | seuil 22.52
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Niggemann,
+Madame, ou Monsieur, Niggemann,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 25 % (seuil 22.52 %) (irrégularité probable : valeur constatée 25 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 25 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1364,20 +1358,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 61. NOEL OLIVIER — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Très probable | valeur 28.57 % | seuil 28.16
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Noel,
+Madame, ou Monsieur, Noel,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 28.57 % (seuil 28.16 %) (irrégularité très probable : valeur constatée 28.57 %, seuil 28.16 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 28.57 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1388,20 +1382,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 62. NZE JORRIS — CLASSIQUE
-- **Destinataire** : joris.nze@gmail.com
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 26.54 % | seuil 22.52
-- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Nze,
+Madame, ou Monsieur, Nze,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 26.54 % (seuil 22.52 %) (irrégularité probable : valeur constatée 26.54 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 26.54 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1412,20 +1406,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 63. ORTEGA RAPHAËL — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 22.78 % | seuil 22.52
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Ortega,
+Madame, ou Monsieur, Ortega,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 22.78 % (seuil 22.52 %) (irrégularité probable : valeur constatée 22.78 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 22.78 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1436,20 +1430,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 64. PARRA SÉBASTIEN — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 23.73 % | seuil 22.52
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Parra,
+Madame, ou Monsieur, Parra,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 23.73 % (seuil 22.52 %) (irrégularité probable : valeur constatée 23.73 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 23.73 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1460,8 +1454,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 65. PELEMAN CAMILLE — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
@@ -1631,16 +1623,18 @@ Site : lcp-certification.fr
 ---
 
 ## 73. QUINONERO PATRICE — CLASSIQUE
-- **Destinataire** : contact@metrecarre.fr
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 25.09 % | seuil 22.52
-- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Quinonero,
+Madame, ou Monsieur, Quinonero,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 25.09 % (seuil 22.52 %) (irrégularité probable : valeur constatée 25.09 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 25.09 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1651,20 +1645,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 74. RHIOUANE ABDELILAH — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 24.47 % | seuil 22.52
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Rhiouane,
+Madame, ou Monsieur, Rhiouane,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 24.47 % (seuil 22.52 %) (irrégularité probable : valeur constatée 24.47 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 24.47 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1675,8 +1669,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 75. RIGHETTI JEAN-PHILIPPE — CLASSIQUE
 - **Destinataire** : ⚠️ EMAIL MANQUANT
@@ -1703,16 +1695,18 @@ Site : lcp-certification.fr
 ---
 
 ## 76. RIVALIN LILIAN — CLASSIQUE
-- **Destinataire** : contactpro.rivalin@gmail.com
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Très probable | valeur 30.46 % | seuil 28.16
-- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Rivalin,
+Madame, ou Monsieur, Rivalin,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 30.46 % (seuil 28.16 %) (irrégularité très probable : valeur constatée 30.46 %, seuil 28.16 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 30.46 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1723,20 +1717,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 77. SAID WISEM — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 23.36 % | seuil 22.52
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Said,
+Madame, ou Monsieur, Said,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 23.36 % (seuil 22.52 %) (irrégularité probable : valeur constatée 23.36 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 23.36 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1747,20 +1741,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 78. SAINT ANDRE JOHAN — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 24.37 % | seuil 22.52
-- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Saint Andre,
+Madame, ou Monsieur, Saint Andre,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 24.37 % (seuil 22.52 %) (irrégularité probable : valeur constatée 24.37 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 24.37 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1771,20 +1765,20 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 79. SANTOS ALEXIS — CLASSIQUE
-- **Destinataire** : alex_jsp@yahoo.fr
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Très probable | valeur 28.57 % | seuil 28.16
-- **Flags** : ⚠️ mail antérieur: 01/04/2026→envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Santos,
+Madame, ou Monsieur, Santos,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 28.57 % (seuil 28.16 %) (irrégularité très probable : valeur constatée 28.57 %, seuil 28.16 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 28.57 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1795,8 +1789,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 80. SIMON BENJAMIN — CLASSIQUE
 **Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
@@ -1866,16 +1858,18 @@ Site : lcp-certification.fr
 ---
 
 ## 83. THOMAS GHISLAIN — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 22.54 % | seuil 22.52
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Thomas,
+Madame, ou Monsieur, Thomas,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 22.54 % (seuil 22.52 %) (irrégularité probable : valeur constatée 22.54 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 22.54 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1886,8 +1880,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 84. TIGNOL FLORIAN — CLASSIQUE
 - **Destinataire** : tignol.florian@tignolbeton.com
@@ -1914,16 +1906,18 @@ Site : lcp-certification.fr
 ---
 
 ## 85. VALLERY-RADOT CYRIL — CLASSIQUE
-- **Destinataire** : vr.cyril@gmail.com
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
-- **Indicateur** : Désactivé | Probable | valeur 26.89 % | seuil 22.52
-- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Désactivé
 
-Bonjour M. Vallery-Radot,
+Madame, ou Monsieur, Vallery-Radot,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le taux de DPE désactivés sur l'Observatoire ADEME s'élève à 26.89 % (seuil 22.52 %) (irrégularité probable : valeur constatée 26.89 %, seuil 22.52 %).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026.
+Lors de son dernier calcul, l'ADEME nous a signalé que vous avez désactivé 26.89 rapports DPE dans la dernière année, ce que l'ADEME considère comme un seuil d'irrégularité probable.
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous avons pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) qui devra être terminé avant le 31/03/2027.
+
+Si vous devez réaliser un contrôle sur ouvrage ou un contrôle documentaire dans le cours de votre année de cycle de certification DPE, celui-ci va être déclenché dans les jours qui suivent.
+
+Si vous avez déjà réalisé vos contrôles de l'année du cours de certification DPE, un contrôle documentaire ou sur ouvrage supplémentaire va être déclenché et terminé avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1934,8 +1928,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 86. VARGA NICOLAS — CLASSIQUE
 - **Destinataire** : ⚠️ EMAIL MANQUANT
