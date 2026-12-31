@@ -34,16 +34,13 @@ Site : lcp-certification.fr
 ---
 
 ## 2. ALLOUL DAVID — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Probable | valeur 716  | seuil 695.5
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Alloul,
+Bonjour M. ALLOUL,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 716 (seuil 695.5) (irrégularité probable : valeur constatée 716, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 716 (seuil : 695.5) (irrégularité probable : valeur constatée 716, seuil 695.5).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -54,20 +51,15 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 3. AMLAL YASSINE — CLASSIQUE
-- **Destinataire** : yassine.amlal@hotmail.fr
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Probable | valeur 795  | seuil 695.5
-- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Amlal,
+Bonjour M. AMLAL,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 795 (seuil 695.5) (irrégularité probable : valeur constatée 795, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 795 (seuil : 695.5) (irrégularité probable : valeur constatée 795, seuil 695.5).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -78,8 +70,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 4. BADIENGUILA NDAMBA PAJA RICH DJOF — CLASSIQUE
 - **Destinataire** : contact@badis-expertise.com
@@ -202,16 +192,13 @@ Site : lcp-certification.fr
 ---
 
 ## 9. BOUSCARLE ADRIEN — CLASSIQUE
-- **Destinataire** : bouscarle.adrien@gmail.com
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Très probable | valeur 866  | seuil 854.4
-- **Flags** : ⚠️ mail antérieur: 01/04/2026→envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Bouscarle,
+Bonjour M. BOUSCARLE,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 866 (seuil 854.4) (irrégularité très probable : valeur constatée 866, seuil 854.4).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 866 (seuil : 854.4) (irrégularité probable : valeur constatée 866, seuil 854.4).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -222,20 +209,15 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 10. BROUILLARD-WAII ALEXANDRE — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Probable | valeur 752  | seuil 695.5
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Brouillard-Waii,
+Bonjour M. BROUILLARD-WAII,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 752 (seuil 695.5) (irrégularité probable : valeur constatée 752, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 752 (seuil : 695.5) (irrégularité probable : valeur constatée 752, seuil 695.5).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -246,8 +228,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 11. BUECHELER JEAN-MICHEL — CLASSIQUE
 - **Destinataire** : ⚠️ EMAIL MANQUANT
@@ -322,16 +302,13 @@ Site : lcp-certification.fr
 ---
 
 ## 14. CAULIER PIERRE — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Probable | valeur 734  | seuil 695.5
-- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Caulier,
+Bonjour M. CAULIER,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 734 (seuil 695.5) (irrégularité probable : valeur constatée 734, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 734 (seuil : 695.5) (irrégularité probable : valeur constatée 734, seuil 695.5).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -342,20 +319,15 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 15. CHAOUAT DAVID — CLASSIQUE
-- **Destinataire** : diagpot@gmail.com
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Très probable | valeur 872  | seuil 854.4
-- **Flags** : ⚠️ mail antérieur: 01/04/2026→envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Chaouat,
+Bonjour M. CHAOUAT,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 872 (seuil 854.4) (irrégularité très probable : valeur constatée 872, seuil 854.4).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 872 (seuil : 854.4) (irrégularité probable : valeur constatée 872, seuil 854.4).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -366,8 +338,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 16. CHARTIER UGO — CLASSIQUE
 - **Destinataire** : u.chartier@diagtis.com
@@ -418,16 +388,13 @@ Site : lcp-certification.fr
 ---
 
 ## 18. COURBET ELISE — CLASSIQUE
-- **Destinataire** : grenoble@activexpertise.fr
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Probable | valeur 713  | seuil 695.5
-- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Courbet,
+Bonjour M. COURBET,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 713 (seuil 695.5) (irrégularité probable : valeur constatée 713, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 713 (seuil : 695.5) (irrégularité probable : valeur constatée 713, seuil 695.5).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -438,8 +405,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 19. CRÉDIT JÉRÔME — CLASSIQUE
 - **Destinataire** : jerome.credit@yahoo.fr
@@ -466,16 +431,13 @@ Site : lcp-certification.fr
 ---
 
 ## 20. DARNAUD BENOÎT — CLASSIQUE
-- **Destinataire** : benoitdarnaud@orange.fr
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Probable | valeur 736  | seuil 695.5
-- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Darnaud,
+Bonjour M. DARNAUD,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 736 (seuil 695.5) (irrégularité probable : valeur constatée 736, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 736 (seuil : 695.5) (irrégularité probable : valeur constatée 736, seuil 695.5).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -486,8 +448,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 21. DESLOGE THIERRY — CLASSIQUE
 - **Destinataire** : thierry.desloge@gmail.com
@@ -690,16 +650,13 @@ Site : lcp-certification.fr
 ---
 
 ## 29. DURAND JULIEN — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Très probable | valeur 959  | seuil 854.4
-- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
 Bonjour M. Durand,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 959 (seuil 854.4) (irrégularité très probable : valeur constatée 959, seuil 854.4).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 959 (seuil : 854.4) (irrégularité probable : valeur constatée 959, seuil 854.4).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -710,8 +667,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 30. ECH CHANNAOUI ZAKARIA — CLASSIQUE
 - **Destinataire** : ⚠️ EMAIL MANQUANT
@@ -738,16 +693,13 @@ Site : lcp-certification.fr
 ---
 
 ## 31. FAVIER MICHEL — CLASSIQUE
-- **Destinataire** : favier77@gmail.com
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Probable | valeur 833  | seuil 695.5
-- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Favier,
+Bonjour M. FAVIER,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 833 (seuil 695.5) (irrégularité probable : valeur constatée 833, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 833 (seuil : 695.5) (irrégularité probable : valeur constatée 833, seuil 695.5).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -758,8 +710,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 32. FERNANDES ALEXANDRE — CLASSIQUE
 - **Destinataire** : ⚠️ EMAIL MANQUANT
@@ -810,16 +760,13 @@ Site : lcp-certification.fr
 ---
 
 ## 34. GARDON GÉRALD — CLASSIQUE
-- **Destinataire** : gepok@hotmail.fr
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Probable | valeur 751  | seuil 695.5
-- **Flags** : ⚠️ mail antérieur: 01/04/2026→envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Gardon,
+Bonjour M. GARDON,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 751 (seuil 695.5) (irrégularité probable : valeur constatée 751, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 751 (seuil : 695.5) (irrégularité probable : valeur constatée 751, seuil 695.5).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -830,8 +777,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 35. GOUGE PATRIC — CLASSIQUE
 - **Destinataire** : ⚠️ EMAIL MANQUANT
@@ -882,16 +827,13 @@ Site : lcp-certification.fr
 ---
 
 ## 37. GRENERON MATTHIEU — CLASSIQUE
-- **Destinataire** : matthieu.greneron@gmail.com
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Probable | valeur 748  | seuil 695.5
-- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
 Bonjour M. Greneron,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 748 (seuil 695.5) (irrégularité probable : valeur constatée 748, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 748 (seuil : 695.5) (irrégularité probable : valeur constatée 748, seuil 695.5).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -902,8 +844,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 38. GUITTEAUD SLENNY — CLASSIQUE
 - **Destinataire** : slenny.gt@orange.fr
@@ -954,16 +894,13 @@ Site : lcp-certification.fr
 ---
 
 ## 40. HUANG CHU — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Probable | valeur 710  | seuil 695.5
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Huang,
+Bonjour M. HUANG,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 710 (seuil 695.5) (irrégularité probable : valeur constatée 710, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 710 (seuil : 695.5) (irrégularité probable : valeur constatée 710, seuil 695.5).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -974,8 +911,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 41. IBRY FABIEN — CLASSIQUE
 - **Destinataire** : ⚠️ EMAIL MANQUANT
@@ -1026,16 +961,13 @@ Site : lcp-certification.fr
 ---
 
 ## 43. JAVAUX ALEXIS — CLASSIQUE
-- **Destinataire** : alexis.javaux@gmail.com
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Probable | valeur 778  | seuil 695.5
-- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Javaux,
+Bonjour M. JAVAUX,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 778 (seuil 695.5) (irrégularité probable : valeur constatée 778, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 778 (seuil : 695.5) (irrégularité probable : valeur constatée 778, seuil 695.5).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1046,8 +978,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 44. JOLY EDOUARD — CLASSIQUE
 - **Destinataire** : edouard@qualice-diagnostics.fr
@@ -1194,16 +1124,13 @@ Site : lcp-certification.fr
 ---
 
 ## 50. LELOUP VINCENT — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Probable | valeur 741  | seuil 695.5
-- **Flags** : ⚠️ mail antérieur: 01/07/2026→envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Leloup,
+Bonjour M. LELOUP,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 741 (seuil 695.5) (irrégularité probable : valeur constatée 741, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 741 (seuil : 695.5) (irrégularité probable : valeur constatée 741, seuil 695.5).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1214,8 +1141,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 51. LETARD SYLVAIN — CLASSIQUE
 - **Destinataire** : s.letard64@gmail.com
@@ -1242,16 +1167,13 @@ Site : lcp-certification.fr
 ---
 
 ## 52. MACKIE ANDRÉA — CLASSIQUE
-- **Destinataire** : ⚠️ EMAIL MANQUANT
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Probable | valeur 703  | seuil 695.5
-- **Flags** : 🆕 1ère ident
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Mackie,
+Bonjour M. MACKIE,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 703 (seuil 695.5) (irrégularité probable : valeur constatée 703, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 703 (seuil : 695.5) (irrégularité probable : valeur constatée 703, seuil 695.5).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1262,8 +1184,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 53. MARTIN ANTOINE — CLASSIQUE
 - **Destinataire** : ⚠️ EMAIL MANQUANT
@@ -1290,16 +1210,13 @@ Site : lcp-certification.fr
 ---
 
 ## 54. MBOMA YANNICK — CLASSIQUE
-- **Destinataire** : contact@homy-diagnostic.fr
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Probable | valeur 828  | seuil 695.5
-- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Mboma,
+Bonjour M. MBOMA,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 828 (seuil 695.5) (irrégularité probable : valeur constatée 828, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 828 (seuil : 695.5) (irrégularité probable : valeur constatée 828, seuil 695.5).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1310,8 +1227,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 55. MINEL JEROME — CLASSIQUE
 - **Destinataire** : minel.jerome@orange.fr
@@ -1362,16 +1277,13 @@ Site : lcp-certification.fr
 ---
 
 ## 57. MOUNIR KARIM — CLASSIQUE
-- **Destinataire** : karim1003@hotmail.fr
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Probable | valeur 764  | seuil 695.5
-- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Mounir,
+Bonjour M. MOUNIR,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 764 (seuil 695.5) (irrégularité probable : valeur constatée 764, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 764 (seuil : 695.5) (irrégularité probable : valeur constatée 764, seuil 695.5).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1382,8 +1294,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 58. NEGGAZ OMAR — CLASSIQUE
 - **Destinataire** : ⚠️ EMAIL MANQUANT
@@ -1554,16 +1464,13 @@ Site : lcp-certification.fr
 ---
 
 ## 65. PELEMAN CAMILLE — CLASSIQUE
-- **Destinataire** : camille@deaimmo.fr
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Probable | valeur 703  | seuil 695.5
-- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Peleman,
+Bonjour M. PELEMAN,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 703 (seuil 695.5) (irrégularité probable : valeur constatée 703, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 703 (seuil : 695.5) (irrégularité probable : valeur constatée 703, seuil 695.5).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1574,8 +1481,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 66. PERRIER BERTRAND — CLASSIQUE
 - **Destinataire** : ⚠️ EMAIL MANQUANT
@@ -1602,16 +1507,13 @@ Site : lcp-certification.fr
 ---
 
 ## 67. PETTIER JEAN-GAEL — CLASSIQUE
-- **Destinataire** : jg.pettier@activexpertise.fr
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Probable | valeur 702  | seuil 695.5
-- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Pettier,
+Bonjour M. PETTIER,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 702 (seuil 695.5) (irrégularité probable : valeur constatée 702, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 702 (seuil : 695.5) (irrégularité probable : valeur constatée 702, seuil 695.5).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1622,20 +1524,15 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 68. PIERSON GUILLAUME — CLASSIQUE
-- **Destinataire** : g.pierson@activexpertise.fr
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Probable | valeur 812  | seuil 695.5
-- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé; 01/07/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Pierson,
+Bonjour M. PIERSON,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 812 (seuil 695.5) (irrégularité probable : valeur constatée 812, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 812 (seuil : 695.5) (irrégularité probable : valeur constatée 812, seuil 695.5).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1646,20 +1543,15 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 69. POITEVIN SOPHIE — CLASSIQUE
-- **Destinataire** : spo@ld2i.com
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Très probable | valeur 933  | seuil 854.4
-- **Flags** : ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→envoyé; 01/07/2026→envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Poitevin,
+Bonjour M. POITEVIN,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 933 (seuil 854.4) (irrégularité très probable : valeur constatée 933, seuil 854.4).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 933 (seuil : 854.4) (irrégularité probable : valeur constatée 933, seuil 854.4).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1670,8 +1562,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 70. PONT FABIEN — CLASSIQUE
 - **Destinataire** : ⚠️ EMAIL MANQUANT
@@ -1698,16 +1588,13 @@ Site : lcp-certification.fr
 ---
 
 ## 71. POUPARD ROMÉO — CLASSIQUE
-- **Destinataire** : romeopoupard@gmail.com
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Très probable | valeur 893  | seuil 854.4
-- **Flags** : ⚠️ mail antérieur: 01/04/2026→envoyé; 01/07/2026→envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Poupard,
+Bonjour M. POUPARD,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 893 (seuil 854.4) (irrégularité très probable : valeur constatée 893, seuil 854.4).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 893 (seuil : 854.4) (irrégularité probable : valeur constatée 893, seuil 854.4).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1718,8 +1605,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 72. PRUVOST ETIENNOT LUCINDA — CLASSIQUE
 - **Destinataire** : ⚠️ EMAIL MANQUANT
@@ -1914,16 +1799,13 @@ Site : lcp-certification.fr
 ---
 
 ## 80. SIMON BENJAMIN — CLASSIQUE
-- **Destinataire** : benjaminsimon@hotmail.fr
-- **Objet** : LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
-- **Indicateur** : Nombre | Probable | valeur 703  | seuil 695.5
-- **Flags** : 🆕 1ère ident, ⚠️ mail antérieur: 01/01/2025→envoyé; 01/04/2026→non envoyé
+**Objet :** LCP - Signalement KPI ADEME au 01/10/2026 - Indicateur Nombre
 
-Bonjour M. Simon,
+Bonjour M. SIMON,
 
-Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à 703 (seuil 695.5) (irrégularité probable : valeur constatée 703, seuil 695.5).
+Nous avons reçu la mise à jour des indicateurs de l'ADEME au 01/10/2026. L'ADEME nous signale que le nombre de DPE réalisés sur les 12 derniers mois s'élève à : 703 (seuil : 695.5) (irrégularité probable : valeur constatée 703, seuil 695.5).
 
-Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement, avant le 31/10/2026.
+Conformément à la réglementation, nous devons procéder à un contrôle (contrôle documentaire ou contrôle sur ouvrage) dans le mois suivant ce signalement. Nous pris beaucoup de retard concernant le traitement de ces données, c'est à ce titre que nous procèderons à un contrôle (contrôle documentaire ou sur ouvrage) avant le 31/03/2027.
 
 Nous vous prions de bien vouloir agréer, Madame, Monsieur, l'expression de nos sincères salutations.
 
@@ -1934,8 +1816,6 @@ Référent DPE
 Tél : 07.65.89.92.80
 Mail : contact@lcp-certification.fr
 Site : lcp-certification.fr
-
----
 
 ## 81. SOUVRE ERIC — CLASSIQUE
 - **Destinataire** : ⚠️ EMAIL MANQUANT
