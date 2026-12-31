@@ -56,7 +56,7 @@
 </header>
 <div class="cards" id="cards"></div>
 <div style="padding:0 30px 6px;font-size:12px;color:#6b7280">
-  <label style="cursor:pointer"><input type="checkbox" id="tgDesact" onchange="SHOW_DESACT=this.checked; document.querySelectorAll('.panel').forEach(p=>p.remove()); const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Afficher les indicateurs désactivés (Distance, Climatisation)</label> <label style="cursor:pointer"><input type="checkbox" id="tgRadie" onchange="SHOW_RADIE=this.checked; document.querySelectorAll('.panel').forEach(p=>p.remove()); const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Afficher les radiés</label> <label style="cursor:pointer"><input type="checkbox" id="tgAll" onchange="SHOW_ALL=this.checked; document.querySelectorAll('.panel').forEach(p=>p.remove()); const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Afficher aussi les dossiers traités</label> <label style="cursor:pointer" title="Pour l'extraction du 01/10/2026 : uniquement les certifiés aussi signalés au 01/07/2026"><input type="checkbox" id="tgQ" checked onchange="SHOW_Q=this.checked; document.querySelectorAll('.panel').forEach(p=>p.remove()); const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Dernier trimestre 01/07–01/10 uniquement</label>
+  <label style="cursor:pointer"><input type="checkbox" id="tgDesact" onchange="SHOW_DESACT=this.checked; document.querySelectorAll('.panel').forEach(p=>p.remove()); const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Afficher les indicateurs désactivés (Distance, Climatisation)</label> <label style="cursor:pointer"><input type="checkbox" id="tgRadie" onchange="SHOW_RADIE=this.checked; document.querySelectorAll('.panel').forEach(p=>p.remove()); const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Afficher les radiés</label> <label style="cursor:pointer"><input type="checkbox" id="tgAll" onchange="SHOW_ALL=this.checked; document.querySelectorAll('.panel').forEach(p=>p.remove()); const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Afficher aussi les dossiers traités</label> <label style="cursor:pointer" title="Afficher aussi les certifiés déjà mailés à une date antérieure (exclus par défaut selon la note DHUP)"><input type="checkbox" id="tgAnt" onchange="SHOW_ANT=this.checked; document.querySelectorAll('.panel').forEach(p=>p.remove()); const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Afficher aussi les déjà-mailés (antérieurs)</label> <label style="cursor:pointer" title="Pour l'extraction du 01/10/2026 : uniquement les certifiés aussi signalés au 01/07/2026"><input type="checkbox" id="tgQ" checked onchange="SHOW_Q=this.checked; document.querySelectorAll('.panel').forEach(p=>p.remove()); const a=document.querySelector('nav button.active'); if(a) a.onclick();"> Dernier trimestre 01/07–01/10 uniquement</label>
   &nbsp;|&nbsp; Actifs : <b>Nombre, Désactivé, Seuil</b> — <b>Distance &amp; Climatisation désactivés le 10/12/2026 (données conservées)</b>
 </div>
 <nav id="tabs"></nav>
@@ -279,6 +279,7 @@ let SHOW_RADIE = false;
 const RADIES = new Set();
 let SHOW_ALL = false;
 let SHOW_Q = true;
+let SHOW_ANT = false;
 const QKEYS = new Set();
 const isDesact = (...vals) => {
   const s = vals.map(v => String(v == null ? '' : v)).join(' ');
@@ -337,7 +338,7 @@ const tabsDef = [
   ['synth', '📊 Synthèse'],
   ...DATES.map(d => [d, '📅 KPI ' + DATA[d].label]),
   ['err', '⚠️ Erreurs dates'], ['gap', '❌ Actions manquantes'],
-  ['susp', '🚫 Suspensions'], ['recv', '✅ Recevabilités'], ['multi', '🔴 Multi-dates'], ['mails', '📧 Mails à envoyer 01/10 (' + (DATA.mails ? DATA.mails.length : 0) + ')'], ['todo', '🎯 À FAIRE 01/10'], ['journal', '📒 Journal / En retard'], ['saisie', '📝 Saisie'], ['dossiers', '📁 Dossiers certifiés'],
+  ['susp', '🚫 Suspensions'], ['recv', '✅ Recevabilités'], ['multi', '🔴 Multi-dates'], ['mails', '📧 Mails à envoyer 01/10 (' + (DATA.mails ? DATA.mails.filter(m=>!m.mail_anterieur).length : 0) + ')'], ['todo', '🎯 À FAIRE 01/10'], ['journal', '📒 Journal / En retard'], ['saisie', '📝 Saisie'], ['dossiers', '📁 Dossiers certifiés'],
 ];
 const tabs = document.getElementById('tabs');
 tabsDef.forEach(([id, label], i) => {
@@ -529,7 +530,7 @@ function render(id, panel){
     const nDerog = DATA.mails.filter(d => d.procedure.includes('DÉROGATOIRE')).length;
     const n1 = DATA.mails.filter(d => d.premiere_identification === 'Oui').length;
     const nAnt = DATA.mails.filter(d => d.mail_anterieur).length;
-    panel.insertAdjacentHTML('beforeend', `<p style="margin:10px 0;font-size:13px;color:#374151">📧 <b>${DATA.mails.length} mails non envoyés à l'extraction du 01/10/2026 UNIQUEMENT</b> (aucun mélange avec les autres dates → pas de doublon inter-dates). Envoi au plus tard le <b>08/10/2026</b>.<br>
+    panel.insertAdjacentHTML('beforeend', `<p style="margin:10px 0;font-size:13px;color:#374151">📧 <b>${DATA.mails.filter(d=>!d.mail_anterieur).length} mails à envoyer — extraction du 01/10/2026 UNIQUEMENT</b> (les ${nAnt} certifiés déjà mailés à une date antérieure sont EXCLUS selon la note DHUP : pas de re-contrôle). (aucun mélange avec les autres dates → pas de doublon inter-dates). Envoi au plus tard le <b>08/10/2026</b>.<br>
     🆕 <b>${n1} premières identifications</b> (anomalie nouvelle → mail prioritaire) &nbsp;|&nbsp; 🔴 <b>${nDerog} dépassement &gt; 1000 DPE</b> (DIALLO 1 206 — modèle justifications, réponse avant <b>22/10/2026</b>) &nbsp;|&nbsp; ⚠️ <b>${nAnt} avec mail déjà envoyé à une date antérieure</b> → vérifier avant envoi.<br>
     Filtres : <b>Procédure</b>, <b>1ère ident.</b>, et <b>Indicateur</b> (🔴 Nombre &gt;1000 dépassement, Seuil, Désactivé...). Tri : cliquez sur un en-tête de colonne (⇅).</p>`);
     const tb = toolbar(panel, ()=>{});
@@ -562,6 +563,7 @@ function render(id, panel){
       if (f === 'Classique' && r._derog) return false;
       if (f === '🆕 1ère identification' && !r._prem) return false;
       if (f === '⚠️ Mail antérieur (doublon ?) && !r._ant') return false;
+      if (r._ant && !SHOW_ANT) return false;
       if (fi === '🔴 Nombre >1000 (dépassement)' && !r._derog) return false;
       if (fi === 'Nombre (autre)' && !(r._ind==='Nombre' && !r._derog)) return false;
       if (fi && !fi.startsWith('🔴') && fi !== 'Nombre (autre)' && r._ind !== fi) return false;
