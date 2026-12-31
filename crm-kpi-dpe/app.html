@@ -554,7 +554,7 @@ function render(id, panel){
         isDerog ? `<b style="color:#C00000">${esc(d.valeur)} ${esc(d.unite)}</b> &gt; 1000` : esc(d.valeur)+' '+esc(d.unite),
         esc(d.seuil),
         isDerog ? '<span class="tag crit">🔴 DÉROGATOIRE &gt;1000</span>' : '<span class="tag info">CLASSIQUE</span>',
-        d.premiere_identification==='Oui' ? '<span class="tag crit">🔴🆕 1ère ident. OUI</span>' : '<span class="tag warn">NON</span>',
+        (d.premiere_identification==='Oui' && !d.mail_anterieur) ? '<span class="tag crit">🔴🆕 1ère ident. OUI</span>' : '<span class="tag warn">NON</span>',
         d.mail_anterieur ? '<span class="tag warn">⚠️ ' + esc(d.hist_mails.join(' ; ')) + '</span>' : '<span class="tag ok">non</span>',
         esc(d.objet),
         `<details><summary>📄 Voir le brouillon</summary><pre style="white-space:pre-wrap;background:#f6f8fa;padding:10px;border-radius:6px;font-size:11px">${esc(d.corps)}</pre></details>`
