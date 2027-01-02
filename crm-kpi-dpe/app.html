@@ -568,7 +568,7 @@ function render(id, panel){
       if (f === 'Classique' && r._derog) return false;
       if (f === '🆕 1ère identification' && !r._prem) return false;
       if (f === '⚠️ Mail antérieur (doublon ?) && !r._ant') return false;
-      if (r._ant && !SHOW_ANT) return false;
+      if (r._ant) return false;  // onglet mails = UNIQUEMENT dernière extraction 01/10/2026
       if (fi === '🔴 Nombre >1000 (dépassement)' && !r._derog) return false;
       if (fi === 'Nombre (autre)' && !(r._ind==='Nombre' && !r._derog)) return false;
       if (fi && !fi.startsWith('🔴') && fi !== 'Nombre (autre)' && r._ind !== fi) return false;
